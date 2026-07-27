@@ -1,0 +1,325 @@
+INFO  21:39:34,851 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  21:39:34,884 - #2 program
+INFO  21:39:34,884 - #46 Test
+INFO  21:39:34,884 - #3 {
+INFO  21:39:34,885 - #7 void
+INFO  21:39:34,885 - #46 f
+INFO  21:39:34,885 - #9 (
+INFO  21:39:34,885 - #46 int
+INFO  21:39:34,885 - #46 a
+INFO  21:39:34,886 - #14 ,
+INFO  21:39:34,886 - #14 ,
+ERROR 21:39:34,886 - 
+Sintaksna greska na liniji 3
+INFO  21:39:34,886 - #46 int
+INFO  21:39:34,886 - #46 c
+INFO  21:39:34,886 - #10 )
+ERROR 21:39:34,889 - Izvrsen oporavak do , ili ) u liniji 3
+INFO  21:39:34,890 - #3 {
+INFO  21:39:34,890 - #29 print
+INFO  21:39:34,891 - #9 (
+INFO  21:39:34,891 - #46 a
+INFO  21:39:34,891 - #10 )
+INFO  21:39:34,895 - #13 ;
+INFO  21:39:34,896 - #4 }
+INFO  21:39:34,896 - #7 void
+INFO  21:39:34,896 - #46 g
+INFO  21:39:34,896 - #9 (
+INFO  21:39:34,897 - #46 int
+INFO  21:39:34,897 - #46 x
+INFO  21:39:34,897 - #14 ,
+INFO  21:39:34,897 - #46 char
+INFO  21:39:34,897 - #10 )
+ERROR 21:39:34,897 - 
+Sintaksna greska na liniji 7
+INFO  21:39:34,897 - #3 {
+INFO  21:39:34,897 - #29 print
+INFO  21:39:34,897 - #9 (
+ERROR 21:39:34,897 - Izvrsen oporavak do , ili ) u liniji 7
+INFO  21:39:34,897 - #46 x
+INFO  21:39:34,897 - #10 )
+INFO  21:39:34,897 - #13 ;
+INFO  21:39:34,897 - #4 }
+INFO  21:39:34,897 - #7 void
+INFO  21:39:34,897 - #46 main
+INFO  21:39:34,897 - #9 (
+INFO  21:39:34,898 - #10 )
+INFO  21:39:34,898 - #3 {
+INFO  21:39:34,898 - #19 if
+INFO  21:39:34,898 - #9 (
+INFO  21:39:34,899 - #47 1
+INFO  21:39:34,899 - #44 <
+INFO  21:39:34,899 - #10 )
+ERROR 21:39:34,899 - 
+Sintaksna greska na liniji 12
+INFO  21:39:34,899 - #29 print
+INFO  21:39:34,899 - #9 (
+INFO  21:39:34,899 - #47 10
+ERROR 21:39:34,899 - Izvrsen oporavak u if-u na liniji 12
+INFO  21:39:34,900 - #10 )
+INFO  21:39:34,900 - #13 ;
+INFO  21:39:34,900 - #29 print
+INFO  21:39:34,901 - #9 (
+INFO  21:39:34,901 - #47 20
+INFO  21:39:34,901 - #10 )
+INFO  21:39:34,901 - #13 ;
+INFO  21:39:34,901 - #19 if
+INFO  21:39:34,901 - #9 (
+INFO  21:39:34,901 - #33 &&
+ERROR 21:39:34,901 - 
+Sintaksna greska na liniji 17
+INFO  21:39:34,904 - #10 )
+INFO  21:39:34,904 - #29 print
+INFO  21:39:34,904 - #9 (
+INFO  21:39:34,904 - #47 30
+ERROR 21:39:34,904 - Izvrsen oporavak u if-u na liniji 17
+INFO  21:39:34,904 - #10 )
+INFO  21:39:34,904 - #13 ;
+INFO  21:39:34,904 - #29 print
+INFO  21:39:34,904 - #9 (
+INFO  21:39:34,904 - #47 40
+INFO  21:39:34,904 - #10 )
+INFO  21:39:34,904 - #13 ;
+INFO  21:39:34,905 - #4 }
+INFO  21:39:34,905 - #4 }
+INFO  21:39:34,908 - Program(
+  ProgramName(
+   Test
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_more(
+      MethodDecList_more(
+        MethodDecList_e(
+        ) [MethodDecList_e]
+        MethodDec(
+          MethRetAndName_void(
+           f
+          ) [MethRetAndName_void]
+          FormsParList_list(
+            FormsPar_var(
+              Type(
+               int
+              ) [Type]
+             a
+            ) [FormsPar_var]
+            FormsParMore_more(
+              FormPar_error(
+              ) [FormPar_error]
+              FormsParMore_more(
+                FormsPar_var(
+                  Type(
+                   int
+                  ) [Type]
+                 c
+                ) [FormsPar_var]
+                FormsParMore_e(
+                ) [FormsParMore_e]
+              ) [FormsParMore_more]
+            ) [FormsParMore_more]
+          ) [FormsParList_list]
+          MultiVarDecList_e(
+          ) [MultiVarDecList_e]
+          StmtList_more(
+            StmtList_e(
+            ) [StmtList_e]
+            Statement_ss(
+              Stmt_print(
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_des(
+                              Des_var(
+                               a
+                              ) [Des_var]
+                            ) [FSub_des]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [Stmt_print]
+            ) [Statement_ss]
+          ) [StmtList_more]
+        ) [MethodDec]
+      ) [MethodDecList_more]
+      MethodDec(
+        MethRetAndName_void(
+         g
+        ) [MethRetAndName_void]
+        FormsParList_list(
+          FormsPar_var(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [FormsPar_var]
+          FormsParMore_more(
+            FormPar_error(
+            ) [FormPar_error]
+            FormsParMore_e(
+            ) [FormsParMore_e]
+          ) [FormsParMore_more]
+        ) [FormsParList_list]
+        MultiVarDecList_e(
+        ) [MultiVarDecList_e]
+        StmtList_more(
+          StmtList_e(
+          ) [StmtList_e]
+          Statement_ss(
+            Stmt_print(
+              Expr_simple(
+                ExprNoTern(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FSub_des(
+                            Des_var(
+                             x
+                            ) [Des_var]
+                          ) [FSub_des]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+            ) [Stmt_print]
+          ) [Statement_ss]
+        ) [StmtList_more]
+      ) [MethodDec]
+    ) [MethodDecList_more]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_more(
+        StmtList_more(
+          StmtList_more(
+            StmtList_more(
+              StmtList_e(
+              ) [StmtList_e]
+              Statement_ss(
+                Stmt_if(
+                  IfCondition_error(
+                  ) [IfCondition_error]
+                  Statement_ss(
+                    Stmt_print(
+                      Expr_simple(
+                        ExprNoTern(
+                          AddopTermList_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FSub_num(
+                                   10
+                                  ) [FSub_num]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [ExprNoTern]
+                      ) [Expr_simple]
+                    ) [Stmt_print]
+                  ) [Statement_ss]
+                  Else_e(
+                  ) [Else_e]
+                ) [Stmt_if]
+              ) [Statement_ss]
+            ) [StmtList_more]
+            Statement_ss(
+              Stmt_print(
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_num(
+                             20
+                            ) [FSub_num]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [Stmt_print]
+            ) [Statement_ss]
+          ) [StmtList_more]
+          Statement_ss(
+            Stmt_if(
+              IfCondition_error(
+              ) [IfCondition_error]
+              Statement_ss(
+                Stmt_print(
+                  Expr_simple(
+                    ExprNoTern(
+                      AddopTermList_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FSub_num(
+                               30
+                              ) [FSub_num]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [ExprNoTern]
+                  ) [Expr_simple]
+                ) [Stmt_print]
+              ) [Statement_ss]
+              Else_e(
+              ) [Else_e]
+            ) [Stmt_if]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_num(
+                         40
+                        ) [FSub_num]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  21:39:34,908 - =====================================================================
+INFO  21:39:34,917 - =====================================================================
+ERROR 21:39:34,917 - Parsiranje NIJE uspesno zavrseno!

@@ -1,0 +1,296 @@
+INFO  22:46:20,027 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  22:46:20,057 - #2 program
+INFO  22:46:20,057 - #45 Keske
+INFO  22:46:20,057 - #5 const
+INFO  22:46:20,058 - #45 int
+INFO  22:46:20,058 - #45 pi
+INFO  22:46:20,059 - #15 =
+INFO  22:46:20,059 - #46 3
+INFO  22:46:20,059 - #14 ,
+INFO  22:46:20,059 - #45 g
+INFO  22:46:20,059 - #15 =
+INFO  22:46:20,060 - #46 11
+INFO  22:46:20,060 - #13 ;
+INFO  22:46:20,060 - #45 char
+INFO  22:46:20,061 - #45 x
+INFO  22:46:20,061 - #14 ,
+INFO  22:46:20,061 - #45 y
+INFO  22:46:20,061 - #11 [
+INFO  22:46:20,061 - #12 ]
+INFO  22:46:20,061 - #13 ;
+INFO  22:46:20,062 - #5 const
+INFO  22:46:20,062 - #45 bool
+INFO  22:46:20,062 - #45 t
+INFO  22:46:20,063 - #15 =
+INFO  22:46:20,063 - #47 1
+INFO  22:46:20,063 - #13 ;
+INFO  22:46:20,063 - #3 {
+INFO  22:46:20,063 - #7 void
+INFO  22:46:20,063 - #45 maiN
+INFO  22:46:20,063 - #9 (
+INFO  22:46:20,064 - #10 )
+INFO  22:46:20,064 - #45 int
+INFO  22:46:20,064 - #45 a
+INFO  22:46:20,065 - #14 ,
+INFO  22:46:20,065 - #45 b
+INFO  22:46:20,065 - #11 [
+INFO  22:46:20,065 - #12 ]
+INFO  22:46:20,065 - #13 ;
+INFO  22:46:20,065 - #45 int
+INFO  22:46:20,065 - #45 x
+INFO  22:46:20,065 - #11 [
+INFO  22:46:20,065 - #12 ]
+INFO  22:46:20,065 - #14 ,
+INFO  22:46:20,065 - #45 y
+INFO  22:46:20,065 - #13 ;
+INFO  22:46:20,065 - #45 char
+INFO  22:46:20,065 - #45 eol
+INFO  22:46:20,065 - #13 ;
+INFO  22:46:20,065 - #3 {
+INFO  22:46:20,065 - #4 }
+INFO  22:46:20,066 - #45 bool
+INFO  22:46:20,067 - #45 m1
+INFO  22:46:20,067 - #9 (
+INFO  22:46:20,067 - #45 int
+INFO  22:46:20,067 - #45 fp1
+INFO  22:46:20,067 - #14 ,
+INFO  22:46:20,067 - #45 char
+INFO  22:46:20,067 - #45 fp2
+INFO  22:46:20,067 - #11 [
+INFO  22:46:20,067 - #12 ]
+INFO  22:46:20,067 - #14 ,
+INFO  22:46:20,067 - #45 bool
+INFO  22:46:20,067 - #45 fp3
+INFO  22:46:20,068 - #10 )
+INFO  22:46:20,068 - #45 int
+INFO  22:46:20,068 - #45 a
+INFO  22:46:20,068 - #14 ,
+INFO  22:46:20,068 - #45 b
+INFO  22:46:20,068 - #11 [
+INFO  22:46:20,068 - #12 ]
+INFO  22:46:20,068 - #13 ;
+INFO  22:46:20,068 - #45 int
+INFO  22:46:20,068 - #45 x
+INFO  22:46:20,068 - #11 [
+INFO  22:46:20,069 - #12 ]
+INFO  22:46:20,069 - #14 ,
+INFO  22:46:20,069 - #45 y
+INFO  22:46:20,069 - #13 ;
+INFO  22:46:20,069 - #45 char
+INFO  22:46:20,069 - #45 eol
+INFO  22:46:20,069 - #13 ;
+INFO  22:46:20,069 - #3 {
+INFO  22:46:20,069 - #4 }
+INFO  22:46:20,069 - #4 }
+INFO  22:46:20,072 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_con(
+    CVE_var(
+      CVE_con(
+        CVE_e(
+        ) [CVE_e]
+        ConDecList(
+          Type(
+           int
+          ) [Type]
+          ConDec(
+           pi
+            Const_n(
+             3
+            ) [Const_n]
+          ) [ConDec]
+          ConDecMore_more(
+            ConDec(
+             g
+              Const_n(
+               11
+              ) [Const_n]
+            ) [ConDec]
+            ConDecMore_e(
+            ) [ConDecMore_e]
+          ) [ConDecMore_more]
+        ) [ConDecList]
+      ) [CVE_con]
+      VarDecList(
+        Type(
+         char
+        ) [Type]
+        VarDec_var(
+         x
+        ) [VarDec_var]
+        VarDecMore_more(
+          VarDec_array(
+           y
+          ) [VarDec_array]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecMore_more]
+      ) [VarDecList]
+    ) [CVE_var]
+    ConDecList(
+      Type(
+       bool
+      ) [Type]
+      ConDec(
+       t
+        Const_b(
+         1
+        ) [Const_b]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [CVE_con]
+  MethodDecList_more(
+    MethodDecList_more(
+      MethodDecList_e(
+      ) [MethodDecList_e]
+      MethodDec(
+        MethRetAndName_void(
+         maiN
+        ) [MethRetAndName_void]
+        FormsParList_e(
+        ) [FormsParList_e]
+        MultiVarDecList_more(
+          MultiVarDecList_more(
+            MultiVarDecList_more(
+              MultiVarDecList_e(
+              ) [MultiVarDecList_e]
+              VarDecList(
+                Type(
+                 int
+                ) [Type]
+                VarDec_var(
+                 a
+                ) [VarDec_var]
+                VarDecMore_more(
+                  VarDec_array(
+                   b
+                  ) [VarDec_array]
+                  VarDecMore_e(
+                  ) [VarDecMore_e]
+                ) [VarDecMore_more]
+              ) [VarDecList]
+            ) [MultiVarDecList_more]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDec_array(
+               x
+              ) [VarDec_array]
+              VarDecMore_more(
+                VarDec_var(
+                 y
+                ) [VarDec_var]
+                VarDecMore_e(
+                ) [VarDecMore_e]
+              ) [VarDecMore_more]
+            ) [VarDecList]
+          ) [MultiVarDecList_more]
+          VarDecList(
+            Type(
+             char
+            ) [Type]
+            VarDec_var(
+             eol
+            ) [VarDec_var]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [MultiVarDecList_more]
+        StmtList_e(
+        ) [StmtList_e]
+      ) [MethodDec]
+    ) [MethodDecList_more]
+    MethodDec(
+      MethRetAndName_type(
+        Type(
+         bool
+        ) [Type]
+       m1
+      ) [MethRetAndName_type]
+      FormsParList_list(
+        FormsPar_var(
+          Type(
+           int
+          ) [Type]
+         fp1
+        ) [FormsPar_var]
+        FormsParMore_more(
+          FormsPar_array(
+            Type(
+             char
+            ) [Type]
+           fp2
+          ) [FormsPar_array]
+          FormsParMore_more(
+            FormsPar_var(
+              Type(
+               bool
+              ) [Type]
+             fp3
+            ) [FormsPar_var]
+            FormsParMore_e(
+            ) [FormsParMore_e]
+          ) [FormsParMore_more]
+        ) [FormsParMore_more]
+      ) [FormsParList_list]
+      MultiVarDecList_more(
+        MultiVarDecList_more(
+          MultiVarDecList_more(
+            MultiVarDecList_e(
+            ) [MultiVarDecList_e]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDec_var(
+               a
+              ) [VarDec_var]
+              VarDecMore_more(
+                VarDec_array(
+                 b
+                ) [VarDec_array]
+                VarDecMore_e(
+                ) [VarDecMore_e]
+              ) [VarDecMore_more]
+            ) [VarDecList]
+          ) [MultiVarDecList_more]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_array(
+             x
+            ) [VarDec_array]
+            VarDecMore_more(
+              VarDec_var(
+               y
+              ) [VarDec_var]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecMore_more]
+          ) [VarDecList]
+        ) [MultiVarDecList_more]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDec_var(
+           eol
+          ) [VarDec_var]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  22:46:20,072 - =====================================================================
+INFO  22:46:20,077 - =====================================================================
+INFO  22:46:20,078 - Parsiranje uspesno zavrseno!

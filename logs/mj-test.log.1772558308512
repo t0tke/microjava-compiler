@@ -1,0 +1,58 @@
+INFO  18:18:21,241 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  18:18:21,270 - #2 program
+INFO  18:18:21,270 - #45 Keske
+INFO  18:18:21,270 - #5 const
+INFO  18:18:21,271 - #45 byte
+INFO  18:18:21,271 - #45 pi
+INFO  18:18:21,271 - #15 =
+INFO  18:18:21,271 - #46 3
+INFO  18:18:21,271 - #13 ;
+INFO  18:18:21,272 - #3 {
+INFO  18:18:21,273 - #7 void
+INFO  18:18:21,274 - #45 main
+INFO  18:18:21,274 - #9 (
+INFO  18:18:21,274 - #10 )
+INFO  18:18:21,274 - #3 {
+INFO  18:18:21,275 - #4 }
+INFO  18:18:21,275 - #4 }
+INFO  18:18:21,278 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_con(
+    CVE_e(
+    ) [CVE_e]
+    ConDecList(
+      Type(
+       byte
+      ) [Type]
+      ConDec(
+       pi
+        Const_n(
+         3
+        ) [Const_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [CVE_con]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  18:18:21,278 - =====================================================================
+ERROR 18:18:21,282 - Nepostojeci tip podatka: byte na liniji 3
+INFO  18:18:21,282 - =====================================================================
+ERROR 18:18:21,283 - Parsiranje NIJE uspesno zavrseno!

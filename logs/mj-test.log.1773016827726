@@ -1,0 +1,111 @@
+INFO  01:40:00,050 - Compiling source file: D:\4_GODINA\PP_MODIFIKACIJE\MJCompiler\test\program.mj
+INFO  01:40:00,103 - #2 program
+INFO  01:40:00,103 - #47 Test1
+INFO  01:40:00,103 - #3 {
+INFO  01:40:00,104 - #7 void
+INFO  01:40:00,106 - #47 main
+INFO  01:40:00,106 - #9 (
+INFO  01:40:00,106 - #10 )
+INFO  01:40:00,107 - #3 {
+INFO  01:40:00,107 - #19 goto
+INFO  01:40:00,109 - #47 kraj
+INFO  01:40:00,109 - #13 ;
+INFO  01:40:00,109 - #30 print
+INFO  01:40:00,110 - #9 (
+INFO  01:40:00,110 - #48 111
+INFO  01:40:00,111 - #10 )
+INFO  01:40:00,114 - #13 ;
+INFO  01:40:00,114 - #47 kraj
+INFO  01:40:00,114 - #17 :
+INFO  01:40:00,114 - #30 print
+INFO  01:40:00,114 - #9 (
+INFO  01:40:00,115 - #48 222
+INFO  01:40:00,115 - #10 )
+INFO  01:40:00,115 - #13 ;
+INFO  01:40:00,116 - #4 }
+INFO  01:40:00,116 - #4 }
+INFO  01:40:00,120 - Program(
+  ProgramName(
+   Test1
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_more(
+        StmtList_more(
+          StmtList_more(
+            StmtList_more(
+              StmtList_e(
+              ) [StmtList_e]
+              Statement_ss(
+                Stmt_goto(
+                 kraj
+                ) [Stmt_goto]
+              ) [Statement_ss]
+            ) [StmtList_more]
+            Statement_ss(
+              Stmt_print(
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_num(
+                             111
+                            ) [FSub_num]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [Stmt_print]
+            ) [Statement_ss]
+          ) [StmtList_more]
+          Statement_ss(
+            Stmt_label(
+             kraj
+            ) [Stmt_label]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_num(
+                         222
+                        ) [FSub_num]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  01:40:00,120 - =====================================================================
+INFO  01:40:00,130 - =====================================================================
+INFO  01:40:00,134 - Generisanje uspesno zavrseno!

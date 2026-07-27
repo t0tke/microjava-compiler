@@ -1,0 +1,67 @@
+INFO  23:31:09,700 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  23:31:09,729 - #2 program
+INFO  23:31:09,729 - #45 T10
+INFO  23:31:09,729 - #3 {
+INFO  23:31:09,730 - #7 void
+INFO  23:31:09,730 - #45 main
+INFO  23:31:09,730 - #9 (
+INFO  23:31:09,730 - #10 )
+INFO  23:31:09,731 - #45 int
+INFO  23:31:09,731 - #45 p
+INFO  23:31:09,731 - #13 ;
+INFO  23:31:09,732 - #45 int
+INFO  23:31:09,732 - #45 p
+INFO  23:31:09,732 - #13 ;
+INFO  23:31:09,733 - #3 {
+INFO  23:31:09,733 - #4 }
+INFO  23:31:09,733 - #4 }
+INFO  23:31:09,735 - Program(
+  ProgramName(
+   T10
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_more(
+          MultiVarDecList_e(
+          ) [MultiVarDecList_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_var(
+             p
+            ) [VarDec_var]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [MultiVarDecList_more]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_var(
+           p
+          ) [VarDec_var]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  23:31:09,746 - =====================================================================
+ERROR 23:31:09,752 - Dvostruka definicija promenljiva: p na liniji 5
+INFO  23:31:09,752 - =====================================================================
+ERROR 23:31:09,752 - Parsiranje NIJE uspesno zavrseno!

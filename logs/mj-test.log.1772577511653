@@ -1,0 +1,77 @@
+INFO  23:35:40,569 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  23:35:40,598 - #2 program
+INFO  23:35:40,598 - #45 T17
+INFO  23:35:40,598 - #3 {
+INFO  23:35:40,599 - #7 void
+INFO  23:35:40,600 - #45 f
+INFO  23:35:40,600 - #9 (
+INFO  23:35:40,600 - #45 int
+INFO  23:35:40,601 - #45 a
+INFO  23:35:40,601 - #14 ,
+INFO  23:35:40,601 - #45 int
+INFO  23:35:40,601 - #45 a
+INFO  23:35:40,602 - #10 )
+INFO  23:35:40,602 - #3 {
+INFO  23:35:40,603 - #4 }
+INFO  23:35:40,603 - #7 void
+INFO  23:35:40,604 - #45 main
+INFO  23:35:40,604 - #9 (
+INFO  23:35:40,604 - #10 )
+INFO  23:35:40,605 - #3 {
+INFO  23:35:40,605 - #4 }
+INFO  23:35:40,605 - #4 }
+INFO  23:35:40,607 - Program(
+  ProgramName(
+   T17
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_more(
+      MethodDecList_e(
+      ) [MethodDecList_e]
+      MethodDec(
+        MethRetAndName_void(
+         f
+        ) [MethRetAndName_void]
+        FormsParList_list(
+          FormsPar_var(
+            Type(
+             int
+            ) [Type]
+           a
+          ) [FormsPar_var]
+          FormsParMore_more(
+            FormsPar_var(
+              Type(
+               int
+              ) [Type]
+             a
+            ) [FormsPar_var]
+            FormsParMore_e(
+            ) [FormsParMore_e]
+          ) [FormsParMore_more]
+        ) [FormsParList_list]
+        MultiVarDecList_e(
+        ) [MultiVarDecList_e]
+        StmtList_e(
+        ) [StmtList_e]
+      ) [MethodDec]
+    ) [MethodDecList_more]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  23:35:40,607 - =====================================================================
+ERROR 23:35:40,611 - Dvostruka definicija formalnog parametra: a na liniji 3
+INFO  23:35:40,611 - =====================================================================
+ERROR 23:35:40,612 - Parsiranje NIJE uspesno zavrseno!

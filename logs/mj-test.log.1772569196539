@@ -1,0 +1,141 @@
+INFO  21:19:32,240 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  21:19:32,270 - #2 program
+INFO  21:19:32,270 - #45 Keske
+INFO  21:19:32,270 - #5 const
+INFO  21:19:32,271 - #45 int
+INFO  21:19:32,271 - #45 pi
+INFO  21:19:32,272 - #15 =
+INFO  21:19:32,272 - #46 3
+INFO  21:19:32,272 - #14 ,
+INFO  21:19:32,273 - #45 g
+INFO  21:19:32,273 - #15 =
+INFO  21:19:32,273 - #46 11
+INFO  21:19:32,273 - #13 ;
+INFO  21:19:32,274 - #45 char
+INFO  21:19:32,274 - #45 x
+INFO  21:19:32,274 - #14 ,
+INFO  21:19:32,275 - #45 y
+INFO  21:19:32,275 - #11 [
+INFO  21:19:32,275 - #12 ]
+INFO  21:19:32,275 - #13 ;
+INFO  21:19:32,275 - #3 {
+INFO  21:19:32,276 - #7 void
+INFO  21:19:32,277 - #45 main
+INFO  21:19:32,287 - #9 (
+INFO  21:19:32,288 - #10 )
+INFO  21:19:32,288 - #45 int
+INFO  21:19:32,289 - #45 a
+INFO  21:19:32,289 - #14 ,
+INFO  21:19:32,289 - #45 b
+INFO  21:19:32,289 - #11 [
+INFO  21:19:32,289 - #12 ]
+INFO  21:19:32,289 - #13 ;
+INFO  21:19:32,289 - #45 int
+INFO  21:19:32,289 - #45 x
+INFO  21:19:32,289 - #11 [
+INFO  21:19:32,289 - #12 ]
+INFO  21:19:32,289 - #14 ,
+INFO  21:19:32,289 - #45 y
+INFO  21:19:32,289 - #13 ;
+INFO  21:19:32,289 - #3 {
+INFO  21:19:32,289 - #4 }
+INFO  21:19:32,290 - #4 }
+INFO  21:19:32,294 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_var(
+    CVE_con(
+      CVE_e(
+      ) [CVE_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         pi
+          Const_n(
+           3
+          ) [Const_n]
+        ) [ConDec]
+        ConDecMore_more(
+          ConDec(
+           g
+            Const_n(
+             11
+            ) [Const_n]
+          ) [ConDec]
+          ConDecMore_e(
+          ) [ConDecMore_e]
+        ) [ConDecMore_more]
+      ) [ConDecList]
+    ) [CVE_con]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDec_var(
+       x
+      ) [VarDec_var]
+      VarDecMore_more(
+        VarDec_array(
+         y
+        ) [VarDec_array]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecMore_more]
+    ) [VarDecList]
+  ) [CVE_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_more(
+          MultiVarDecList_e(
+          ) [MultiVarDecList_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_var(
+             a
+            ) [VarDec_var]
+            VarDecMore_more(
+              VarDec_array(
+               b
+              ) [VarDec_array]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecMore_more]
+          ) [VarDecList]
+        ) [MultiVarDecList_more]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_array(
+           x
+          ) [VarDec_array]
+          VarDecMore_more(
+            VarDec_var(
+             y
+            ) [VarDec_var]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_more]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  21:19:32,294 - =====================================================================
+INFO  21:19:32,299 - =====================================================================
+INFO  21:19:32,300 - Parsiranje uspesno zavrseno!

@@ -1,0 +1,18 @@
+# Eclipse workspace
+.metadata/
+.settings/
+
+# Generisani Java fajlovi
+bin/
+*.class
+
+# Logovi
+logs/
+*.log
+
+# Generisani MicroJava programi
+*.obj
+
+# Sistem
+.DS_Store
+Thumbs.db

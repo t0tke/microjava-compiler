@@ -1,0 +1,58 @@
+INFO  18:18:12,989 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  18:18:13,020 - #2 program
+INFO  18:18:13,020 - #45 Keske
+INFO  18:18:13,020 - #5 const
+INFO  18:18:13,021 - #45 Keske
+INFO  18:18:13,021 - #45 pi
+INFO  18:18:13,022 - #15 =
+INFO  18:18:13,022 - #46 3
+INFO  18:18:13,022 - #13 ;
+INFO  18:18:13,023 - #3 {
+INFO  18:18:13,024 - #7 void
+INFO  18:18:13,024 - #45 main
+INFO  18:18:13,025 - #9 (
+INFO  18:18:13,025 - #10 )
+INFO  18:18:13,025 - #3 {
+INFO  18:18:13,025 - #4 }
+INFO  18:18:13,026 - #4 }
+INFO  18:18:13,028 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_con(
+    CVE_e(
+    ) [CVE_e]
+    ConDecList(
+      Type(
+       Keske
+      ) [Type]
+      ConDec(
+       pi
+        Const_n(
+         3
+        ) [Const_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [CVE_con]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  18:18:13,029 - =====================================================================
+ERROR 18:18:13,033 - Neadekvatan tip podatka: Keske na liniji 3
+INFO  18:18:13,033 - =====================================================================
+ERROR 18:18:13,033 - Parsiranje NIJE uspesno zavrseno!

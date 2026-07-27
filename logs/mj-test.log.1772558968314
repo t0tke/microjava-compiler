@@ -1,0 +1,91 @@
+INFO  18:29:13,880 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  18:29:13,910 - #2 program
+INFO  18:29:13,910 - #45 Keske
+INFO  18:29:13,910 - #5 const
+INFO  18:29:13,911 - #45 int
+INFO  18:29:13,912 - #45 pi
+INFO  18:29:13,914 - #15 =
+INFO  18:29:13,914 - #46 3
+INFO  18:29:13,914 - #14 ,
+INFO  18:29:13,915 - #45 g
+INFO  18:29:13,915 - #15 =
+INFO  18:29:13,915 - #46 11
+INFO  18:29:13,915 - #13 ;
+INFO  18:29:13,915 - #5 const
+INFO  18:29:13,916 - #45 int
+INFO  18:29:13,916 - #45 pi
+INFO  18:29:13,916 - #15 =
+INFO  18:29:13,916 - #46 33
+INFO  18:29:13,916 - #13 ;
+INFO  18:29:13,916 - #3 {
+INFO  18:29:13,916 - #7 void
+INFO  18:29:13,917 - #45 main
+INFO  18:29:13,917 - #9 (
+INFO  18:29:13,917 - #10 )
+INFO  18:29:13,918 - #3 {
+INFO  18:29:13,918 - #4 }
+INFO  18:29:13,919 - #4 }
+INFO  18:29:13,921 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_con(
+    CVE_con(
+      CVE_e(
+      ) [CVE_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         pi
+          Const_n(
+           3
+          ) [Const_n]
+        ) [ConDec]
+        ConDecMore_more(
+          ConDec(
+           g
+            Const_n(
+             11
+            ) [Const_n]
+          ) [ConDec]
+          ConDecMore_e(
+          ) [ConDecMore_e]
+        ) [ConDecMore_more]
+      ) [ConDecList]
+    ) [CVE_con]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       pi
+        Const_n(
+         33
+        ) [Const_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [CVE_con]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  18:29:13,921 - =====================================================================
+ERROR 18:29:13,924 - Dvostruka definicija konstante: pi na liniji 4
+INFO  18:29:13,924 - =====================================================================
+ERROR 18:29:13,925 - Parsiranje NIJE uspesno zavrseno!

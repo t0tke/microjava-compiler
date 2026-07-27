@@ -1,0 +1,171 @@
+INFO  00:22:29,182 - Compiling source file: D:\4_GODINA\PP_MODIFIKACIJE\MJCompiler\test\program.mj
+INFO  00:22:29,217 - #2 program
+INFO  00:22:29,218 - #51 DoWhileUltimate
+INFO  00:22:29,218 - #3 {
+INFO  00:22:29,219 - #7 void
+INFO  00:22:29,219 - #51 main
+INFO  00:22:29,220 - #9 (
+INFO  00:22:29,220 - #10 )
+INFO  00:22:29,220 - #51 int
+INFO  00:22:29,221 - #51 a
+INFO  00:22:29,221 - #15 ,
+INFO  00:22:29,221 - #51 b
+INFO  00:22:29,221 - #14 ;
+INFO  00:22:29,222 - #51 int
+INFO  00:22:29,223 - #51 c
+INFO  00:22:29,223 - #12 [
+INFO  00:22:29,223 - #13 ]
+INFO  00:22:29,223 - #14 ;
+INFO  00:22:29,223 - #3 {
+INFO  00:22:29,223 - #51 c
+INFO  00:22:29,224 - #16 =
+INFO  00:22:29,224 - #8 new
+INFO  00:22:29,225 - #51 int
+INFO  00:22:29,225 - #12 [
+INFO  00:22:29,225 - #52 4
+INFO  00:22:29,225 - #13 ]
+INFO  00:22:29,227 - #14 ;
+INFO  00:22:29,227 - #51 a
+INFO  00:22:29,227 - #16 =
+INFO  00:22:29,227 - #11 max
+INFO  00:22:29,227 - #51 c
+INFO  00:22:29,227 - #14 ;
+INFO  00:22:29,228 - #4 }
+INFO  00:22:29,228 - #4 }
+INFO  00:22:29,233 - Program(
+  ProgramName(
+   DoWhileUltimate
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_more(
+          MultiVarDecList_e(
+          ) [MultiVarDecList_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_var(
+             a
+            ) [VarDec_var]
+            VarDecMore_more(
+              VarDec_var(
+               b
+              ) [VarDec_var]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecMore_more]
+          ) [VarDecList]
+        ) [MultiVarDecList_more]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_array(
+           c
+          ) [VarDec_array]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_more(
+        StmtList_more(
+          StmtList_e(
+          ) [StmtList_e]
+          Statement_ss(
+            Stmt_desig(
+              DesStmt_assign(
+                Des_var(
+                 c
+                ) [Des_var]
+                Assignop(
+                ) [Assignop]
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_newArr(
+                              Type(
+                               int
+                              ) [Type]
+                              Expr_simple(
+                                ExprNoTern(
+                                  AddopTermList_term(
+                                    Term(
+                                      MulopFactorList_factor(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FSub_num(
+                                           4
+                                          ) [FSub_num]
+                                        ) [Factor]
+                                      ) [MulopFactorList_factor]
+                                    ) [Term]
+                                  ) [AddopTermList_term]
+                                ) [ExprNoTern]
+                              ) [Expr_simple]
+                            ) [FSub_newArr]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [DesStmt_assign]
+            ) [Stmt_desig]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_desig(
+            DesStmt_assign(
+              Des_var(
+               a
+              ) [Des_var]
+              Assignop(
+              ) [Assignop]
+              Expr_simple(
+                ExprNoTern(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FSub_des(
+                            Des_max(
+                              DesignatorArrayMax(
+                               c
+                              ) [DesignatorArrayMax]
+                            ) [Des_max]
+                          ) [FSub_des]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+            ) [DesStmt_assign]
+          ) [Stmt_desig]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  00:22:29,233 - =====================================================================
+INFO  00:22:29,240 - Koriscenje lokalne promenljive c na liniji 8
+INFO  00:22:29,241 - Koriscenje lokalne promenljive a na liniji 9

@@ -1,0 +1,58 @@
+INFO  23:29:59,829 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  23:29:59,858 - #2 program
+INFO  23:29:59,858 - #45 T5
+INFO  23:29:59,858 - #5 const
+INFO  23:29:59,859 - #45 int
+INFO  23:29:59,859 - #45 a
+INFO  23:29:59,860 - #15 =
+INFO  23:29:59,860 - #48 c
+INFO  23:29:59,860 - #13 ;
+INFO  23:29:59,861 - #3 {
+INFO  23:29:59,862 - #7 void
+INFO  23:29:59,862 - #45 main
+INFO  23:29:59,862 - #9 (
+INFO  23:29:59,862 - #10 )
+INFO  23:29:59,863 - #3 {
+INFO  23:29:59,863 - #4 }
+INFO  23:29:59,864 - #4 }
+INFO  23:29:59,866 - Program(
+  ProgramName(
+   T5
+  ) [ProgramName]
+  CVE_con(
+    CVE_e(
+    ) [CVE_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       a
+        Const_c(
+         c
+        ) [Const_c]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [CVE_con]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  23:29:59,867 - =====================================================================
+ERROR 23:29:59,871 - Neadekvatna dodela konstanti: a na liniji 2
+INFO  23:29:59,871 - =====================================================================
+ERROR 23:29:59,871 - Parsiranje NIJE uspesno zavrseno!

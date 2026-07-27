@@ -1,0 +1,93 @@
+INFO  20:20:39,547 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  20:20:39,576 - #2 program
+INFO  20:20:39,576 - #45 Keske
+INFO  20:20:39,576 - #5 const
+INFO  20:20:39,577 - #45 int
+INFO  20:20:39,577 - #45 pi
+INFO  20:20:39,577 - #15 =
+INFO  20:20:39,577 - #46 3
+INFO  20:20:39,577 - #14 ,
+INFO  20:20:39,578 - #45 g
+INFO  20:20:39,578 - #15 =
+INFO  20:20:39,578 - #46 11
+INFO  20:20:39,578 - #13 ;
+INFO  20:20:39,579 - #45 char
+INFO  20:20:39,579 - #45 x
+INFO  20:20:39,580 - #14 ,
+INFO  20:20:39,580 - #45 y
+INFO  20:20:39,580 - #11 [
+INFO  20:20:39,580 - #12 ]
+INFO  20:20:39,580 - #13 ;
+INFO  20:20:39,580 - #3 {
+INFO  20:20:39,582 - #7 void
+INFO  20:20:39,582 - #45 main
+INFO  20:20:39,583 - #9 (
+INFO  20:20:39,583 - #10 )
+INFO  20:20:39,584 - #3 {
+INFO  20:20:39,584 - #4 }
+INFO  20:20:39,584 - #4 }
+INFO  20:20:39,587 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_var(
+    CVE_con(
+      CVE_e(
+      ) [CVE_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         pi
+          Const_n(
+           3
+          ) [Const_n]
+        ) [ConDec]
+        ConDecMore_more(
+          ConDec(
+           g
+            Const_n(
+             11
+            ) [Const_n]
+          ) [ConDec]
+          ConDecMore_e(
+          ) [ConDecMore_e]
+        ) [ConDecMore_more]
+      ) [ConDecList]
+    ) [CVE_con]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDec_var(
+       x
+      ) [VarDec_var]
+      VarDecMore_more(
+        VarDec_array(
+         y
+        ) [VarDec_array]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecMore_more]
+    ) [VarDecList]
+  ) [CVE_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  20:20:39,587 - =====================================================================
+INFO  20:20:39,591 - =====================================================================
+INFO  20:20:39,592 - Parsiranje uspesno zavrseno!

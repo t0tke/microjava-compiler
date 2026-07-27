@@ -1,0 +1,146 @@
+INFO  20:30:44,142 - Compiling source file: C:\Users\mihai\OneDrive\Desktop\New folder\MJCompiler\test\program.mj
+INFO  20:30:44,180 - #2 program
+INFO  20:30:44,180 - #52 Test16
+INFO  20:30:44,181 - #3 {
+INFO  20:30:44,182 - #7 void
+INFO  20:30:44,182 - #52 main
+INFO  20:30:44,182 - #9 (
+INFO  20:30:44,182 - #10 )
+INFO  20:30:44,183 - #52 int
+INFO  20:30:44,183 - #52 x
+INFO  20:30:44,184 - #15 ,
+INFO  20:30:44,184 - #52 y
+INFO  20:30:44,184 - #14 ;
+INFO  20:30:44,185 - #3 {
+INFO  20:30:44,185 - #52 x
+INFO  20:30:44,186 - #16 =
+INFO  20:30:44,186 - #53 5
+INFO  20:30:44,187 - #14 ;
+INFO  20:30:44,189 - #30 foreach
+INFO  20:30:44,189 - #9 (
+INFO  20:30:44,190 - #52 y
+INFO  20:30:44,190 - #21 :
+INFO  20:30:44,190 - #52 x
+INFO  20:30:44,190 - #10 )
+INFO  20:30:44,191 - #35 print
+INFO  20:30:44,192 - #9 (
+INFO  20:30:44,192 - #52 y
+INFO  20:30:44,192 - #10 )
+INFO  20:30:44,192 - #14 ;
+INFO  20:30:44,192 - #4 }
+INFO  20:30:44,192 - #4 }
+INFO  20:30:44,197 - Program(
+  ProgramName(
+   Test16
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_e(
+        ) [MultiVarDecList_e]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_var(
+           x
+          ) [VarDec_var]
+          VarDecMore_more(
+            VarDec_var(
+             y
+            ) [VarDec_var]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_more]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_more(
+        StmtList_more(
+          StmtList_e(
+          ) [StmtList_e]
+          Statement_ss(
+            Stmt_desig(
+              DesStmt_assign(
+                Des_var(
+                 x
+                ) [Des_var]
+                Assignop(
+                ) [Assignop]
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_num(
+                             5
+                            ) [FSub_num]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [DesStmt_assign]
+            ) [Stmt_desig]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_foreach(
+            ForeachBegin(
+            ) [ForeachBegin]
+            ForeachLoop(
+             y
+              Des_var(
+               x
+              ) [Des_var]
+            ) [ForeachLoop]
+            ForeachBodyStart(
+            ) [ForeachBodyStart]
+            Statement_ss(
+              Stmt_print(
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_des(
+                              Des_var(
+                               y
+                              ) [Des_var]
+                            ) [FSub_des]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [Stmt_print]
+            ) [Statement_ss]
+          ) [Stmt_foreach]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  20:30:44,197 - =====================================================================
+INFO  20:30:44,206 - Koriscenje lokalne promenljive x na liniji 7
+INFO  20:30:44,206 - Koriscenje lokalne promenljive x na liniji 8
+ERROR 20:30:44,206 - Pokusavas da obilazis ne niz na liniji 8
+INFO  20:30:44,206 - Koriscenje lokalne promenljive y na liniji 9
+INFO  20:30:44,207 - =====================================================================
+ERROR 20:30:44,208 - Parsiranje NIJE uspesno zavrseno!

@@ -1,0 +1,393 @@
+INFO  20:42:38,204 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  20:42:38,235 - #2 program
+INFO  20:42:38,236 - #46 Keske
+INFO  20:42:38,236 - #5 const
+INFO  20:42:38,238 - #46 int
+INFO  20:42:38,238 - #46 pi
+INFO  20:42:38,238 - #15 =
+INFO  20:42:38,238 - #47 3
+INFO  20:42:38,238 - #13 ;
+INFO  20:42:38,240 - #46 int
+INFO  20:42:38,240 - #46 x
+INFO  20:42:38,240 - #14 ,
+INFO  20:42:38,240 - #46 y
+INFO  20:42:38,240 - #11 [
+INFO  20:42:38,240 - #12 ]
+INFO  20:42:38,240 - #13 ;
+INFO  20:42:38,241 - #6 enum
+INFO  20:42:38,241 - #46 E
+INFO  20:42:38,242 - #3 {
+INFO  20:42:38,242 - #46 A
+INFO  20:42:38,242 - #14 ,
+INFO  20:42:38,243 - #46 B
+INFO  20:42:38,243 - #14 ,
+INFO  20:42:38,244 - #46 C
+INFO  20:42:38,244 - #4 }
+INFO  20:42:38,245 - #3 {
+INFO  20:42:38,245 - #7 void
+INFO  20:42:38,246 - #46 main
+INFO  20:42:38,246 - #9 (
+INFO  20:42:38,246 - #10 )
+INFO  20:42:38,246 - #46 int
+INFO  20:42:38,247 - #46 a
+INFO  20:42:38,247 - #14 ,
+INFO  20:42:38,247 - #46 b
+INFO  20:42:38,247 - #14 ,
+INFO  20:42:38,247 - #46 c
+INFO  20:42:38,247 - #11 [
+INFO  20:42:38,247 - #12 ]
+INFO  20:42:38,247 - #13 ;
+INFO  20:42:38,247 - #46 char
+INFO  20:42:38,247 - #46 carr
+INFO  20:42:38,247 - #11 [
+INFO  20:42:38,247 - #12 ]
+INFO  20:42:38,247 - #13 ;
+INFO  20:42:38,247 - #46 E
+INFO  20:42:38,247 - #46 f
+INFO  20:42:38,247 - #13 ;
+INFO  20:42:38,247 - #3 {
+INFO  20:42:38,247 - #46 c
+INFO  20:42:38,248 - #15 =
+INFO  20:42:38,248 - #8 new
+INFO  20:42:38,249 - #46 int
+INFO  20:42:38,249 - #11 [
+INFO  20:42:38,249 - #47 2
+INFO  20:42:38,249 - #12 ]
+INFO  20:42:38,251 - #13 ;
+INFO  20:42:38,251 - #46 c
+INFO  20:42:38,251 - #11 [
+INFO  20:42:38,251 - #47 1
+INFO  20:42:38,251 - #12 ]
+INFO  20:42:38,251 - #15 =
+INFO  20:42:38,252 - #46 E
+INFO  20:42:38,252 - #16 .
+INFO  20:42:38,252 - #46 C
+INFO  20:42:38,253 - #13 ;
+INFO  20:42:38,253 - #46 f
+INFO  20:42:38,253 - #15 =
+INFO  20:42:38,253 - #46 c
+INFO  20:42:38,253 - #11 [
+INFO  20:42:38,253 - #47 1
+INFO  20:42:38,253 - #12 ]
+INFO  20:42:38,253 - #13 ;
+INFO  20:42:38,253 - #29 print
+INFO  20:42:38,253 - #9 (
+INFO  20:42:38,253 - #46 c
+INFO  20:42:38,253 - #16 .
+INFO  20:42:38,253 - #45 length
+INFO  20:42:38,254 - #10 )
+INFO  20:42:38,254 - #13 ;
+INFO  20:42:38,254 - #4 }
+INFO  20:42:38,254 - #4 }
+INFO  20:42:38,260 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_enum(
+    CVE_var(
+      CVE_con(
+        CVE_e(
+        ) [CVE_e]
+        ConDecList(
+          Type(
+           int
+          ) [Type]
+          ConDec(
+           pi
+            Const_n(
+             3
+            ) [Const_n]
+          ) [ConDec]
+          ConDecMore_e(
+          ) [ConDecMore_e]
+        ) [ConDecList]
+      ) [CVE_con]
+      VarDecList(
+        Type(
+         int
+        ) [Type]
+        VarDec_var(
+         x
+        ) [VarDec_var]
+        VarDecMore_more(
+          VarDec_array(
+           y
+          ) [VarDec_array]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecMore_more]
+      ) [VarDecList]
+    ) [CVE_var]
+    EnumDecList(
+      EnumDecName(
+       E
+      ) [EnumDecName]
+      EnumDec(
+       A
+        EnumAssignNumber_e(
+        ) [EnumAssignNumber_e]
+      ) [EnumDec]
+      EnumDecMore_more(
+        EnumDec(
+         B
+          EnumAssignNumber_e(
+          ) [EnumAssignNumber_e]
+        ) [EnumDec]
+        EnumDecMore_more(
+          EnumDec(
+           C
+            EnumAssignNumber_e(
+            ) [EnumAssignNumber_e]
+          ) [EnumDec]
+          EnumDecMore_e(
+          ) [EnumDecMore_e]
+        ) [EnumDecMore_more]
+      ) [EnumDecMore_more]
+    ) [EnumDecList]
+  ) [CVE_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_more(
+          MultiVarDecList_more(
+            MultiVarDecList_e(
+            ) [MultiVarDecList_e]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDec_var(
+               a
+              ) [VarDec_var]
+              VarDecMore_more(
+                VarDec_var(
+                 b
+                ) [VarDec_var]
+                VarDecMore_more(
+                  VarDec_array(
+                   c
+                  ) [VarDec_array]
+                  VarDecMore_e(
+                  ) [VarDecMore_e]
+                ) [VarDecMore_more]
+              ) [VarDecMore_more]
+            ) [VarDecList]
+          ) [MultiVarDecList_more]
+          VarDecList(
+            Type(
+             char
+            ) [Type]
+            VarDec_array(
+             carr
+            ) [VarDec_array]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [MultiVarDecList_more]
+        VarDecList(
+          Type(
+           E
+          ) [Type]
+          VarDec_var(
+           f
+          ) [VarDec_var]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_more(
+        StmtList_more(
+          StmtList_more(
+            StmtList_more(
+              StmtList_e(
+              ) [StmtList_e]
+              Statement_ss(
+                Stmt_desig(
+                  DesStmt_assign(
+                    Des_var(
+                     c
+                    ) [Des_var]
+                    Assignop(
+                    ) [Assignop]
+                    Expr_simple(
+                      ExprNoTern(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_newArr(
+                                  Type(
+                                   int
+                                  ) [Type]
+                                  Expr_simple(
+                                    ExprNoTern(
+                                      AddopTermList_term(
+                                        Term(
+                                          MulopFactorList_factor(
+                                            Factor(
+                                              Unary_e(
+                                              ) [Unary_e]
+                                              FSub_num(
+                                               2
+                                              ) [FSub_num]
+                                            ) [Factor]
+                                          ) [MulopFactorList_factor]
+                                        ) [Term]
+                                      ) [AddopTermList_term]
+                                    ) [ExprNoTern]
+                                  ) [Expr_simple]
+                                ) [FSub_newArr]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [ExprNoTern]
+                    ) [Expr_simple]
+                  ) [DesStmt_assign]
+                ) [Stmt_desig]
+              ) [Statement_ss]
+            ) [StmtList_more]
+            Statement_ss(
+              Stmt_desig(
+                DesStmt_assign(
+                  Des_elem(
+                    DesignatorArrayName(
+                     c
+                    ) [DesignatorArrayName]
+                    Expr_simple(
+                      ExprNoTern(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_num(
+                                 1
+                                ) [FSub_num]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [ExprNoTern]
+                    ) [Expr_simple]
+                  ) [Des_elem]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_simple(
+                    ExprNoTern(
+                      AddopTermList_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FSub_des(
+                                Des_enum(
+                                  DesignatorEnumName(
+                                   E
+                                  ) [DesignatorEnumName]
+                                 C
+                                ) [Des_enum]
+                              ) [FSub_des]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [ExprNoTern]
+                  ) [Expr_simple]
+                ) [DesStmt_assign]
+              ) [Stmt_desig]
+            ) [Statement_ss]
+          ) [StmtList_more]
+          Statement_ss(
+            Stmt_desig(
+              DesStmt_assign(
+                Des_var(
+                 f
+                ) [Des_var]
+                Assignop(
+                ) [Assignop]
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_des(
+                              Des_elem(
+                                DesignatorArrayName(
+                                 c
+                                ) [DesignatorArrayName]
+                                Expr_simple(
+                                  ExprNoTern(
+                                    AddopTermList_term(
+                                      Term(
+                                        MulopFactorList_factor(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            FSub_num(
+                                             1
+                                            ) [FSub_num]
+                                          ) [Factor]
+                                        ) [MulopFactorList_factor]
+                                      ) [Term]
+                                    ) [AddopTermList_term]
+                                  ) [ExprNoTern]
+                                ) [Expr_simple]
+                              ) [Des_elem]
+                            ) [FSub_des]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [DesStmt_assign]
+            ) [Stmt_desig]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_des(
+                          Des_length(
+                            DesignatorArrayLength(
+                             c
+                            ) [DesignatorArrayLength]
+                          ) [Des_length]
+                        ) [FSub_des]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  20:42:38,261 - =====================================================================
+INFO  20:42:38,267 - =====================================================================
+INFO  20:42:38,270 - Generisanje uspesno zavrseno!

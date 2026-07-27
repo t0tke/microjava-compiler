@@ -1,0 +1,144 @@
+INFO  20:19:52,769 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  20:19:52,800 - #2 program
+INFO  20:19:52,801 - #46 Test6
+INFO  20:19:52,801 - #46 char
+INFO  20:19:52,801 - #46 a
+INFO  20:19:52,802 - #11 [
+INFO  20:19:52,802 - #12 ]
+INFO  20:19:52,802 - #13 ;
+INFO  20:19:52,803 - #3 {
+INFO  20:19:52,804 - #7 void
+INFO  20:19:52,804 - #46 main
+INFO  20:19:52,804 - #9 (
+INFO  20:19:52,805 - #10 )
+INFO  20:19:52,805 - #3 {
+INFO  20:19:52,806 - #46 a
+INFO  20:19:52,806 - #15 =
+INFO  20:19:52,806 - #8 new
+INFO  20:19:52,807 - #46 char
+INFO  20:19:52,807 - #11 [
+INFO  20:19:52,807 - #47 8
+INFO  20:19:52,807 - #12 ]
+INFO  20:19:52,809 - #13 ;
+INFO  20:19:52,809 - #29 print
+INFO  20:19:52,809 - #9 (
+INFO  20:19:52,809 - #46 a
+INFO  20:19:52,809 - #16 .
+INFO  20:19:52,810 - #45 length
+INFO  20:19:52,810 - #10 )
+INFO  20:19:52,810 - #13 ;
+INFO  20:19:52,810 - #4 }
+INFO  20:19:52,810 - #4 }
+INFO  20:19:52,815 - Program(
+  ProgramName(
+   Test6
+  ) [ProgramName]
+  CVE_var(
+    CVE_e(
+    ) [CVE_e]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDec_array(
+       a
+      ) [VarDec_array]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [CVE_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_more(
+        StmtList_more(
+          StmtList_e(
+          ) [StmtList_e]
+          Statement_ss(
+            Stmt_desig(
+              DesStmt_assign(
+                Des_var(
+                 a
+                ) [Des_var]
+                Assignop(
+                ) [Assignop]
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_newArr(
+                              Type(
+                               char
+                              ) [Type]
+                              Expr_simple(
+                                ExprNoTern(
+                                  AddopTermList_term(
+                                    Term(
+                                      MulopFactorList_factor(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FSub_num(
+                                           8
+                                          ) [FSub_num]
+                                        ) [Factor]
+                                      ) [MulopFactorList_factor]
+                                    ) [Term]
+                                  ) [AddopTermList_term]
+                                ) [ExprNoTern]
+                              ) [Expr_simple]
+                            ) [FSub_newArr]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [DesStmt_assign]
+            ) [Stmt_desig]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_des(
+                          Des_length(
+                            DesignatorArrayLength(
+                             a
+                            ) [DesignatorArrayLength]
+                          ) [Des_length]
+                        ) [FSub_des]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  20:19:52,816 - =====================================================================
+INFO  20:19:52,821 - =====================================================================
+INFO  20:19:52,823 - Generisanje uspesno zavrseno!

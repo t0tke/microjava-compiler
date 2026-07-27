@@ -1,0 +1,75 @@
+INFO  23:35:00,422 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  23:35:00,458 - #2 program
+INFO  23:35:00,458 - #45 T14
+INFO  23:35:00,458 - #6 enum
+INFO  23:35:00,459 - #45 E
+INFO  23:35:00,460 - #3 {
+INFO  23:35:00,460 - #45 A
+INFO  23:35:00,460 - #4 }
+INFO  23:35:00,462 - #6 enum
+INFO  23:35:00,463 - #45 E
+INFO  23:35:00,463 - #3 {
+INFO  23:35:00,463 - #45 B
+INFO  23:35:00,464 - #4 }
+INFO  23:35:00,464 - #3 {
+INFO  23:35:00,464 - #7 void
+INFO  23:35:00,464 - #45 main
+INFO  23:35:00,464 - #9 (
+INFO  23:35:00,465 - #10 )
+INFO  23:35:00,465 - #3 {
+INFO  23:35:00,465 - #4 }
+INFO  23:35:00,466 - #4 }
+INFO  23:35:00,468 - Program(
+  ProgramName(
+   T14
+  ) [ProgramName]
+  CVE_enum(
+    CVE_enum(
+      CVE_e(
+      ) [CVE_e]
+      EnumDecList(
+        EnumDecName(
+         E
+        ) [EnumDecName]
+        EnumDec(
+         A
+          EnumAssignNumber_e(
+          ) [EnumAssignNumber_e]
+        ) [EnumDec]
+        EnumDecMore_e(
+        ) [EnumDecMore_e]
+      ) [EnumDecList]
+    ) [CVE_enum]
+    EnumDecList(
+      EnumDecName(
+       E
+      ) [EnumDecName]
+      EnumDec(
+       B
+        EnumAssignNumber_e(
+        ) [EnumAssignNumber_e]
+      ) [EnumDec]
+      EnumDecMore_e(
+      ) [EnumDecMore_e]
+    ) [EnumDecList]
+  ) [CVE_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  23:35:00,469 - =====================================================================
+ERROR 23:35:00,474 - Dvostruka definicija enuma: E na liniji 3
+INFO  23:35:00,474 - =====================================================================
+ERROR 23:35:00,475 - Parsiranje NIJE uspesno zavrseno!

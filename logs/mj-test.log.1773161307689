@@ -1,0 +1,479 @@
+INFO  17:45:58,735 - Compiling source file: C:\Users\tm220288\Downloads\PP_MODIFIKACIJE\MJCompiler\test\program.mj
+INFO  17:45:58,768 - #2 program
+INFO  17:45:58,768 - #52 TestNestedSwitch2
+INFO  17:45:58,768 - #3 {
+INFO  17:45:58,769 - #7 void
+INFO  17:45:58,770 - #52 main
+INFO  17:45:58,770 - #9 (
+INFO  17:45:58,770 - #10 )
+INFO  17:45:58,770 - #52 int
+INFO  17:45:58,771 - #52 x
+INFO  17:45:58,771 - #15 ,
+INFO  17:45:58,771 - #52 y
+INFO  17:45:58,771 - #14 ;
+INFO  17:45:58,772 - #3 {
+INFO  17:45:58,772 - #52 x
+INFO  17:45:58,773 - #16 =
+INFO  17:45:58,773 - #53 2
+INFO  17:45:58,773 - #14 ;
+INFO  17:45:58,773 - #52 y
+INFO  17:45:58,773 - #16 =
+INFO  17:45:58,773 - #53 8
+INFO  17:45:58,773 - #14 ;
+INFO  17:45:58,773 - #26 switch
+INFO  17:45:58,773 - #9 (
+INFO  17:45:58,776 - #52 x
+INFO  17:45:58,776 - #10 )
+INFO  17:45:58,776 - #3 {
+INFO  17:45:58,776 - #27 case
+INFO  17:45:58,778 - #53 1
+INFO  17:45:58,778 - #21 :
+INFO  17:45:58,778 - #35 print
+INFO  17:45:58,778 - #9 (
+INFO  17:45:58,779 - #53 101
+INFO  17:45:58,779 - #10 )
+INFO  17:45:58,779 - #14 ;
+INFO  17:45:58,779 - #29 break
+INFO  17:45:58,779 - #14 ;
+INFO  17:45:58,779 - #27 case
+INFO  17:45:58,781 - #53 2
+INFO  17:45:58,781 - #21 :
+INFO  17:45:58,781 - #26 switch
+INFO  17:45:58,781 - #9 (
+INFO  17:45:58,781 - #52 y
+INFO  17:45:58,781 - #10 )
+INFO  17:45:58,781 - #3 {
+INFO  17:45:58,781 - #27 case
+INFO  17:45:58,781 - #53 5
+INFO  17:45:58,781 - #21 :
+INFO  17:45:58,781 - #35 print
+INFO  17:45:58,781 - #9 (
+INFO  17:45:58,781 - #53 205
+INFO  17:45:58,781 - #10 )
+INFO  17:45:58,781 - #14 ;
+INFO  17:45:58,782 - #29 break
+INFO  17:45:58,782 - #14 ;
+INFO  17:45:58,782 - #27 case
+INFO  17:45:58,782 - #53 8
+INFO  17:45:58,782 - #21 :
+INFO  17:45:58,782 - #35 print
+INFO  17:45:58,782 - #9 (
+INFO  17:45:58,782 - #53 208
+INFO  17:45:58,782 - #10 )
+INFO  17:45:58,782 - #14 ;
+INFO  17:45:58,782 - #29 break
+INFO  17:45:58,782 - #14 ;
+INFO  17:45:58,782 - #4 }
+INFO  17:45:58,783 - #35 print
+INFO  17:45:58,783 - #9 (
+INFO  17:45:58,783 - #53 220
+INFO  17:45:58,783 - #10 )
+INFO  17:45:58,783 - #14 ;
+INFO  17:45:58,783 - #29 break
+INFO  17:45:58,783 - #14 ;
+INFO  17:45:58,783 - #27 case
+INFO  17:45:58,783 - #53 3
+INFO  17:45:58,783 - #21 :
+INFO  17:45:58,783 - #35 print
+INFO  17:45:58,783 - #9 (
+INFO  17:45:58,783 - #53 303
+INFO  17:45:58,783 - #10 )
+INFO  17:45:58,783 - #14 ;
+INFO  17:45:58,783 - #29 break
+INFO  17:45:58,783 - #14 ;
+INFO  17:45:58,783 - #4 }
+INFO  17:45:58,784 - #35 print
+INFO  17:45:58,784 - #9 (
+INFO  17:45:58,784 - #53 999
+INFO  17:45:58,784 - #10 )
+INFO  17:45:58,784 - #14 ;
+INFO  17:45:58,784 - #4 }
+INFO  17:45:58,784 - #4 }
+INFO  17:45:58,788 - Program(
+  ProgramName(
+   TestNestedSwitch2
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_e(
+        ) [MultiVarDecList_e]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_var(
+           x
+          ) [VarDec_var]
+          VarDecMore_more(
+            VarDec_var(
+             y
+            ) [VarDec_var]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_more]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_more(
+        StmtList_more(
+          StmtList_more(
+            StmtList_more(
+              StmtList_e(
+              ) [StmtList_e]
+              Statement_ss(
+                Stmt_desig(
+                  DesStmt_assign(
+                    Des_var(
+                     x
+                    ) [Des_var]
+                    Assignop(
+                    ) [Assignop]
+                    Expr_simple(
+                      ExprNoTern(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_num(
+                                 2
+                                ) [FSub_num]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [ExprNoTern]
+                    ) [Expr_simple]
+                  ) [DesStmt_assign]
+                ) [Stmt_desig]
+              ) [Statement_ss]
+            ) [StmtList_more]
+            Statement_ss(
+              Stmt_desig(
+                DesStmt_assign(
+                  Des_var(
+                   y
+                  ) [Des_var]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_simple(
+                    ExprNoTern(
+                      AddopTermList_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FSub_num(
+                               8
+                              ) [FSub_num]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [ExprNoTern]
+                  ) [Expr_simple]
+                ) [DesStmt_assign]
+              ) [Stmt_desig]
+            ) [Statement_ss]
+          ) [StmtList_more]
+          Statement_ss(
+            Stmt_switch(
+              SwitchBegin(
+              ) [SwitchBegin]
+              Expr_simple(
+                ExprNoTern(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FSub_des(
+                            Des_var(
+                             x
+                            ) [Des_var]
+                          ) [FSub_des]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+              CaseList_list(
+                CaseList_list(
+                  CaseList_list(
+                    CaseList_e(
+                    ) [CaseList_e]
+                    SwCase(
+                      CaseBegin_case(
+                       1
+                      ) [CaseBegin_case]
+                      StmtList_more(
+                        StmtList_more(
+                          StmtList_e(
+                          ) [StmtList_e]
+                          Statement_ss(
+                            Stmt_print(
+                              Expr_simple(
+                                ExprNoTern(
+                                  AddopTermList_term(
+                                    Term(
+                                      MulopFactorList_factor(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FSub_num(
+                                           101
+                                          ) [FSub_num]
+                                        ) [Factor]
+                                      ) [MulopFactorList_factor]
+                                    ) [Term]
+                                  ) [AddopTermList_term]
+                                ) [ExprNoTern]
+                              ) [Expr_simple]
+                            ) [Stmt_print]
+                          ) [Statement_ss]
+                        ) [StmtList_more]
+                        Statement_ss(
+                          Stmt_break(
+                          ) [Stmt_break]
+                        ) [Statement_ss]
+                      ) [StmtList_more]
+                      CaseEnd(
+                      ) [CaseEnd]
+                    ) [SwCase]
+                  ) [CaseList_list]
+                  SwCase(
+                    CaseBegin_case(
+                     2
+                    ) [CaseBegin_case]
+                    StmtList_more(
+                      StmtList_more(
+                        StmtList_more(
+                          StmtList_e(
+                          ) [StmtList_e]
+                          Statement_ss(
+                            Stmt_switch(
+                              SwitchBegin(
+                              ) [SwitchBegin]
+                              Expr_simple(
+                                ExprNoTern(
+                                  AddopTermList_term(
+                                    Term(
+                                      MulopFactorList_factor(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FSub_des(
+                                            Des_var(
+                                             y
+                                            ) [Des_var]
+                                          ) [FSub_des]
+                                        ) [Factor]
+                                      ) [MulopFactorList_factor]
+                                    ) [Term]
+                                  ) [AddopTermList_term]
+                                ) [ExprNoTern]
+                              ) [Expr_simple]
+                              CaseList_list(
+                                CaseList_list(
+                                  CaseList_e(
+                                  ) [CaseList_e]
+                                  SwCase(
+                                    CaseBegin_case(
+                                     5
+                                    ) [CaseBegin_case]
+                                    StmtList_more(
+                                      StmtList_more(
+                                        StmtList_e(
+                                        ) [StmtList_e]
+                                        Statement_ss(
+                                          Stmt_print(
+                                            Expr_simple(
+                                              ExprNoTern(
+                                                AddopTermList_term(
+                                                  Term(
+                                                    MulopFactorList_factor(
+                                                      Factor(
+                                                        Unary_e(
+                                                        ) [Unary_e]
+                                                        FSub_num(
+                                                         205
+                                                        ) [FSub_num]
+                                                      ) [Factor]
+                                                    ) [MulopFactorList_factor]
+                                                  ) [Term]
+                                                ) [AddopTermList_term]
+                                              ) [ExprNoTern]
+                                            ) [Expr_simple]
+                                          ) [Stmt_print]
+                                        ) [Statement_ss]
+                                      ) [StmtList_more]
+                                      Statement_ss(
+                                        Stmt_break(
+                                        ) [Stmt_break]
+                                      ) [Statement_ss]
+                                    ) [StmtList_more]
+                                    CaseEnd(
+                                    ) [CaseEnd]
+                                  ) [SwCase]
+                                ) [CaseList_list]
+                                SwCase(
+                                  CaseBegin_case(
+                                   8
+                                  ) [CaseBegin_case]
+                                  StmtList_more(
+                                    StmtList_more(
+                                      StmtList_e(
+                                      ) [StmtList_e]
+                                      Statement_ss(
+                                        Stmt_print(
+                                          Expr_simple(
+                                            ExprNoTern(
+                                              AddopTermList_term(
+                                                Term(
+                                                  MulopFactorList_factor(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      FSub_num(
+                                                       208
+                                                      ) [FSub_num]
+                                                    ) [Factor]
+                                                  ) [MulopFactorList_factor]
+                                                ) [Term]
+                                              ) [AddopTermList_term]
+                                            ) [ExprNoTern]
+                                          ) [Expr_simple]
+                                        ) [Stmt_print]
+                                      ) [Statement_ss]
+                                    ) [StmtList_more]
+                                    Statement_ss(
+                                      Stmt_break(
+                                      ) [Stmt_break]
+                                    ) [Statement_ss]
+                                  ) [StmtList_more]
+                                  CaseEnd(
+                                  ) [CaseEnd]
+                                ) [SwCase]
+                              ) [CaseList_list]
+                            ) [Stmt_switch]
+                          ) [Statement_ss]
+                        ) [StmtList_more]
+                        Statement_ss(
+                          Stmt_print(
+                            Expr_simple(
+                              ExprNoTern(
+                                AddopTermList_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FSub_num(
+                                         220
+                                        ) [FSub_num]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [ExprNoTern]
+                            ) [Expr_simple]
+                          ) [Stmt_print]
+                        ) [Statement_ss]
+                      ) [StmtList_more]
+                      Statement_ss(
+                        Stmt_break(
+                        ) [Stmt_break]
+                      ) [Statement_ss]
+                    ) [StmtList_more]
+                    CaseEnd(
+                    ) [CaseEnd]
+                  ) [SwCase]
+                ) [CaseList_list]
+                SwCase(
+                  CaseBegin_case(
+                   3
+                  ) [CaseBegin_case]
+                  StmtList_more(
+                    StmtList_more(
+                      StmtList_e(
+                      ) [StmtList_e]
+                      Statement_ss(
+                        Stmt_print(
+                          Expr_simple(
+                            ExprNoTern(
+                              AddopTermList_term(
+                                Term(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      FSub_num(
+                                       303
+                                      ) [FSub_num]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                ) [Term]
+                              ) [AddopTermList_term]
+                            ) [ExprNoTern]
+                          ) [Expr_simple]
+                        ) [Stmt_print]
+                      ) [Statement_ss]
+                    ) [StmtList_more]
+                    Statement_ss(
+                      Stmt_break(
+                      ) [Stmt_break]
+                    ) [Statement_ss]
+                  ) [StmtList_more]
+                  CaseEnd(
+                  ) [CaseEnd]
+                ) [SwCase]
+              ) [CaseList_list]
+            ) [Stmt_switch]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_num(
+                         999
+                        ) [FSub_num]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  17:45:58,788 - =====================================================================
+INFO  17:45:58,793 - Koriscenje lokalne promenljive x na liniji 6
+INFO  17:45:58,793 - Koriscenje lokalne promenljive y na liniji 7
+INFO  17:45:58,793 - Koriscenje lokalne promenljive x na liniji 9
+INFO  17:45:58,795 - Koriscenje lokalne promenljive y na liniji 14
+ERROR 17:45:58,795 - Break naredba se nije desila u okviru for-a ili case-a.
+INFO  17:45:58,795 - =====================================================================
+ERROR 17:45:58,795 - Parsiranje NIJE uspesno zavrseno!

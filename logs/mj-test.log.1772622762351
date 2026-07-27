@@ -1,0 +1,211 @@
+INFO  11:39:33,441 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  11:39:33,471 - #2 program
+INFO  11:39:33,471 - #45 Keske
+INFO  11:39:33,471 - #5 const
+INFO  11:39:33,472 - #45 int
+INFO  11:39:33,472 - #45 pi
+INFO  11:39:33,473 - #15 =
+INFO  11:39:33,473 - #46 3
+INFO  11:39:33,473 - #14 ,
+INFO  11:39:33,473 - #45 g
+INFO  11:39:33,473 - #15 =
+INFO  11:39:33,473 - #46 11
+INFO  11:39:33,474 - #13 ;
+INFO  11:39:33,474 - #45 char
+INFO  11:39:33,475 - #45 x
+INFO  11:39:33,475 - #14 ,
+INFO  11:39:33,475 - #45 y
+INFO  11:39:33,475 - #11 [
+INFO  11:39:33,475 - #12 ]
+INFO  11:39:33,475 - #13 ;
+INFO  11:39:33,476 - #5 const
+INFO  11:39:33,477 - #45 bool
+INFO  11:39:33,477 - #45 t
+INFO  11:39:33,477 - #15 =
+INFO  11:39:33,477 - #47 1
+INFO  11:39:33,477 - #13 ;
+INFO  11:39:33,477 - #3 {
+INFO  11:39:33,477 - #7 void
+INFO  11:39:33,478 - #45 maiN
+INFO  11:39:33,478 - #9 (
+INFO  11:39:33,478 - #10 )
+INFO  11:39:33,479 - #45 int
+INFO  11:39:33,479 - #45 a
+INFO  11:39:33,479 - #14 ,
+INFO  11:39:33,479 - #45 b
+INFO  11:39:33,479 - #11 [
+INFO  11:39:33,479 - #12 ]
+INFO  11:39:33,479 - #13 ;
+INFO  11:39:33,479 - #45 int
+INFO  11:39:33,480 - #45 x
+INFO  11:39:33,480 - #11 [
+INFO  11:39:33,480 - #12 ]
+INFO  11:39:33,480 - #14 ,
+INFO  11:39:33,480 - #45 y
+INFO  11:39:33,480 - #13 ;
+INFO  11:39:33,480 - #45 char
+INFO  11:39:33,480 - #45 eol
+INFO  11:39:33,480 - #13 ;
+INFO  11:39:33,480 - #3 {
+INFO  11:39:33,480 - #28 print
+INFO  11:39:33,481 - #9 (
+INFO  11:39:33,481 - #45 a
+INFO  11:39:33,481 - #16 .
+INFO  11:39:33,481 - #45 BOJA
+INFO  11:39:33,482 - #10 )
+INFO  11:39:33,483 - #13 ;
+INFO  11:39:33,483 - #4 }
+INFO  11:39:33,484 - #4 }
+INFO  11:39:33,488 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_con(
+    CVE_var(
+      CVE_con(
+        CVE_e(
+        ) [CVE_e]
+        ConDecList(
+          Type(
+           int
+          ) [Type]
+          ConDec(
+           pi
+            Const_n(
+             3
+            ) [Const_n]
+          ) [ConDec]
+          ConDecMore_more(
+            ConDec(
+             g
+              Const_n(
+               11
+              ) [Const_n]
+            ) [ConDec]
+            ConDecMore_e(
+            ) [ConDecMore_e]
+          ) [ConDecMore_more]
+        ) [ConDecList]
+      ) [CVE_con]
+      VarDecList(
+        Type(
+         char
+        ) [Type]
+        VarDec_var(
+         x
+        ) [VarDec_var]
+        VarDecMore_more(
+          VarDec_array(
+           y
+          ) [VarDec_array]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecMore_more]
+      ) [VarDecList]
+    ) [CVE_var]
+    ConDecList(
+      Type(
+       bool
+      ) [Type]
+      ConDec(
+       t
+        Const_b(
+         1
+        ) [Const_b]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [CVE_con]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       maiN
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_more(
+          MultiVarDecList_more(
+            MultiVarDecList_e(
+            ) [MultiVarDecList_e]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDec_var(
+               a
+              ) [VarDec_var]
+              VarDecMore_more(
+                VarDec_array(
+                 b
+                ) [VarDec_array]
+                VarDecMore_e(
+                ) [VarDecMore_e]
+              ) [VarDecMore_more]
+            ) [VarDecList]
+          ) [MultiVarDecList_more]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_array(
+             x
+            ) [VarDec_array]
+            VarDecMore_more(
+              VarDec_var(
+               y
+              ) [VarDec_var]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecMore_more]
+          ) [VarDecList]
+        ) [MultiVarDecList_more]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDec_var(
+           eol
+          ) [VarDec_var]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_more(
+        StmtList_e(
+        ) [StmtList_e]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_des(
+                          Des_enum(
+                            DesignatorEnumName(
+                             a
+                            ) [DesignatorEnumName]
+                           BOJA
+                          ) [Des_enum]
+                        ) [FSub_des]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  11:39:33,488 - =====================================================================
+ERROR 11:39:33,493 - Neadekvatna promenljiva enuma: a na liniji 11

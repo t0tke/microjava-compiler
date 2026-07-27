@@ -1,0 +1,166 @@
+INFO  20:01:17,135 - Compiling source file: D:\4_GODINA\PP_MODIFIKACIJE\MJCompiler\test\program.mj
+INFO  20:01:17,165 - #2 program
+INFO  20:01:17,165 - #50 Test1
+INFO  20:01:17,165 - #3 {
+INFO  20:01:17,166 - #7 void
+INFO  20:01:17,166 - #50 main
+INFO  20:01:17,167 - #9 (
+INFO  20:01:17,167 - #10 )
+INFO  20:01:17,167 - #50 int
+INFO  20:01:17,168 - #50 x
+INFO  20:01:17,168 - #13 ;
+INFO  20:01:17,169 - #3 {
+INFO  20:01:17,170 - #50 x
+INFO  20:01:17,170 - #15 =
+INFO  20:01:17,170 - #51 0
+INFO  20:01:17,171 - #13 ;
+INFO  20:01:17,172 - #17 do
+INFO  20:01:17,173 - #33 print
+INFO  20:01:17,173 - #9 (
+INFO  20:01:17,173 - #50 x
+INFO  20:01:17,174 - #10 )
+INFO  20:01:17,174 - #13 ;
+INFO  20:01:17,174 - #50 x
+ERROR 20:01:17,174 - 
+Sintaksna greska na liniji 11
+INFO  20:01:17,174 - #34 ++
+INFO  20:01:17,174 - #13 ;
+INFO  20:01:17,174 - #18 while
+INFO  20:01:17,175 - #9 (
+INFO  20:01:17,175 - #50 x
+ERROR 20:01:17,178 - Izvrsen oporavak do ; u liniji 8
+INFO  20:01:17,179 - #48 <
+INFO  20:01:17,179 - #51 5
+INFO  20:01:17,180 - #10 )
+INFO  20:01:17,181 - #13 ;
+INFO  20:01:17,181 - #4 }
+INFO  20:01:17,182 - #4 }
+INFO  20:01:17,185 - Program(
+  ProgramName(
+   Test1
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_e(
+        ) [MultiVarDecList_e]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_var(
+           x
+          ) [VarDec_var]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_more(
+        StmtList_more(
+          StmtList_e(
+          ) [StmtList_e]
+          Statement_ss(
+            Stmt_desig(
+              DesStmt_assign(
+                Des_var(
+                 x
+                ) [Des_var]
+                Assignop(
+                ) [Assignop]
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_num(
+                             0
+                            ) [FSub_num]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [DesStmt_assign]
+            ) [Stmt_desig]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_dowhile(
+            DoWhileStart(
+            ) [DoWhileStart]
+            StartDoWhileBody(
+            ) [StartDoWhileBody]
+            Statement_ss(
+              Stmt_desig(
+                DesStmt_error(
+                ) [DesStmt_error]
+              ) [Stmt_desig]
+            ) [Statement_ss]
+            Condition(
+              CondTermList_ct(
+                CondTerm(
+                  CondFactList_cf(
+                    CondFact_relop(
+                      ExprNoTern(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_des(
+                                  Des_var(
+                                   x
+                                  ) [Des_var]
+                                ) [FSub_des]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [ExprNoTern]
+                      Rel_lt(
+                      ) [Rel_lt]
+                      ExprNoTern(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_num(
+                                 5
+                                ) [FSub_num]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [ExprNoTern]
+                    ) [CondFact_relop]
+                  ) [CondFactList_cf]
+                ) [CondTerm]
+              ) [CondTermList_ct]
+            ) [Condition]
+          ) [Stmt_dowhile]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  20:01:17,186 - =====================================================================
+INFO  20:01:17,192 - Koriscenje lokalne promenljive x na liniji 7
+INFO  20:01:17,193 - Koriscenje lokalne promenljive x na liniji 12
+INFO  20:01:17,193 - =====================================================================
+ERROR 20:01:17,194 - Parsiranje NIJE uspesno zavrseno!

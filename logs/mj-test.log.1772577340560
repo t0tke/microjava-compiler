@@ -1,0 +1,126 @@
+INFO  23:35:26,277 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  23:35:26,307 - #2 program
+INFO  23:35:26,307 - #45 T16
+INFO  23:35:26,307 - #3 {
+INFO  23:35:26,307 - #45 int
+INFO  23:35:26,308 - #45 f
+INFO  23:35:26,308 - #9 (
+INFO  23:35:26,309 - #45 int
+INFO  23:35:26,309 - #45 a
+INFO  23:35:26,309 - #14 ,
+INFO  23:35:26,309 - #45 int
+INFO  23:35:26,309 - #45 b
+INFO  23:35:26,309 - #10 )
+INFO  23:35:26,310 - #3 {
+INFO  23:35:26,310 - #26 return
+INFO  23:35:26,311 - #45 a
+INFO  23:35:26,311 - #33 +
+INFO  23:35:26,312 - #45 b
+INFO  23:35:26,313 - #13 ;
+INFO  23:35:26,313 - #4 }
+INFO  23:35:26,314 - #7 void
+INFO  23:35:26,314 - #45 main
+INFO  23:35:26,314 - #9 (
+INFO  23:35:26,315 - #10 )
+INFO  23:35:26,316 - #3 {
+INFO  23:35:26,316 - #4 }
+INFO  23:35:26,316 - #4 }
+INFO  23:35:26,319 - Program(
+  ProgramName(
+   T16
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_more(
+      MethodDecList_e(
+      ) [MethodDecList_e]
+      MethodDec(
+        MethRetAndName_type(
+          Type(
+           int
+          ) [Type]
+         f
+        ) [MethRetAndName_type]
+        FormsParList_list(
+          FormsPar_var(
+            Type(
+             int
+            ) [Type]
+           a
+          ) [FormsPar_var]
+          FormsParMore_more(
+            FormsPar_var(
+              Type(
+               int
+              ) [Type]
+             b
+            ) [FormsPar_var]
+            FormsParMore_e(
+            ) [FormsParMore_e]
+          ) [FormsParMore_more]
+        ) [FormsParList_list]
+        MultiVarDecList_e(
+        ) [MultiVarDecList_e]
+        StmtList_more(
+          StmtList_e(
+          ) [StmtList_e]
+          Statement_ss(
+            Stmt_returnE(
+              Expr_simple(
+                ExprNoTern(
+                  AddopTermList_add(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_des(
+                              Des_var(
+                               a
+                              ) [Des_var]
+                            ) [FSub_des]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                    Add_plus(
+                    ) [Add_plus]
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FSub_des(
+                            Des_var(
+                             b
+                            ) [Des_var]
+                          ) [FSub_des]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_add]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+            ) [Stmt_returnE]
+          ) [Statement_ss]
+        ) [StmtList_more]
+      ) [MethodDec]
+    ) [MethodDecList_more]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  23:35:26,319 - =====================================================================
+INFO  23:35:26,324 - =====================================================================
+INFO  23:35:26,325 - Parsiranje uspesno zavrseno!

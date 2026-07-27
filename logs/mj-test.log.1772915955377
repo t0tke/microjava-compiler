@@ -1,0 +1,142 @@
+INFO  21:37:57,441 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  21:37:57,472 - #2 program
+INFO  21:37:57,473 - #46 Test
+INFO  21:37:57,473 - #3 {
+INFO  21:37:57,473 - #7 void
+INFO  21:37:57,475 - #46 f
+INFO  21:37:57,475 - #9 (
+INFO  21:37:57,475 - #46 int
+INFO  21:37:57,475 - #46 a
+INFO  21:37:57,475 - #14 ,
+INFO  21:37:57,475 - #14 ,
+ERROR 21:37:57,475 - 
+Sintaksna greska na liniji 3
+INFO  21:37:57,475 - #46 int
+INFO  21:37:57,475 - #46 c
+INFO  21:37:57,475 - #10 )
+ERROR 21:37:57,479 - Izvrsen oporavak do , ili ) u liniji 3
+INFO  21:37:57,480 - #3 {
+INFO  21:37:57,482 - #29 print
+INFO  21:37:57,482 - #9 (
+INFO  21:37:57,482 - #46 a
+INFO  21:37:57,482 - #10 )
+INFO  21:37:57,485 - #13 ;
+INFO  21:37:57,485 - #4 }
+INFO  21:37:57,485 - #7 void
+INFO  21:37:57,486 - #46 main
+INFO  21:37:57,486 - #9 (
+INFO  21:37:57,486 - #10 )
+INFO  21:37:57,487 - #3 {
+INFO  21:37:57,487 - #29 print
+INFO  21:37:57,487 - #9 (
+INFO  21:37:57,487 - #47 1
+INFO  21:37:57,487 - #10 )
+INFO  21:37:57,487 - #13 ;
+INFO  21:37:57,487 - #4 }
+INFO  21:37:57,487 - #4 }
+INFO  21:37:57,490 - Program(
+  ProgramName(
+   Test
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_more(
+      MethodDecList_e(
+      ) [MethodDecList_e]
+      MethodDec(
+        MethRetAndName_void(
+         f
+        ) [MethRetAndName_void]
+        FormsParList_list(
+          FormsPar_var(
+            Type(
+             int
+            ) [Type]
+           a
+          ) [FormsPar_var]
+          FormsParMore_more(
+            FormPar_error(
+            ) [FormPar_error]
+            FormsParMore_more(
+              FormsPar_var(
+                Type(
+                 int
+                ) [Type]
+               c
+              ) [FormsPar_var]
+              FormsParMore_e(
+              ) [FormsParMore_e]
+            ) [FormsParMore_more]
+          ) [FormsParMore_more]
+        ) [FormsParList_list]
+        MultiVarDecList_e(
+        ) [MultiVarDecList_e]
+        StmtList_more(
+          StmtList_e(
+          ) [StmtList_e]
+          Statement_ss(
+            Stmt_print(
+              Expr_simple(
+                ExprNoTern(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FSub_des(
+                            Des_var(
+                             a
+                            ) [Des_var]
+                          ) [FSub_des]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+            ) [Stmt_print]
+          ) [Statement_ss]
+        ) [StmtList_more]
+      ) [MethodDec]
+    ) [MethodDecList_more]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_more(
+        StmtList_e(
+        ) [StmtList_e]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_num(
+                         1
+                        ) [FSub_num]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  21:37:57,491 - =====================================================================
+INFO  21:37:57,497 - =====================================================================
+ERROR 21:37:57,497 - Parsiranje NIJE uspesno zavrseno!

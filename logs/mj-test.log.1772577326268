@@ -1,0 +1,71 @@
+INFO  23:35:14,412 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  23:35:14,444 - #2 program
+INFO  23:35:14,444 - #45 T15
+INFO  23:35:14,444 - #6 enum
+INFO  23:35:14,445 - #45 E
+INFO  23:35:14,445 - #3 {
+INFO  23:35:14,446 - #45 A
+INFO  23:35:14,446 - #15 =
+INFO  23:35:14,446 - #46 1
+INFO  23:35:14,446 - #14 ,
+INFO  23:35:14,447 - #45 B
+INFO  23:35:14,447 - #15 =
+INFO  23:35:14,447 - #46 1
+INFO  23:35:14,447 - #4 }
+INFO  23:35:14,448 - #3 {
+INFO  23:35:14,448 - #7 void
+INFO  23:35:14,449 - #45 main
+INFO  23:35:14,449 - #9 (
+INFO  23:35:14,449 - #10 )
+INFO  23:35:14,449 - #3 {
+INFO  23:35:14,450 - #4 }
+INFO  23:35:14,450 - #4 }
+INFO  23:35:14,453 - Program(
+  ProgramName(
+   T15
+  ) [ProgramName]
+  CVE_enum(
+    CVE_e(
+    ) [CVE_e]
+    EnumDecList(
+      EnumDecName(
+       E
+      ) [EnumDecName]
+      EnumDec(
+       A
+        EnumAssignNumber_assign(
+         1
+        ) [EnumAssignNumber_assign]
+      ) [EnumDec]
+      EnumDecMore_more(
+        EnumDec(
+         B
+          EnumAssignNumber_assign(
+           1
+          ) [EnumAssignNumber_assign]
+        ) [EnumDec]
+        EnumDecMore_e(
+        ) [EnumDecMore_e]
+      ) [EnumDecMore_more]
+    ) [EnumDecList]
+  ) [CVE_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  23:35:14,464 - =====================================================================
+ERROR 23:35:14,469 - Enum vrednost vec postoji: na liniji 2
+INFO  23:35:14,470 - =====================================================================
+ERROR 23:35:14,470 - Parsiranje NIJE uspesno zavrseno!

@@ -1,0 +1,38 @@
+INFO  19:49:04,239 - Compiling source file: D:\4_GODINA\PP_MODIFIKACIJE\MJCompiler\test\program.mj
+INFO  19:49:04,273 - #2 program
+INFO  19:49:04,273 - #50 Test1
+INFO  19:49:04,273 - #3 {
+INFO  19:49:04,274 - #7 void
+INFO  19:49:04,274 - #50 main
+INFO  19:49:04,274 - #9 (
+INFO  19:49:04,274 - #10 )
+INFO  19:49:04,275 - #50 int
+INFO  19:49:04,276 - #50 x
+INFO  19:49:04,276 - #13 ;
+INFO  19:49:04,277 - #3 {
+INFO  19:49:04,278 - #50 x
+INFO  19:49:04,278 - #15 =
+INFO  19:49:04,278 - #51 0
+INFO  19:49:04,279 - #13 ;
+INFO  19:49:04,280 - #17 do
+INFO  19:49:04,280 - #33 print
+INFO  19:49:04,281 - #9 (
+INFO  19:49:04,281 - #50 x
+INFO  19:49:04,281 - #34 ++
+ERROR 19:49:04,281 - 
+Sintaksna greska na liniji 10
+INFO  19:49:04,282 - #10 )
+INFO  19:49:04,282 - #13 ;
+INFO  19:49:04,282 - #18 while
+INFO  19:49:04,282 - #9 (
+INFO  19:49:04,282 - #50 x
+ERROR 19:49:04,285 - Izvrsen oporavak do ; u liniji 8
+INFO  19:49:04,286 - #48 <
+INFO  19:49:04,286 - #51 5
+INFO  19:49:04,286 - #10 )
+ERROR 19:49:04,288 - 
+Sintaksna greska na liniji 11
+INFO  19:49:04,288 - #13 ;
+INFO  19:49:04,288 - #4 }
+INFO  19:49:04,288 - #4 }
+ERROR 19:49:04,288 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 13

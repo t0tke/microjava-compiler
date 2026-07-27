@@ -1,0 +1,85 @@
+INFO  23:32:05,872 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  23:32:05,900 - #2 program
+INFO  23:32:05,901 - #45 T12
+INFO  23:32:05,901 - #6 enum
+INFO  23:32:05,902 - #45 E
+INFO  23:32:05,902 - #3 {
+INFO  23:32:05,902 - #45 A
+INFO  23:32:05,902 - #14 ,
+INFO  23:32:05,904 - #45 B
+INFO  23:32:05,904 - #15 =
+INFO  23:32:05,904 - #46 5
+INFO  23:32:05,904 - #14 ,
+INFO  23:32:05,904 - #45 C
+INFO  23:32:05,904 - #14 ,
+INFO  23:32:05,904 - #45 D
+INFO  23:32:05,905 - #4 }
+INFO  23:32:05,905 - #3 {
+INFO  23:32:05,906 - #7 void
+INFO  23:32:05,906 - #45 main
+INFO  23:32:05,907 - #9 (
+INFO  23:32:05,907 - #10 )
+INFO  23:32:05,907 - #3 {
+INFO  23:32:05,908 - #4 }
+INFO  23:32:05,908 - #4 }
+INFO  23:32:05,910 - Program(
+  ProgramName(
+   T12
+  ) [ProgramName]
+  CVE_enum(
+    CVE_e(
+    ) [CVE_e]
+    EnumDecList(
+      EnumDecName(
+       E
+      ) [EnumDecName]
+      EnumDec(
+       A
+        EnumAssignNumber_e(
+        ) [EnumAssignNumber_e]
+      ) [EnumDec]
+      EnumDecMore_more(
+        EnumDec(
+         B
+          EnumAssignNumber_assign(
+           5
+          ) [EnumAssignNumber_assign]
+        ) [EnumDec]
+        EnumDecMore_more(
+          EnumDec(
+           C
+            EnumAssignNumber_e(
+            ) [EnumAssignNumber_e]
+          ) [EnumDec]
+          EnumDecMore_more(
+            EnumDec(
+             D
+              EnumAssignNumber_e(
+              ) [EnumAssignNumber_e]
+            ) [EnumDec]
+            EnumDecMore_e(
+            ) [EnumDecMore_e]
+          ) [EnumDecMore_more]
+        ) [EnumDecMore_more]
+      ) [EnumDecMore_more]
+    ) [EnumDecList]
+  ) [CVE_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  23:32:05,910 - =====================================================================
+INFO  23:32:05,915 - =====================================================================
+INFO  23:32:05,915 - Parsiranje uspesno zavrseno!

@@ -1,0 +1,71 @@
+INFO  18:27:45,375 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  18:27:45,404 - #2 program
+INFO  18:27:45,404 - #45 Keske
+INFO  18:27:45,404 - #5 const
+INFO  18:27:45,405 - #45 int
+INFO  18:27:45,405 - #45 pi
+INFO  18:27:45,405 - #15 =
+INFO  18:27:45,405 - #46 3
+INFO  18:27:45,405 - #14 ,
+INFO  18:27:45,406 - #45 pi
+INFO  18:27:45,406 - #15 =
+INFO  18:27:45,406 - #46 33
+INFO  18:27:45,406 - #13 ;
+INFO  18:27:45,407 - #3 {
+INFO  18:27:45,408 - #7 void
+INFO  18:27:45,409 - #45 main
+INFO  18:27:45,409 - #9 (
+INFO  18:27:45,409 - #10 )
+INFO  18:27:45,409 - #3 {
+INFO  18:27:45,410 - #4 }
+INFO  18:27:45,410 - #4 }
+INFO  18:27:45,412 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_con(
+    CVE_e(
+    ) [CVE_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       pi
+        Const_n(
+         3
+        ) [Const_n]
+      ) [ConDec]
+      ConDecMore_more(
+        ConDec(
+         pi
+          Const_n(
+           33
+          ) [Const_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecMore_more]
+    ) [ConDecList]
+  ) [CVE_con]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  18:27:45,413 - =====================================================================
+ERROR 18:27:45,417 - Dvostruka definicija konstante: pi na liniji 3
+ERROR 18:27:45,417 - Dvostruka definicija konstante: pi na liniji 3
+INFO  18:27:45,417 - =====================================================================
+ERROR 18:27:45,418 - Parsiranje NIJE uspesno zavrseno!

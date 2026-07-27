@@ -1,0 +1,70 @@
+INFO  23:30:09,318 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  23:30:09,350 - #2 program
+INFO  23:30:09,350 - #45 T6
+INFO  23:30:09,350 - #5 const
+INFO  23:30:09,351 - #45 int
+INFO  23:30:09,351 - #45 a
+INFO  23:30:09,352 - #15 =
+INFO  23:30:09,352 - #46 1
+INFO  23:30:09,352 - #14 ,
+INFO  23:30:09,353 - #45 a
+INFO  23:30:09,353 - #15 =
+INFO  23:30:09,353 - #46 2
+INFO  23:30:09,353 - #13 ;
+INFO  23:30:09,353 - #3 {
+INFO  23:30:09,354 - #7 void
+INFO  23:30:09,354 - #45 main
+INFO  23:30:09,355 - #9 (
+INFO  23:30:09,355 - #10 )
+INFO  23:30:09,355 - #3 {
+INFO  23:30:09,355 - #4 }
+INFO  23:30:09,356 - #4 }
+INFO  23:30:09,358 - Program(
+  ProgramName(
+   T6
+  ) [ProgramName]
+  CVE_con(
+    CVE_e(
+    ) [CVE_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       a
+        Const_n(
+         1
+        ) [Const_n]
+      ) [ConDec]
+      ConDecMore_more(
+        ConDec(
+         a
+          Const_n(
+           2
+          ) [Const_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecMore_more]
+    ) [ConDecList]
+  ) [CVE_con]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  23:30:09,359 - =====================================================================
+ERROR 23:30:09,363 - Dvostruka definicija konstante: a na liniji 2
+INFO  23:30:09,364 - =====================================================================
+ERROR 23:30:09,364 - Parsiranje NIJE uspesno zavrseno!

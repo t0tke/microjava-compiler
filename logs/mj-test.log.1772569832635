@@ -1,0 +1,163 @@
+INFO  21:30:25,129 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  21:30:25,162 - #2 program
+INFO  21:30:25,162 - #45 Keske
+INFO  21:30:25,162 - #5 const
+INFO  21:30:25,163 - #45 int
+INFO  21:30:25,163 - #45 pi
+INFO  21:30:25,164 - #15 =
+INFO  21:30:25,164 - #46 3
+INFO  21:30:25,164 - #14 ,
+INFO  21:30:25,164 - #45 g
+INFO  21:30:25,165 - #15 =
+INFO  21:30:25,165 - #46 11
+INFO  21:30:25,165 - #13 ;
+INFO  21:30:25,165 - #45 char
+INFO  21:30:25,166 - #45 x
+INFO  21:30:25,166 - #14 ,
+INFO  21:30:25,166 - #45 y
+INFO  21:30:25,166 - #11 [
+INFO  21:30:25,166 - #12 ]
+INFO  21:30:25,166 - #13 ;
+INFO  21:30:25,167 - #5 const
+INFO  21:30:25,168 - #45 bool
+INFO  21:30:25,168 - #45 t
+INFO  21:30:25,168 - #15 =
+INFO  21:30:25,168 - #47 1
+INFO  21:30:25,168 - #13 ;
+INFO  21:30:25,168 - #3 {
+INFO  21:30:25,168 - #7 void
+INFO  21:30:25,169 - #45 mainA
+INFO  21:30:25,169 - #9 (
+INFO  21:30:25,169 - #10 )
+INFO  21:30:25,169 - #45 int
+INFO  21:30:25,169 - #45 a
+INFO  21:30:25,170 - #14 ,
+INFO  21:30:25,170 - #45 b
+INFO  21:30:25,170 - #11 [
+INFO  21:30:25,170 - #12 ]
+INFO  21:30:25,170 - #13 ;
+INFO  21:30:25,170 - #45 int
+INFO  21:30:25,170 - #45 x
+INFO  21:30:25,170 - #11 [
+INFO  21:30:25,170 - #12 ]
+INFO  21:30:25,170 - #14 ,
+INFO  21:30:25,170 - #45 y
+INFO  21:30:25,170 - #13 ;
+INFO  21:30:25,170 - #3 {
+INFO  21:30:25,170 - #4 }
+INFO  21:30:25,171 - #4 }
+INFO  21:30:25,174 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_con(
+    CVE_var(
+      CVE_con(
+        CVE_e(
+        ) [CVE_e]
+        ConDecList(
+          Type(
+           int
+          ) [Type]
+          ConDec(
+           pi
+            Const_n(
+             3
+            ) [Const_n]
+          ) [ConDec]
+          ConDecMore_more(
+            ConDec(
+             g
+              Const_n(
+               11
+              ) [Const_n]
+            ) [ConDec]
+            ConDecMore_e(
+            ) [ConDecMore_e]
+          ) [ConDecMore_more]
+        ) [ConDecList]
+      ) [CVE_con]
+      VarDecList(
+        Type(
+         char
+        ) [Type]
+        VarDec_var(
+         x
+        ) [VarDec_var]
+        VarDecMore_more(
+          VarDec_array(
+           y
+          ) [VarDec_array]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecMore_more]
+      ) [VarDecList]
+    ) [CVE_var]
+    ConDecList(
+      Type(
+       bool
+      ) [Type]
+      ConDec(
+       t
+        Const_b(
+         1
+        ) [Const_b]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [CVE_con]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       mainA
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_more(
+          MultiVarDecList_e(
+          ) [MultiVarDecList_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_var(
+             a
+            ) [VarDec_var]
+            VarDecMore_more(
+              VarDec_array(
+               b
+              ) [VarDec_array]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecMore_more]
+          ) [VarDecList]
+        ) [MultiVarDecList_more]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_array(
+           x
+          ) [VarDec_array]
+          VarDecMore_more(
+            VarDec_var(
+             y
+            ) [VarDec_var]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_more]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  21:30:25,174 - =====================================================================
+ERROR 21:30:25,179 - Program nema adekvatnu main metodu na liniji 1
+INFO  21:30:25,179 - =====================================================================
+ERROR 21:30:25,179 - Parsiranje NIJE uspesno zavrseno!

@@ -1,0 +1,36 @@
+INFO  17:19:42,180 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  17:19:42,213 - #2 program
+INFO  17:19:42,213 - #45 Keske
+INFO  17:19:42,213 - #3 {
+INFO  17:19:42,214 - #7 void
+INFO  17:19:42,215 - #45 main
+INFO  17:19:42,215 - #9 (
+INFO  17:19:42,216 - #10 )
+INFO  17:19:42,216 - #3 {
+INFO  17:19:42,217 - #4 }
+INFO  17:19:42,218 - #4 }
+INFO  17:19:42,220 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  17:19:42,221 - =====================================================================
+INFO  17:19:42,227 - =====================================================================
+INFO  17:19:42,228 - Parsiranje uspesno zavrseno!

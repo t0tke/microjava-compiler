@@ -1,0 +1,102 @@
+INFO  23:38:31,662 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  23:38:31,690 - #2 program
+INFO  23:38:31,691 - #45 T15
+INFO  23:38:31,691 - #6 enum
+INFO  23:38:31,692 - #45 E
+INFO  23:38:31,692 - #3 {
+INFO  23:38:31,693 - #45 A
+INFO  23:38:31,693 - #15 =
+INFO  23:38:31,693 - #46 1
+INFO  23:38:31,693 - #14 ,
+INFO  23:38:31,694 - #45 B
+INFO  23:38:31,694 - #4 }
+INFO  23:38:31,695 - #6 enum
+INFO  23:38:31,695 - #45 F
+INFO  23:38:31,696 - #3 {
+INFO  23:38:31,696 - #45 A
+INFO  23:38:31,696 - #15 =
+INFO  23:38:31,696 - #46 1
+INFO  23:38:31,696 - #14 ,
+INFO  23:38:31,696 - #45 B
+INFO  23:38:31,696 - #15 =
+INFO  23:38:31,696 - #46 1
+INFO  23:38:31,696 - #4 }
+INFO  23:38:31,696 - #3 {
+INFO  23:38:31,696 - #7 void
+INFO  23:38:31,697 - #45 main
+INFO  23:38:31,697 - #9 (
+INFO  23:38:31,697 - #10 )
+INFO  23:38:31,697 - #3 {
+INFO  23:38:31,698 - #4 }
+INFO  23:38:31,698 - #4 }
+INFO  23:38:31,700 - Program(
+  ProgramName(
+   T15
+  ) [ProgramName]
+  CVE_enum(
+    CVE_enum(
+      CVE_e(
+      ) [CVE_e]
+      EnumDecList(
+        EnumDecName(
+         E
+        ) [EnumDecName]
+        EnumDec(
+         A
+          EnumAssignNumber_assign(
+           1
+          ) [EnumAssignNumber_assign]
+        ) [EnumDec]
+        EnumDecMore_more(
+          EnumDec(
+           B
+            EnumAssignNumber_e(
+            ) [EnumAssignNumber_e]
+          ) [EnumDec]
+          EnumDecMore_e(
+          ) [EnumDecMore_e]
+        ) [EnumDecMore_more]
+      ) [EnumDecList]
+    ) [CVE_enum]
+    EnumDecList(
+      EnumDecName(
+       F
+      ) [EnumDecName]
+      EnumDec(
+       A
+        EnumAssignNumber_assign(
+         1
+        ) [EnumAssignNumber_assign]
+      ) [EnumDec]
+      EnumDecMore_more(
+        EnumDec(
+         B
+          EnumAssignNumber_assign(
+           1
+          ) [EnumAssignNumber_assign]
+        ) [EnumDec]
+        EnumDecMore_e(
+        ) [EnumDecMore_e]
+      ) [EnumDecMore_more]
+    ) [EnumDecList]
+  ) [CVE_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_e(
+      ) [StmtList_e]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  23:38:31,700 - =====================================================================
+ERROR 23:38:31,704 - Enum vrednost vec postoji: na liniji 3
+INFO  23:38:31,705 - =====================================================================
+ERROR 23:38:31,705 - Parsiranje NIJE uspesno zavrseno!

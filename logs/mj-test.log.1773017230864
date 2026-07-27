@@ -1,0 +1,94 @@
+INFO  01:46:59,104 - Compiling source file: D:\4_GODINA\PP_MODIFIKACIJE\MJCompiler\test\program.mj
+INFO  01:46:59,145 - #2 program
+INFO  01:46:59,146 - #47 Test12
+INFO  01:46:59,146 - #3 {
+INFO  01:46:59,147 - #7 void
+INFO  01:46:59,148 - #47 main
+INFO  01:46:59,148 - #9 (
+INFO  01:46:59,148 - #10 )
+INFO  01:46:59,149 - #3 {
+INFO  01:46:59,149 - #19 goto
+INFO  01:46:59,150 - #47 OK
+INFO  01:46:59,150 - #13 ;
+INFO  01:46:59,150 - #19 goto
+INFO  01:46:59,150 - #47 LOSA
+INFO  01:46:59,150 - #13 ;
+INFO  01:46:59,150 - #47 OK
+INFO  01:46:59,150 - #17 :
+INFO  01:46:59,150 - #30 print
+INFO  01:46:59,151 - #9 (
+INFO  01:46:59,151 - #48 1
+INFO  01:46:59,152 - #10 )
+INFO  01:46:59,153 - #13 ;
+INFO  01:46:59,154 - #4 }
+INFO  01:46:59,154 - #4 }
+INFO  01:46:59,159 - Program(
+  ProgramName(
+   Test12
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_more(
+        StmtList_more(
+          StmtList_more(
+            StmtList_more(
+              StmtList_e(
+              ) [StmtList_e]
+              Statement_ss(
+                Stmt_goto(
+                 OK
+                ) [Stmt_goto]
+              ) [Statement_ss]
+            ) [StmtList_more]
+            Statement_ss(
+              Stmt_goto(
+               LOSA
+              ) [Stmt_goto]
+            ) [Statement_ss]
+          ) [StmtList_more]
+          Statement_ss(
+            Stmt_label(
+             OK
+            ) [Stmt_label]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_num(
+                         1
+                        ) [FSub_num]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  01:46:59,159 - =====================================================================
+ERROR 01:46:59,167 - Labela na koju se skace ne postoji: LOSA na liniji 4
+INFO  01:46:59,168 - =====================================================================
+ERROR 01:46:59,168 - Parsiranje NIJE uspesno zavrseno!

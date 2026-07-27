@@ -1,0 +1,134 @@
+INFO  01:18:59,890 - Compiling source file: D:\4_GODINA\PP_MODIFIKACIJE\MJCompiler\test\program.mj
+INFO  01:18:59,925 - #2 program
+INFO  01:18:59,925 - #51 MaxTest
+INFO  01:18:59,925 - #3 {
+INFO  01:18:59,926 - #7 void
+INFO  01:18:59,927 - #51 main
+INFO  01:18:59,927 - #9 (
+INFO  01:18:59,927 - #10 )
+INFO  01:18:59,927 - #51 int
+INFO  01:18:59,928 - #51 a
+INFO  01:18:59,928 - #12 [
+INFO  01:18:59,929 - #13 ]
+INFO  01:18:59,929 - #14 ;
+INFO  01:18:59,929 - #51 int
+INFO  01:18:59,930 - #51 b
+INFO  01:18:59,930 - #12 [
+INFO  01:18:59,930 - #13 ]
+INFO  01:18:59,930 - #14 ;
+INFO  01:18:59,930 - #51 int
+INFO  01:18:59,930 - #51 c
+INFO  01:18:59,930 - #12 [
+INFO  01:18:59,930 - #13 ]
+INFO  01:18:59,930 - #14 ;
+INFO  01:18:59,941 - #51 int
+INFO  01:18:59,941 - #51 r
+INFO  01:18:59,941 - #14 ;
+INFO  01:18:59,942 - #3 {
+INFO  01:18:59,942 - #34 print
+INFO  01:18:59,942 - #9 (
+INFO  01:18:59,942 - #51 a
+INFO  01:18:59,943 - #10 )
+INFO  01:18:59,944 - #14 ;
+INFO  01:18:59,944 - #4 }
+INFO  01:18:59,945 - #4 }
+INFO  01:18:59,948 - Program(
+  ProgramName(
+   MaxTest
+  ) [ProgramName]
+  CVE_e(
+  ) [CVE_e]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_more(
+          MultiVarDecList_more(
+            MultiVarDecList_more(
+              MultiVarDecList_e(
+              ) [MultiVarDecList_e]
+              VarDecList(
+                Type(
+                 int
+                ) [Type]
+                VarDec_array(
+                 a
+                ) [VarDec_array]
+                VarDecMore_e(
+                ) [VarDecMore_e]
+              ) [VarDecList]
+            ) [MultiVarDecList_more]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDec_array(
+               b
+              ) [VarDec_array]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecList]
+          ) [MultiVarDecList_more]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_array(
+             c
+            ) [VarDec_array]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [MultiVarDecList_more]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_var(
+           r
+          ) [VarDec_var]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_more(
+        StmtList_e(
+        ) [StmtList_e]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_des(
+                          Des_var(
+                           a
+                          ) [Des_var]
+                        ) [FSub_des]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  01:18:59,948 - =====================================================================
+INFO  01:18:59,954 - Koriscenje lokalne promenljive a na liniji 10
+ERROR 01:18:59,954 - Print operacija ne int/char/bool izraza na liniji 13
+INFO  01:18:59,955 - =====================================================================
+ERROR 01:18:59,955 - Parsiranje NIJE uspesno zavrseno!

@@ -1,0 +1,3309 @@
+INFO  20:40:26,361 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  20:40:26,389 - #2 program
+INFO  20:40:26,389 - #45 test302
+INFO  20:40:26,389 - #5 const
+INFO  20:40:26,390 - #45 int
+INFO  20:40:26,390 - #45 jedan
+INFO  20:40:26,391 - #15 =
+INFO  20:40:26,391 - #46 1
+INFO  20:40:26,391 - #13 ;
+INFO  20:40:26,392 - #45 int
+INFO  20:40:26,392 - #45 i
+INFO  20:40:26,392 - #13 ;
+INFO  20:40:26,393 - #45 bool
+INFO  20:40:26,393 - #45 ibool
+INFO  20:40:26,393 - #13 ;
+INFO  20:40:26,393 - #45 int
+INFO  20:40:26,393 - #45 niz
+INFO  20:40:26,393 - #11 [
+INFO  20:40:26,393 - #12 ]
+INFO  20:40:26,393 - #13 ;
+INFO  20:40:26,393 - #3 {
+INFO  20:40:26,394 - #45 int
+INFO  20:40:26,394 - #45 sum
+INFO  20:40:26,394 - #9 (
+INFO  20:40:26,395 - #45 int
+INFO  20:40:26,395 - #45 z
+INFO  20:40:26,395 - #14 ,
+INFO  20:40:26,395 - #45 int
+INFO  20:40:26,395 - #45 d
+INFO  20:40:26,396 - #10 )
+INFO  20:40:26,396 - #3 {
+INFO  20:40:26,397 - #26 return
+INFO  20:40:26,397 - #45 z
+INFO  20:40:26,398 - #33 +
+INFO  20:40:26,400 - #45 d
+INFO  20:40:26,400 - #13 ;
+INFO  20:40:26,400 - #4 }
+INFO  20:40:26,400 - #45 int
+INFO  20:40:26,401 - #45 inkrement
+INFO  20:40:26,401 - #9 (
+INFO  20:40:26,401 - #45 int
+INFO  20:40:26,401 - #45 a
+INFO  20:40:26,401 - #14 ,
+INFO  20:40:26,401 - #45 int
+INFO  20:40:26,401 - #45 inc
+INFO  20:40:26,401 - #10 )
+INFO  20:40:26,401 - #45 int
+INFO  20:40:26,401 - #45 pom
+INFO  20:40:26,401 - #13 ;
+INFO  20:40:26,401 - #3 {
+INFO  20:40:26,401 - #19 if
+INFO  20:40:26,401 - #9 (
+INFO  20:40:26,401 - #45 inc
+INFO  20:40:26,402 - #38 ==
+INFO  20:40:26,402 - #45 jedan
+INFO  20:40:26,403 - #10 )
+INFO  20:40:26,404 - #45 pom
+INFO  20:40:26,404 - #15 =
+INFO  20:40:26,404 - #46 1
+INFO  20:40:26,404 - #13 ;
+INFO  20:40:26,404 - #20 else
+INFO  20:40:26,404 - #19 if
+INFO  20:40:26,404 - #9 (
+INFO  20:40:26,404 - #45 inc
+INFO  20:40:26,404 - #38 ==
+INFO  20:40:26,404 - #46 2
+INFO  20:40:26,405 - #10 )
+INFO  20:40:26,405 - #45 pom
+INFO  20:40:26,405 - #15 =
+INFO  20:40:26,405 - #45 a
+INFO  20:40:26,405 - #13 ;
+INFO  20:40:26,405 - #26 return
+INFO  20:40:26,405 - #45 sum
+INFO  20:40:26,406 - #9 (
+INFO  20:40:26,406 - #45 a
+INFO  20:40:26,406 - #14 ,
+INFO  20:40:26,407 - #45 pom
+INFO  20:40:26,407 - #10 )
+INFO  20:40:26,407 - #13 ;
+INFO  20:40:26,407 - #4 }
+INFO  20:40:26,407 - #45 bool
+INFO  20:40:26,407 - #45 verify
+INFO  20:40:26,407 - #9 (
+INFO  20:40:26,407 - #10 )
+INFO  20:40:26,408 - #3 {
+INFO  20:40:26,408 - #28 print
+INFO  20:40:26,408 - #9 (
+INFO  20:40:26,408 - #48 v
+INFO  20:40:26,408 - #10 )
+INFO  20:40:26,408 - #13 ;
+INFO  20:40:26,408 - #26 return
+INFO  20:40:26,408 - #47 0
+INFO  20:40:26,408 - #13 ;
+INFO  20:40:26,408 - #4 }
+INFO  20:40:26,409 - #7 void
+INFO  20:40:26,409 - #45 main
+INFO  20:40:26,409 - #9 (
+INFO  20:40:26,409 - #10 )
+INFO  20:40:26,409 - #3 {
+INFO  20:40:26,409 - #19 if
+INFO  20:40:26,409 - #9 (
+INFO  20:40:26,409 - #46 1
+INFO  20:40:26,409 - #39 !=
+INFO  20:40:26,409 - #46 1
+INFO  20:40:26,409 - #10 )
+INFO  20:40:26,410 - #28 print
+INFO  20:40:26,410 - #9 (
+INFO  20:40:26,410 - #34 -
+INFO  20:40:26,410 - #46 6
+INFO  20:40:26,410 - #10 )
+INFO  20:40:26,411 - #13 ;
+INFO  20:40:26,411 - #20 else
+INFO  20:40:26,411 - #28 print
+INFO  20:40:26,411 - #9 (
+INFO  20:40:26,411 - #46 0
+INFO  20:40:26,411 - #10 )
+INFO  20:40:26,411 - #13 ;
+INFO  20:40:26,411 - #45 ibool
+INFO  20:40:26,411 - #15 =
+INFO  20:40:26,411 - #47 0
+INFO  20:40:26,411 - #13 ;
+INFO  20:40:26,411 - #45 i
+INFO  20:40:26,411 - #15 =
+INFO  20:40:26,411 - #46 0
+INFO  20:40:26,411 - #13 ;
+INFO  20:40:26,411 - #21 for
+INFO  20:40:26,411 - #9 (
+INFO  20:40:26,412 - #45 i
+INFO  20:40:26,412 - #15 =
+INFO  20:40:26,412 - #46 0
+INFO  20:40:26,412 - #13 ;
+INFO  20:40:26,412 - #45 i
+INFO  20:40:26,412 - #43 <
+INFO  20:40:26,412 - #46 5
+INFO  20:40:26,412 - #13 ;
+INFO  20:40:26,412 - #45 i
+INFO  20:40:26,412 - #29 ++
+INFO  20:40:26,413 - #10 )
+INFO  20:40:26,413 - #3 {
+INFO  20:40:26,413 - #19 if
+INFO  20:40:26,413 - #9 (
+INFO  20:40:26,413 - #45 i
+INFO  20:40:26,413 - #38 ==
+INFO  20:40:26,413 - #46 2
+INFO  20:40:26,413 - #10 )
+INFO  20:40:26,413 - #45 ibool
+INFO  20:40:26,413 - #15 =
+INFO  20:40:26,413 - #47 1
+INFO  20:40:26,413 - #13 ;
+INFO  20:40:26,413 - #4 }
+INFO  20:40:26,413 - #19 if
+INFO  20:40:26,413 - #9 (
+INFO  20:40:26,413 - #45 ibool
+INFO  20:40:26,413 - #10 )
+INFO  20:40:26,414 - #19 if
+INFO  20:40:26,414 - #9 (
+INFO  20:40:26,414 - #45 i
+INFO  20:40:26,414 - #38 ==
+INFO  20:40:26,414 - #46 5
+INFO  20:40:26,414 - #10 )
+INFO  20:40:26,414 - #28 print
+INFO  20:40:26,414 - #9 (
+INFO  20:40:26,414 - #46 1
+INFO  20:40:26,414 - #10 )
+INFO  20:40:26,414 - #13 ;
+INFO  20:40:26,414 - #20 else
+INFO  20:40:26,414 - #28 print
+INFO  20:40:26,414 - #9 (
+INFO  20:40:26,414 - #34 -
+INFO  20:40:26,414 - #46 1
+INFO  20:40:26,414 - #10 )
+INFO  20:40:26,414 - #13 ;
+INFO  20:40:26,414 - #45 niz
+INFO  20:40:26,414 - #15 =
+INFO  20:40:26,414 - #8 new
+INFO  20:40:26,414 - #45 int
+INFO  20:40:26,414 - #11 [
+INFO  20:40:26,414 - #46 3
+INFO  20:40:26,414 - #12 ]
+INFO  20:40:26,415 - #13 ;
+INFO  20:40:26,415 - #45 niz
+INFO  20:40:26,415 - #11 [
+INFO  20:40:26,415 - #46 0
+INFO  20:40:26,415 - #12 ]
+INFO  20:40:26,415 - #15 =
+INFO  20:40:26,415 - #46 1
+INFO  20:40:26,415 - #13 ;
+INFO  20:40:26,415 - #45 niz
+INFO  20:40:26,415 - #11 [
+INFO  20:40:26,415 - #46 1
+INFO  20:40:26,415 - #12 ]
+INFO  20:40:26,415 - #15 =
+INFO  20:40:26,415 - #46 2
+INFO  20:40:26,415 - #13 ;
+INFO  20:40:26,415 - #45 niz
+INFO  20:40:26,415 - #11 [
+INFO  20:40:26,415 - #46 2
+INFO  20:40:26,415 - #12 ]
+INFO  20:40:26,415 - #15 =
+INFO  20:40:26,415 - #45 sum
+INFO  20:40:26,416 - #9 (
+INFO  20:40:26,416 - #45 niz
+INFO  20:40:26,416 - #11 [
+INFO  20:40:26,416 - #46 1
+INFO  20:40:26,416 - #12 ]
+INFO  20:40:26,416 - #14 ,
+INFO  20:40:26,416 - #45 niz
+INFO  20:40:26,416 - #11 [
+INFO  20:40:26,416 - #46 0
+INFO  20:40:26,416 - #12 ]
+INFO  20:40:26,416 - #10 )
+INFO  20:40:26,416 - #33 +
+INFO  20:40:26,416 - #46 1
+INFO  20:40:26,416 - #13 ;
+INFO  20:40:26,416 - #19 if
+INFO  20:40:26,416 - #9 (
+INFO  20:40:26,416 - #45 niz
+INFO  20:40:26,416 - #11 [
+INFO  20:40:26,416 - #46 2
+INFO  20:40:26,416 - #12 ]
+INFO  20:40:26,417 - #38 ==
+INFO  20:40:26,417 - #46 4
+INFO  20:40:26,417 - #31 ||
+INFO  20:40:26,417 - #45 verify
+INFO  20:40:26,417 - #9 (
+INFO  20:40:26,417 - #10 )
+INFO  20:40:26,417 - #10 )
+INFO  20:40:26,417 - #28 print
+INFO  20:40:26,417 - #9 (
+INFO  20:40:26,417 - #45 ord
+INFO  20:40:26,417 - #9 (
+INFO  20:40:26,417 - #48 A
+INFO  20:40:26,417 - #10 )
+INFO  20:40:26,417 - #10 )
+INFO  20:40:26,417 - #13 ;
+INFO  20:40:26,417 - #20 else
+INFO  20:40:26,417 - #28 print
+INFO  20:40:26,417 - #9 (
+INFO  20:40:26,417 - #45 ord
+INFO  20:40:26,417 - #9 (
+INFO  20:40:26,417 - #48 a
+INFO  20:40:26,417 - #10 )
+INFO  20:40:26,417 - #10 )
+INFO  20:40:26,418 - #13 ;
+INFO  20:40:26,418 - #28 print
+INFO  20:40:26,418 - #9 (
+INFO  20:40:26,418 - #45 eol
+INFO  20:40:26,418 - #10 )
+INFO  20:40:26,418 - #13 ;
+INFO  20:40:26,418 - #45 i
+INFO  20:40:26,418 - #15 =
+INFO  20:40:26,418 - #46 0
+INFO  20:40:26,418 - #13 ;
+INFO  20:40:26,418 - #21 for
+INFO  20:40:26,418 - #9 (
+INFO  20:40:26,418 - #13 ;
+INFO  20:40:26,419 - #45 i
+INFO  20:40:26,419 - #43 <
+INFO  20:40:26,419 - #46 10
+INFO  20:40:26,419 - #13 ;
+INFO  20:40:26,419 - #10 )
+INFO  20:40:26,419 - #3 {
+INFO  20:40:26,419 - #19 if
+INFO  20:40:26,419 - #9 (
+INFO  20:40:26,419 - #45 i
+INFO  20:40:26,419 - #38 ==
+INFO  20:40:26,419 - #46 3
+INFO  20:40:26,419 - #10 )
+INFO  20:40:26,419 - #3 {
+INFO  20:40:26,419 - #45 i
+INFO  20:40:26,419 - #29 ++
+INFO  20:40:26,419 - #13 ;
+INFO  20:40:26,419 - #25 continue
+INFO  20:40:26,419 - #13 ;
+INFO  20:40:26,419 - #4 }
+INFO  20:40:26,420 - #19 if
+INFO  20:40:26,420 - #9 (
+INFO  20:40:26,420 - #45 i
+INFO  20:40:26,420 - #38 ==
+INFO  20:40:26,420 - #46 4
+INFO  20:40:26,420 - #10 )
+INFO  20:40:26,420 - #24 break
+INFO  20:40:26,421 - #13 ;
+INFO  20:40:26,421 - #45 i
+INFO  20:40:26,421 - #15 =
+INFO  20:40:26,421 - #45 inkrement
+INFO  20:40:26,421 - #9 (
+INFO  20:40:26,421 - #45 i
+INFO  20:40:26,421 - #14 ,
+INFO  20:40:26,421 - #46 1
+INFO  20:40:26,422 - #10 )
+INFO  20:40:26,422 - #13 ;
+INFO  20:40:26,422 - #4 }
+INFO  20:40:26,422 - #19 if
+INFO  20:40:26,422 - #9 (
+INFO  20:40:26,422 - #45 i
+INFO  20:40:26,422 - #38 ==
+INFO  20:40:26,422 - #46 3
+INFO  20:40:26,422 - #32 &&
+INFO  20:40:26,422 - #45 verify
+INFO  20:40:26,422 - #9 (
+INFO  20:40:26,422 - #10 )
+INFO  20:40:26,422 - #10 )
+INFO  20:40:26,422 - #28 print
+INFO  20:40:26,422 - #9 (
+INFO  20:40:26,422 - #46 4
+INFO  20:40:26,422 - #10 )
+INFO  20:40:26,422 - #13 ;
+INFO  20:40:26,422 - #20 else
+INFO  20:40:26,423 - #28 print
+INFO  20:40:26,423 - #9 (
+INFO  20:40:26,423 - #34 -
+INFO  20:40:26,423 - #46 4
+INFO  20:40:26,423 - #10 )
+INFO  20:40:26,423 - #13 ;
+INFO  20:40:26,423 - #27 read
+INFO  20:40:26,423 - #9 (
+INFO  20:40:26,423 - #45 niz
+INFO  20:40:26,423 - #11 [
+INFO  20:40:26,423 - #46 0
+INFO  20:40:26,423 - #12 ]
+INFO  20:40:26,423 - #10 )
+INFO  20:40:26,423 - #13 ;
+INFO  20:40:26,423 - #27 read
+INFO  20:40:26,423 - #9 (
+INFO  20:40:26,423 - #45 niz
+INFO  20:40:26,423 - #11 [
+INFO  20:40:26,423 - #46 1
+INFO  20:40:26,423 - #12 ]
+INFO  20:40:26,423 - #10 )
+INFO  20:40:26,423 - #13 ;
+INFO  20:40:26,423 - #27 read
+INFO  20:40:26,423 - #9 (
+INFO  20:40:26,423 - #45 niz
+INFO  20:40:26,423 - #11 [
+INFO  20:40:26,423 - #46 2
+INFO  20:40:26,423 - #12 ]
+INFO  20:40:26,424 - #10 )
+INFO  20:40:26,424 - #13 ;
+INFO  20:40:26,424 - #28 print
+INFO  20:40:26,424 - #9 (
+INFO  20:40:26,424 - #45 eol
+INFO  20:40:26,424 - #10 )
+INFO  20:40:26,424 - #13 ;
+INFO  20:40:26,424 - #28 print
+INFO  20:40:26,424 - #9 (
+INFO  20:40:26,424 - #45 sum
+INFO  20:40:26,424 - #9 (
+INFO  20:40:26,424 - #45 sum
+INFO  20:40:26,424 - #9 (
+INFO  20:40:26,424 - #45 niz
+INFO  20:40:26,424 - #11 [
+INFO  20:40:26,424 - #46 0
+INFO  20:40:26,424 - #12 ]
+INFO  20:40:26,424 - #14 ,
+INFO  20:40:26,424 - #45 niz
+INFO  20:40:26,424 - #11 [
+INFO  20:40:26,424 - #46 1
+INFO  20:40:26,424 - #12 ]
+INFO  20:40:26,424 - #10 )
+INFO  20:40:26,424 - #14 ,
+INFO  20:40:26,424 - #45 niz
+INFO  20:40:26,424 - #11 [
+INFO  20:40:26,424 - #46 2
+INFO  20:40:26,424 - #12 ]
+INFO  20:40:26,424 - #10 )
+INFO  20:40:26,424 - #10 )
+INFO  20:40:26,425 - #13 ;
+INFO  20:40:26,425 - #21 for
+INFO  20:40:26,425 - #9 (
+INFO  20:40:26,425 - #45 i
+INFO  20:40:26,425 - #15 =
+INFO  20:40:26,425 - #46 0
+INFO  20:40:26,425 - #13 ;
+INFO  20:40:26,425 - #45 i
+INFO  20:40:26,425 - #43 <
+INFO  20:40:26,425 - #45 niz
+INFO  20:40:26,425 - #16 .
+INFO  20:40:26,425 - #44 length
+INFO  20:40:26,425 - #13 ;
+INFO  20:40:26,425 - #45 i
+INFO  20:40:26,425 - #29 ++
+INFO  20:40:26,425 - #10 )
+INFO  20:40:26,425 - #3 {
+INFO  20:40:26,425 - #28 print
+INFO  20:40:26,425 - #9 (
+INFO  20:40:26,425 - #45 i
+INFO  20:40:26,425 - #10 )
+INFO  20:40:26,425 - #13 ;
+INFO  20:40:26,425 - #4 }
+INFO  20:40:26,425 - #28 print
+INFO  20:40:26,425 - #9 (
+INFO  20:40:26,425 - #45 eol
+INFO  20:40:26,425 - #10 )
+INFO  20:40:26,426 - #13 ;
+INFO  20:40:26,426 - #28 print
+INFO  20:40:26,426 - #9 (
+INFO  20:40:26,426 - #45 inkrement
+INFO  20:40:26,426 - #9 (
+INFO  20:40:26,426 - #45 niz
+INFO  20:40:26,426 - #11 [
+INFO  20:40:26,426 - #46 2
+INFO  20:40:26,426 - #12 ]
+INFO  20:40:26,426 - #14 ,
+INFO  20:40:26,426 - #46 2
+INFO  20:40:26,426 - #10 )
+INFO  20:40:26,426 - #10 )
+INFO  20:40:26,426 - #13 ;
+INFO  20:40:26,426 - #28 print
+INFO  20:40:26,426 - #9 (
+INFO  20:40:26,426 - #45 verify
+INFO  20:40:26,426 - #9 (
+INFO  20:40:26,426 - #10 )
+INFO  20:40:26,426 - #18 ?
+INFO  20:40:26,426 - #48 t
+INFO  20:40:26,426 - #17 :
+INFO  20:40:26,426 - #48 f
+INFO  20:40:26,427 - #10 )
+INFO  20:40:26,427 - #13 ;
+INFO  20:40:26,427 - #21 for
+INFO  20:40:26,427 - #9 (
+INFO  20:40:26,427 - #45 i
+INFO  20:40:26,427 - #15 =
+INFO  20:40:26,427 - #46 0
+INFO  20:40:26,427 - #13 ;
+INFO  20:40:26,427 - #45 i
+INFO  20:40:26,427 - #43 <
+INFO  20:40:26,427 - #46 10
+INFO  20:40:26,427 - #13 ;
+INFO  20:40:26,427 - #45 i
+INFO  20:40:26,427 - #29 ++
+INFO  20:40:26,428 - #10 )
+INFO  20:40:26,428 - #3 {
+INFO  20:40:26,428 - #22 switch
+INFO  20:40:26,428 - #9 (
+INFO  20:40:26,428 - #45 i
+INFO  20:40:26,428 - #33 +
+INFO  20:40:26,428 - #46 1
+INFO  20:40:26,428 - #10 )
+INFO  20:40:26,428 - #3 {
+INFO  20:40:26,428 - #23 case
+INFO  20:40:26,428 - #46 1
+INFO  20:40:26,428 - #17 :
+INFO  20:40:26,428 - #28 print
+INFO  20:40:26,428 - #9 (
+INFO  20:40:26,428 - #46 1
+INFO  20:40:26,428 - #10 )
+INFO  20:40:26,428 - #13 ;
+INFO  20:40:26,429 - #24 break
+INFO  20:40:26,429 - #13 ;
+INFO  20:40:26,429 - #23 case
+INFO  20:40:26,429 - #46 3
+INFO  20:40:26,429 - #17 :
+INFO  20:40:26,429 - #28 print
+INFO  20:40:26,429 - #9 (
+INFO  20:40:26,429 - #46 3
+INFO  20:40:26,429 - #10 )
+INFO  20:40:26,429 - #13 ;
+INFO  20:40:26,429 - #23 case
+INFO  20:40:26,429 - #46 2
+INFO  20:40:26,429 - #17 :
+INFO  20:40:26,429 - #28 print
+INFO  20:40:26,429 - #9 (
+INFO  20:40:26,429 - #46 2
+INFO  20:40:26,429 - #10 )
+INFO  20:40:26,429 - #13 ;
+INFO  20:40:26,429 - #24 break
+INFO  20:40:26,429 - #13 ;
+INFO  20:40:26,429 - #23 case
+INFO  20:40:26,429 - #46 5
+INFO  20:40:26,429 - #17 :
+INFO  20:40:26,429 - #28 print
+INFO  20:40:26,429 - #9 (
+INFO  20:40:26,429 - #46 5
+INFO  20:40:26,429 - #10 )
+INFO  20:40:26,429 - #13 ;
+INFO  20:40:26,429 - #45 i
+INFO  20:40:26,429 - #15 =
+INFO  20:40:26,429 - #45 i
+INFO  20:40:26,429 - #33 +
+INFO  20:40:26,429 - #46 2
+INFO  20:40:26,429 - #13 ;
+INFO  20:40:26,430 - #25 continue
+INFO  20:40:26,430 - #13 ;
+INFO  20:40:26,430 - #23 case
+INFO  20:40:26,430 - #46 6
+INFO  20:40:26,430 - #17 :
+INFO  20:40:26,430 - #28 print
+INFO  20:40:26,430 - #9 (
+INFO  20:40:26,430 - #46 6
+INFO  20:40:26,430 - #10 )
+INFO  20:40:26,430 - #13 ;
+INFO  20:40:26,430 - #23 case
+INFO  20:40:26,430 - #46 9
+INFO  20:40:26,430 - #17 :
+INFO  20:40:26,430 - #28 print
+INFO  20:40:26,430 - #9 (
+INFO  20:40:26,430 - #46 9
+INFO  20:40:26,430 - #10 )
+INFO  20:40:26,430 - #13 ;
+INFO  20:40:26,430 - #4 }
+INFO  20:40:26,430 - #28 print
+INFO  20:40:26,430 - #9 (
+INFO  20:40:26,430 - #45 eol
+INFO  20:40:26,430 - #10 )
+INFO  20:40:26,430 - #13 ;
+INFO  20:40:26,430 - #4 }
+INFO  20:40:26,430 - #4 }
+INFO  20:40:26,430 - #4 }
+INFO  20:40:26,447 - Program(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  CVE_var(
+    CVE_var(
+      CVE_var(
+        CVE_con(
+          CVE_e(
+          ) [CVE_e]
+          ConDecList(
+            Type(
+             int
+            ) [Type]
+            ConDec(
+             jedan
+              Const_n(
+               1
+              ) [Const_n]
+            ) [ConDec]
+            ConDecMore_e(
+            ) [ConDecMore_e]
+          ) [ConDecList]
+        ) [CVE_con]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_plain(
+           i
+          ) [VarDec_plain]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [CVE_var]
+      VarDecList(
+        Type(
+         bool
+        ) [Type]
+        VarDec_plain(
+         ibool
+        ) [VarDec_plain]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecList]
+    ) [CVE_var]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDec_array(
+       niz
+      ) [VarDec_array]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [CVE_var]
+  MethodDecList_more(
+    MethodDecList_more(
+      MethodDecList_more(
+        MethodDecList_more(
+          MethodDecList_e(
+          ) [MethodDecList_e]
+          MethodDec_type(
+            Type(
+             int
+            ) [Type]
+            MethodName(
+             sum
+            ) [MethodName]
+            FormsParOpt_list(
+              FormsParList(
+                FormsPar_plain(
+                  Type(
+                   int
+                  ) [Type]
+                 z
+                ) [FormsPar_plain]
+                FormsParMore_more(
+                  FormsParMore_e(
+                  ) [FormsParMore_e]
+                  FormsPar_plain(
+                    Type(
+                     int
+                    ) [Type]
+                   d
+                  ) [FormsPar_plain]
+                ) [FormsParMore_more]
+              ) [FormsParList]
+            ) [FormsParOpt_list]
+            MultiVarDecList_e(
+            ) [MultiVarDecList_e]
+            StmtList_more(
+              StmtList_e(
+              ) [StmtList_e]
+              Stmt_returnE(
+                Expr_simple(
+                  ExprNoTern(
+                    Term(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_des(
+                          Des_plain(
+                            DesignatorArrayName(
+                             z
+                            ) [DesignatorArrayName]
+                          ) [Des_plain]
+                        ) [FSub_des]
+                      ) [Factor]
+                      FactorMore_e(
+                      ) [FactorMore_e]
+                    ) [Term]
+                    ExprNoTernMore_more(
+                      ExprNoTernMore_e(
+                      ) [ExprNoTernMore_e]
+                      Add_plus(
+                      ) [Add_plus]
+                      Term(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FSub_des(
+                            Des_plain(
+                              DesignatorArrayName(
+                               d
+                              ) [DesignatorArrayName]
+                            ) [Des_plain]
+                          ) [FSub_des]
+                        ) [Factor]
+                        FactorMore_e(
+                        ) [FactorMore_e]
+                      ) [Term]
+                    ) [ExprNoTernMore_more]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [Stmt_returnE]
+            ) [StmtList_more]
+          ) [MethodDec_type]
+        ) [MethodDecList_more]
+        MethodDec_type(
+          Type(
+           int
+          ) [Type]
+          MethodName(
+           inkrement
+          ) [MethodName]
+          FormsParOpt_list(
+            FormsParList(
+              FormsPar_plain(
+                Type(
+                 int
+                ) [Type]
+               a
+              ) [FormsPar_plain]
+              FormsParMore_more(
+                FormsParMore_e(
+                ) [FormsParMore_e]
+                FormsPar_plain(
+                  Type(
+                   int
+                  ) [Type]
+                 inc
+                ) [FormsPar_plain]
+              ) [FormsParMore_more]
+            ) [FormsParList]
+          ) [FormsParOpt_list]
+          MultiVarDecList_more(
+            MultiVarDecList_e(
+            ) [MultiVarDecList_e]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDec_plain(
+               pom
+              ) [VarDec_plain]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecList]
+          ) [MultiVarDecList_more]
+          StmtList_more(
+            StmtList_more(
+              StmtList_e(
+              ) [StmtList_e]
+              Stmt_if(
+                Condition(
+                  CondTerm(
+                    CondFact_relop(
+                      ExprNoTern(
+                        Term(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_des(
+                              Des_plain(
+                                DesignatorArrayName(
+                                 inc
+                                ) [DesignatorArrayName]
+                              ) [Des_plain]
+                            ) [FSub_des]
+                          ) [Factor]
+                          FactorMore_e(
+                          ) [FactorMore_e]
+                        ) [Term]
+                        ExprNoTernMore_e(
+                        ) [ExprNoTernMore_e]
+                      ) [ExprNoTern]
+                      Rel_eq(
+                      ) [Rel_eq]
+                      ExprNoTern(
+                        Term(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_des(
+                              Des_plain(
+                                DesignatorArrayName(
+                                 jedan
+                                ) [DesignatorArrayName]
+                              ) [Des_plain]
+                            ) [FSub_des]
+                          ) [Factor]
+                          FactorMore_e(
+                          ) [FactorMore_e]
+                        ) [Term]
+                        ExprNoTernMore_e(
+                        ) [ExprNoTernMore_e]
+                      ) [ExprNoTern]
+                    ) [CondFact_relop]
+                    CondAnd_e(
+                    ) [CondAnd_e]
+                  ) [CondTerm]
+                  CondOr_e(
+                  ) [CondOr_e]
+                ) [Condition]
+                Stmt_desig(
+                  DesStmt_assign(
+                    Des_plain(
+                      DesignatorArrayName(
+                       pom
+                      ) [DesignatorArrayName]
+                    ) [Des_plain]
+                    Assignop(
+                    ) [Assignop]
+                    Expr_simple(
+                      ExprNoTern(
+                        Term(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_num(
+                             1
+                            ) [FSub_num]
+                          ) [Factor]
+                          FactorMore_e(
+                          ) [FactorMore_e]
+                        ) [Term]
+                        ExprNoTernMore_e(
+                        ) [ExprNoTernMore_e]
+                      ) [ExprNoTern]
+                    ) [Expr_simple]
+                  ) [DesStmt_assign]
+                ) [Stmt_desig]
+                Else_else(
+                  Stmt_if(
+                    Condition(
+                      CondTerm(
+                        CondFact_relop(
+                          ExprNoTern(
+                            Term(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_des(
+                                  Des_plain(
+                                    DesignatorArrayName(
+                                     inc
+                                    ) [DesignatorArrayName]
+                                  ) [Des_plain]
+                                ) [FSub_des]
+                              ) [Factor]
+                              FactorMore_e(
+                              ) [FactorMore_e]
+                            ) [Term]
+                            ExprNoTernMore_e(
+                            ) [ExprNoTernMore_e]
+                          ) [ExprNoTern]
+                          Rel_eq(
+                          ) [Rel_eq]
+                          ExprNoTern(
+                            Term(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_num(
+                                 2
+                                ) [FSub_num]
+                              ) [Factor]
+                              FactorMore_e(
+                              ) [FactorMore_e]
+                            ) [Term]
+                            ExprNoTernMore_e(
+                            ) [ExprNoTernMore_e]
+                          ) [ExprNoTern]
+                        ) [CondFact_relop]
+                        CondAnd_e(
+                        ) [CondAnd_e]
+                      ) [CondTerm]
+                      CondOr_e(
+                      ) [CondOr_e]
+                    ) [Condition]
+                    Stmt_desig(
+                      DesStmt_assign(
+                        Des_plain(
+                          DesignatorArrayName(
+                           pom
+                          ) [DesignatorArrayName]
+                        ) [Des_plain]
+                        Assignop(
+                        ) [Assignop]
+                        Expr_simple(
+                          ExprNoTern(
+                            Term(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_des(
+                                  Des_plain(
+                                    DesignatorArrayName(
+                                     a
+                                    ) [DesignatorArrayName]
+                                  ) [Des_plain]
+                                ) [FSub_des]
+                              ) [Factor]
+                              FactorMore_e(
+                              ) [FactorMore_e]
+                            ) [Term]
+                            ExprNoTernMore_e(
+                            ) [ExprNoTernMore_e]
+                          ) [ExprNoTern]
+                        ) [Expr_simple]
+                      ) [DesStmt_assign]
+                    ) [Stmt_desig]
+                    Else_e(
+                    ) [Else_e]
+                  ) [Stmt_if]
+                ) [Else_else]
+              ) [Stmt_if]
+            ) [StmtList_more]
+            Stmt_returnE(
+              Expr_simple(
+                ExprNoTern(
+                  Term(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FSub_call(
+                        Des_plain(
+                          DesignatorArrayName(
+                           sum
+                          ) [DesignatorArrayName]
+                        ) [Des_plain]
+                        ActPars(
+                          Expr_simple(
+                            ExprNoTern(
+                              Term(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FSub_des(
+                                    Des_plain(
+                                      DesignatorArrayName(
+                                       a
+                                      ) [DesignatorArrayName]
+                                    ) [Des_plain]
+                                  ) [FSub_des]
+                                ) [Factor]
+                                FactorMore_e(
+                                ) [FactorMore_e]
+                              ) [Term]
+                              ExprNoTernMore_e(
+                              ) [ExprNoTernMore_e]
+                            ) [ExprNoTern]
+                          ) [Expr_simple]
+                          ActParsMore_more(
+                            ActParsMore_e(
+                            ) [ActParsMore_e]
+                            Expr_simple(
+                              ExprNoTern(
+                                Term(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FSub_des(
+                                      Des_plain(
+                                        DesignatorArrayName(
+                                         pom
+                                        ) [DesignatorArrayName]
+                                      ) [Des_plain]
+                                    ) [FSub_des]
+                                  ) [Factor]
+                                  FactorMore_e(
+                                  ) [FactorMore_e]
+                                ) [Term]
+                                ExprNoTernMore_e(
+                                ) [ExprNoTernMore_e]
+                              ) [ExprNoTern]
+                            ) [Expr_simple]
+                          ) [ActParsMore_more]
+                        ) [ActPars]
+                      ) [FSub_call]
+                    ) [Factor]
+                    FactorMore_e(
+                    ) [FactorMore_e]
+                  ) [Term]
+                  ExprNoTernMore_e(
+                  ) [ExprNoTernMore_e]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+            ) [Stmt_returnE]
+          ) [StmtList_more]
+        ) [MethodDec_type]
+      ) [MethodDecList_more]
+      MethodDec_type(
+        Type(
+         bool
+        ) [Type]
+        MethodName(
+         verify
+        ) [MethodName]
+        FormsParOpt_e(
+        ) [FormsParOpt_e]
+        MultiVarDecList_e(
+        ) [MultiVarDecList_e]
+        StmtList_more(
+          StmtList_more(
+            StmtList_e(
+            ) [StmtList_e]
+            Stmt_print(
+              Expr_simple(
+                ExprNoTern(
+                  Term(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FSub_char(
+                       v
+                      ) [FSub_char]
+                    ) [Factor]
+                    FactorMore_e(
+                    ) [FactorMore_e]
+                  ) [Term]
+                  ExprNoTernMore_e(
+                  ) [ExprNoTernMore_e]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+            ) [Stmt_print]
+          ) [StmtList_more]
+          Stmt_returnE(
+            Expr_simple(
+              ExprNoTern(
+                Term(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    FSub_bool(
+                     0
+                    ) [FSub_bool]
+                  ) [Factor]
+                  FactorMore_e(
+                  ) [FactorMore_e]
+                ) [Term]
+                ExprNoTernMore_e(
+                ) [ExprNoTernMore_e]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_returnE]
+        ) [StmtList_more]
+      ) [MethodDec_type]
+    ) [MethodDecList_more]
+    MethodDec_void(
+      MethodName(
+       main
+      ) [MethodName]
+      FormsParOpt_e(
+      ) [FormsParOpt_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_more(
+        StmtList_more(
+          StmtList_more(
+            StmtList_more(
+              StmtList_more(
+                StmtList_more(
+                  StmtList_more(
+                    StmtList_more(
+                      StmtList_more(
+                        StmtList_more(
+                          StmtList_more(
+                            StmtList_more(
+                              StmtList_more(
+                                StmtList_more(
+                                  StmtList_more(
+                                    StmtList_more(
+                                      StmtList_more(
+                                        StmtList_more(
+                                          StmtList_more(
+                                            StmtList_more(
+                                              StmtList_more(
+                                                StmtList_more(
+                                                  StmtList_more(
+                                                    StmtList_more(
+                                                      StmtList_e(
+                                                      ) [StmtList_e]
+                                                      Stmt_if(
+                                                        Condition(
+                                                          CondTerm(
+                                                            CondFact_relop(
+                                                              ExprNoTern(
+                                                                Term(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    FSub_num(
+                                                                     1
+                                                                    ) [FSub_num]
+                                                                  ) [Factor]
+                                                                  FactorMore_e(
+                                                                  ) [FactorMore_e]
+                                                                ) [Term]
+                                                                ExprNoTernMore_e(
+                                                                ) [ExprNoTernMore_e]
+                                                              ) [ExprNoTern]
+                                                              Rel_neq(
+                                                              ) [Rel_neq]
+                                                              ExprNoTern(
+                                                                Term(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    FSub_num(
+                                                                     1
+                                                                    ) [FSub_num]
+                                                                  ) [Factor]
+                                                                  FactorMore_e(
+                                                                  ) [FactorMore_e]
+                                                                ) [Term]
+                                                                ExprNoTernMore_e(
+                                                                ) [ExprNoTernMore_e]
+                                                              ) [ExprNoTern]
+                                                            ) [CondFact_relop]
+                                                            CondAnd_e(
+                                                            ) [CondAnd_e]
+                                                          ) [CondTerm]
+                                                          CondOr_e(
+                                                          ) [CondOr_e]
+                                                        ) [Condition]
+                                                        Stmt_print(
+                                                          Expr_simple(
+                                                            ExprNoTern(
+                                                              Term(
+                                                                Factor(
+                                                                  Unary_minus(
+                                                                  ) [Unary_minus]
+                                                                  FSub_num(
+                                                                   6
+                                                                  ) [FSub_num]
+                                                                ) [Factor]
+                                                                FactorMore_e(
+                                                                ) [FactorMore_e]
+                                                              ) [Term]
+                                                              ExprNoTernMore_e(
+                                                              ) [ExprNoTernMore_e]
+                                                            ) [ExprNoTern]
+                                                          ) [Expr_simple]
+                                                        ) [Stmt_print]
+                                                        Else_else(
+                                                          Stmt_print(
+                                                            Expr_simple(
+                                                              ExprNoTern(
+                                                                Term(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    FSub_num(
+                                                                     0
+                                                                    ) [FSub_num]
+                                                                  ) [Factor]
+                                                                  FactorMore_e(
+                                                                  ) [FactorMore_e]
+                                                                ) [Term]
+                                                                ExprNoTernMore_e(
+                                                                ) [ExprNoTernMore_e]
+                                                              ) [ExprNoTern]
+                                                            ) [Expr_simple]
+                                                          ) [Stmt_print]
+                                                        ) [Else_else]
+                                                      ) [Stmt_if]
+                                                    ) [StmtList_more]
+                                                    Stmt_desig(
+                                                      DesStmt_assign(
+                                                        Des_plain(
+                                                          DesignatorArrayName(
+                                                           ibool
+                                                          ) [DesignatorArrayName]
+                                                        ) [Des_plain]
+                                                        Assignop(
+                                                        ) [Assignop]
+                                                        Expr_simple(
+                                                          ExprNoTern(
+                                                            Term(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                FSub_bool(
+                                                                 0
+                                                                ) [FSub_bool]
+                                                              ) [Factor]
+                                                              FactorMore_e(
+                                                              ) [FactorMore_e]
+                                                            ) [Term]
+                                                            ExprNoTernMore_e(
+                                                            ) [ExprNoTernMore_e]
+                                                          ) [ExprNoTern]
+                                                        ) [Expr_simple]
+                                                      ) [DesStmt_assign]
+                                                    ) [Stmt_desig]
+                                                  ) [StmtList_more]
+                                                  Stmt_desig(
+                                                    DesStmt_assign(
+                                                      Des_plain(
+                                                        DesignatorArrayName(
+                                                         i
+                                                        ) [DesignatorArrayName]
+                                                      ) [Des_plain]
+                                                      Assignop(
+                                                      ) [Assignop]
+                                                      Expr_simple(
+                                                        ExprNoTern(
+                                                          Term(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              FSub_num(
+                                                               0
+                                                              ) [FSub_num]
+                                                            ) [Factor]
+                                                            FactorMore_e(
+                                                            ) [FactorMore_e]
+                                                          ) [Term]
+                                                          ExprNoTernMore_e(
+                                                          ) [ExprNoTernMore_e]
+                                                        ) [ExprNoTern]
+                                                      ) [Expr_simple]
+                                                    ) [DesStmt_assign]
+                                                  ) [Stmt_desig]
+                                                ) [StmtList_more]
+                                                Stmt_for(
+                                                  ForDes_stmt(
+                                                    DesStmt_assign(
+                                                      Des_plain(
+                                                        DesignatorArrayName(
+                                                         i
+                                                        ) [DesignatorArrayName]
+                                                      ) [Des_plain]
+                                                      Assignop(
+                                                      ) [Assignop]
+                                                      Expr_simple(
+                                                        ExprNoTern(
+                                                          Term(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              FSub_num(
+                                                               0
+                                                              ) [FSub_num]
+                                                            ) [Factor]
+                                                            FactorMore_e(
+                                                            ) [FactorMore_e]
+                                                          ) [Term]
+                                                          ExprNoTernMore_e(
+                                                          ) [ExprNoTernMore_e]
+                                                        ) [ExprNoTern]
+                                                      ) [Expr_simple]
+                                                    ) [DesStmt_assign]
+                                                  ) [ForDes_stmt]
+                                                  ForCond_cond(
+                                                    Condition(
+                                                      CondTerm(
+                                                        CondFact_relop(
+                                                          ExprNoTern(
+                                                            Term(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                FSub_des(
+                                                                  Des_plain(
+                                                                    DesignatorArrayName(
+                                                                     i
+                                                                    ) [DesignatorArrayName]
+                                                                  ) [Des_plain]
+                                                                ) [FSub_des]
+                                                              ) [Factor]
+                                                              FactorMore_e(
+                                                              ) [FactorMore_e]
+                                                            ) [Term]
+                                                            ExprNoTernMore_e(
+                                                            ) [ExprNoTernMore_e]
+                                                          ) [ExprNoTern]
+                                                          Rel_lt(
+                                                          ) [Rel_lt]
+                                                          ExprNoTern(
+                                                            Term(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                FSub_num(
+                                                                 5
+                                                                ) [FSub_num]
+                                                              ) [Factor]
+                                                              FactorMore_e(
+                                                              ) [FactorMore_e]
+                                                            ) [Term]
+                                                            ExprNoTernMore_e(
+                                                            ) [ExprNoTernMore_e]
+                                                          ) [ExprNoTern]
+                                                        ) [CondFact_relop]
+                                                        CondAnd_e(
+                                                        ) [CondAnd_e]
+                                                      ) [CondTerm]
+                                                      CondOr_e(
+                                                      ) [CondOr_e]
+                                                    ) [Condition]
+                                                  ) [ForCond_cond]
+                                                  ForDes_stmt(
+                                                    DesStmt_inc(
+                                                      Des_plain(
+                                                        DesignatorArrayName(
+                                                         i
+                                                        ) [DesignatorArrayName]
+                                                      ) [Des_plain]
+                                                    ) [DesStmt_inc]
+                                                  ) [ForDes_stmt]
+                                                  Stmt_block(
+                                                    StmtList_more(
+                                                      StmtList_e(
+                                                      ) [StmtList_e]
+                                                      Stmt_if(
+                                                        Condition(
+                                                          CondTerm(
+                                                            CondFact_relop(
+                                                              ExprNoTern(
+                                                                Term(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    FSub_des(
+                                                                      Des_plain(
+                                                                        DesignatorArrayName(
+                                                                         i
+                                                                        ) [DesignatorArrayName]
+                                                                      ) [Des_plain]
+                                                                    ) [FSub_des]
+                                                                  ) [Factor]
+                                                                  FactorMore_e(
+                                                                  ) [FactorMore_e]
+                                                                ) [Term]
+                                                                ExprNoTernMore_e(
+                                                                ) [ExprNoTernMore_e]
+                                                              ) [ExprNoTern]
+                                                              Rel_eq(
+                                                              ) [Rel_eq]
+                                                              ExprNoTern(
+                                                                Term(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    FSub_num(
+                                                                     2
+                                                                    ) [FSub_num]
+                                                                  ) [Factor]
+                                                                  FactorMore_e(
+                                                                  ) [FactorMore_e]
+                                                                ) [Term]
+                                                                ExprNoTernMore_e(
+                                                                ) [ExprNoTernMore_e]
+                                                              ) [ExprNoTern]
+                                                            ) [CondFact_relop]
+                                                            CondAnd_e(
+                                                            ) [CondAnd_e]
+                                                          ) [CondTerm]
+                                                          CondOr_e(
+                                                          ) [CondOr_e]
+                                                        ) [Condition]
+                                                        Stmt_desig(
+                                                          DesStmt_assign(
+                                                            Des_plain(
+                                                              DesignatorArrayName(
+                                                               ibool
+                                                              ) [DesignatorArrayName]
+                                                            ) [Des_plain]
+                                                            Assignop(
+                                                            ) [Assignop]
+                                                            Expr_simple(
+                                                              ExprNoTern(
+                                                                Term(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    FSub_bool(
+                                                                     1
+                                                                    ) [FSub_bool]
+                                                                  ) [Factor]
+                                                                  FactorMore_e(
+                                                                  ) [FactorMore_e]
+                                                                ) [Term]
+                                                                ExprNoTernMore_e(
+                                                                ) [ExprNoTernMore_e]
+                                                              ) [ExprNoTern]
+                                                            ) [Expr_simple]
+                                                          ) [DesStmt_assign]
+                                                        ) [Stmt_desig]
+                                                        Else_e(
+                                                        ) [Else_e]
+                                                      ) [Stmt_if]
+                                                    ) [StmtList_more]
+                                                  ) [Stmt_block]
+                                                ) [Stmt_for]
+                                              ) [StmtList_more]
+                                              Stmt_if(
+                                                Condition(
+                                                  CondTerm(
+                                                    CondFact_expr(
+                                                      ExprNoTern(
+                                                        Term(
+                                                          Factor(
+                                                            Unary_e(
+                                                            ) [Unary_e]
+                                                            FSub_des(
+                                                              Des_plain(
+                                                                DesignatorArrayName(
+                                                                 ibool
+                                                                ) [DesignatorArrayName]
+                                                              ) [Des_plain]
+                                                            ) [FSub_des]
+                                                          ) [Factor]
+                                                          FactorMore_e(
+                                                          ) [FactorMore_e]
+                                                        ) [Term]
+                                                        ExprNoTernMore_e(
+                                                        ) [ExprNoTernMore_e]
+                                                      ) [ExprNoTern]
+                                                    ) [CondFact_expr]
+                                                    CondAnd_e(
+                                                    ) [CondAnd_e]
+                                                  ) [CondTerm]
+                                                  CondOr_e(
+                                                  ) [CondOr_e]
+                                                ) [Condition]
+                                                Stmt_if(
+                                                  Condition(
+                                                    CondTerm(
+                                                      CondFact_relop(
+                                                        ExprNoTern(
+                                                          Term(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              FSub_des(
+                                                                Des_plain(
+                                                                  DesignatorArrayName(
+                                                                   i
+                                                                  ) [DesignatorArrayName]
+                                                                ) [Des_plain]
+                                                              ) [FSub_des]
+                                                            ) [Factor]
+                                                            FactorMore_e(
+                                                            ) [FactorMore_e]
+                                                          ) [Term]
+                                                          ExprNoTernMore_e(
+                                                          ) [ExprNoTernMore_e]
+                                                        ) [ExprNoTern]
+                                                        Rel_eq(
+                                                        ) [Rel_eq]
+                                                        ExprNoTern(
+                                                          Term(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              FSub_num(
+                                                               5
+                                                              ) [FSub_num]
+                                                            ) [Factor]
+                                                            FactorMore_e(
+                                                            ) [FactorMore_e]
+                                                          ) [Term]
+                                                          ExprNoTernMore_e(
+                                                          ) [ExprNoTernMore_e]
+                                                        ) [ExprNoTern]
+                                                      ) [CondFact_relop]
+                                                      CondAnd_e(
+                                                      ) [CondAnd_e]
+                                                    ) [CondTerm]
+                                                    CondOr_e(
+                                                    ) [CondOr_e]
+                                                  ) [Condition]
+                                                  Stmt_print(
+                                                    Expr_simple(
+                                                      ExprNoTern(
+                                                        Term(
+                                                          Factor(
+                                                            Unary_e(
+                                                            ) [Unary_e]
+                                                            FSub_num(
+                                                             1
+                                                            ) [FSub_num]
+                                                          ) [Factor]
+                                                          FactorMore_e(
+                                                          ) [FactorMore_e]
+                                                        ) [Term]
+                                                        ExprNoTernMore_e(
+                                                        ) [ExprNoTernMore_e]
+                                                      ) [ExprNoTern]
+                                                    ) [Expr_simple]
+                                                  ) [Stmt_print]
+                                                  Else_else(
+                                                    Stmt_print(
+                                                      Expr_simple(
+                                                        ExprNoTern(
+                                                          Term(
+                                                            Factor(
+                                                              Unary_minus(
+                                                              ) [Unary_minus]
+                                                              FSub_num(
+                                                               1
+                                                              ) [FSub_num]
+                                                            ) [Factor]
+                                                            FactorMore_e(
+                                                            ) [FactorMore_e]
+                                                          ) [Term]
+                                                          ExprNoTernMore_e(
+                                                          ) [ExprNoTernMore_e]
+                                                        ) [ExprNoTern]
+                                                      ) [Expr_simple]
+                                                    ) [Stmt_print]
+                                                  ) [Else_else]
+                                                ) [Stmt_if]
+                                                Else_e(
+                                                ) [Else_e]
+                                              ) [Stmt_if]
+                                            ) [StmtList_more]
+                                            Stmt_desig(
+                                              DesStmt_assign(
+                                                Des_plain(
+                                                  DesignatorArrayName(
+                                                   niz
+                                                  ) [DesignatorArrayName]
+                                                ) [Des_plain]
+                                                Assignop(
+                                                ) [Assignop]
+                                                Expr_simple(
+                                                  ExprNoTern(
+                                                    Term(
+                                                      Factor(
+                                                        Unary_e(
+                                                        ) [Unary_e]
+                                                        FSub_newArr(
+                                                          Type(
+                                                           int
+                                                          ) [Type]
+                                                          Expr_simple(
+                                                            ExprNoTern(
+                                                              Term(
+                                                                Factor(
+                                                                  Unary_e(
+                                                                  ) [Unary_e]
+                                                                  FSub_num(
+                                                                   3
+                                                                  ) [FSub_num]
+                                                                ) [Factor]
+                                                                FactorMore_e(
+                                                                ) [FactorMore_e]
+                                                              ) [Term]
+                                                              ExprNoTernMore_e(
+                                                              ) [ExprNoTernMore_e]
+                                                            ) [ExprNoTern]
+                                                          ) [Expr_simple]
+                                                        ) [FSub_newArr]
+                                                      ) [Factor]
+                                                      FactorMore_e(
+                                                      ) [FactorMore_e]
+                                                    ) [Term]
+                                                    ExprNoTernMore_e(
+                                                    ) [ExprNoTernMore_e]
+                                                  ) [ExprNoTern]
+                                                ) [Expr_simple]
+                                              ) [DesStmt_assign]
+                                            ) [Stmt_desig]
+                                          ) [StmtList_more]
+                                          Stmt_desig(
+                                            DesStmt_assign(
+                                              Des_index(
+                                                DesignatorArrayName(
+                                                 niz
+                                                ) [DesignatorArrayName]
+                                                Expr_simple(
+                                                  ExprNoTern(
+                                                    Term(
+                                                      Factor(
+                                                        Unary_e(
+                                                        ) [Unary_e]
+                                                        FSub_num(
+                                                         0
+                                                        ) [FSub_num]
+                                                      ) [Factor]
+                                                      FactorMore_e(
+                                                      ) [FactorMore_e]
+                                                    ) [Term]
+                                                    ExprNoTernMore_e(
+                                                    ) [ExprNoTernMore_e]
+                                                  ) [ExprNoTern]
+                                                ) [Expr_simple]
+                                              ) [Des_index]
+                                              Assignop(
+                                              ) [Assignop]
+                                              Expr_simple(
+                                                ExprNoTern(
+                                                  Term(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      FSub_num(
+                                                       1
+                                                      ) [FSub_num]
+                                                    ) [Factor]
+                                                    FactorMore_e(
+                                                    ) [FactorMore_e]
+                                                  ) [Term]
+                                                  ExprNoTernMore_e(
+                                                  ) [ExprNoTernMore_e]
+                                                ) [ExprNoTern]
+                                              ) [Expr_simple]
+                                            ) [DesStmt_assign]
+                                          ) [Stmt_desig]
+                                        ) [StmtList_more]
+                                        Stmt_desig(
+                                          DesStmt_assign(
+                                            Des_index(
+                                              DesignatorArrayName(
+                                               niz
+                                              ) [DesignatorArrayName]
+                                              Expr_simple(
+                                                ExprNoTern(
+                                                  Term(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      FSub_num(
+                                                       1
+                                                      ) [FSub_num]
+                                                    ) [Factor]
+                                                    FactorMore_e(
+                                                    ) [FactorMore_e]
+                                                  ) [Term]
+                                                  ExprNoTernMore_e(
+                                                  ) [ExprNoTernMore_e]
+                                                ) [ExprNoTern]
+                                              ) [Expr_simple]
+                                            ) [Des_index]
+                                            Assignop(
+                                            ) [Assignop]
+                                            Expr_simple(
+                                              ExprNoTern(
+                                                Term(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    FSub_num(
+                                                     2
+                                                    ) [FSub_num]
+                                                  ) [Factor]
+                                                  FactorMore_e(
+                                                  ) [FactorMore_e]
+                                                ) [Term]
+                                                ExprNoTernMore_e(
+                                                ) [ExprNoTernMore_e]
+                                              ) [ExprNoTern]
+                                            ) [Expr_simple]
+                                          ) [DesStmt_assign]
+                                        ) [Stmt_desig]
+                                      ) [StmtList_more]
+                                      Stmt_desig(
+                                        DesStmt_assign(
+                                          Des_index(
+                                            DesignatorArrayName(
+                                             niz
+                                            ) [DesignatorArrayName]
+                                            Expr_simple(
+                                              ExprNoTern(
+                                                Term(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    FSub_num(
+                                                     2
+                                                    ) [FSub_num]
+                                                  ) [Factor]
+                                                  FactorMore_e(
+                                                  ) [FactorMore_e]
+                                                ) [Term]
+                                                ExprNoTernMore_e(
+                                                ) [ExprNoTernMore_e]
+                                              ) [ExprNoTern]
+                                            ) [Expr_simple]
+                                          ) [Des_index]
+                                          Assignop(
+                                          ) [Assignop]
+                                          Expr_simple(
+                                            ExprNoTern(
+                                              Term(
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  FSub_call(
+                                                    Des_plain(
+                                                      DesignatorArrayName(
+                                                       sum
+                                                      ) [DesignatorArrayName]
+                                                    ) [Des_plain]
+                                                    ActPars(
+                                                      Expr_simple(
+                                                        ExprNoTern(
+                                                          Term(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              FSub_des(
+                                                                Des_index(
+                                                                  DesignatorArrayName(
+                                                                   niz
+                                                                  ) [DesignatorArrayName]
+                                                                  Expr_simple(
+                                                                    ExprNoTern(
+                                                                      Term(
+                                                                        Factor(
+                                                                          Unary_e(
+                                                                          ) [Unary_e]
+                                                                          FSub_num(
+                                                                           1
+                                                                          ) [FSub_num]
+                                                                        ) [Factor]
+                                                                        FactorMore_e(
+                                                                        ) [FactorMore_e]
+                                                                      ) [Term]
+                                                                      ExprNoTernMore_e(
+                                                                      ) [ExprNoTernMore_e]
+                                                                    ) [ExprNoTern]
+                                                                  ) [Expr_simple]
+                                                                ) [Des_index]
+                                                              ) [FSub_des]
+                                                            ) [Factor]
+                                                            FactorMore_e(
+                                                            ) [FactorMore_e]
+                                                          ) [Term]
+                                                          ExprNoTernMore_e(
+                                                          ) [ExprNoTernMore_e]
+                                                        ) [ExprNoTern]
+                                                      ) [Expr_simple]
+                                                      ActParsMore_more(
+                                                        ActParsMore_e(
+                                                        ) [ActParsMore_e]
+                                                        Expr_simple(
+                                                          ExprNoTern(
+                                                            Term(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                FSub_des(
+                                                                  Des_index(
+                                                                    DesignatorArrayName(
+                                                                     niz
+                                                                    ) [DesignatorArrayName]
+                                                                    Expr_simple(
+                                                                      ExprNoTern(
+                                                                        Term(
+                                                                          Factor(
+                                                                            Unary_e(
+                                                                            ) [Unary_e]
+                                                                            FSub_num(
+                                                                             0
+                                                                            ) [FSub_num]
+                                                                          ) [Factor]
+                                                                          FactorMore_e(
+                                                                          ) [FactorMore_e]
+                                                                        ) [Term]
+                                                                        ExprNoTernMore_e(
+                                                                        ) [ExprNoTernMore_e]
+                                                                      ) [ExprNoTern]
+                                                                    ) [Expr_simple]
+                                                                  ) [Des_index]
+                                                                ) [FSub_des]
+                                                              ) [Factor]
+                                                              FactorMore_e(
+                                                              ) [FactorMore_e]
+                                                            ) [Term]
+                                                            ExprNoTernMore_e(
+                                                            ) [ExprNoTernMore_e]
+                                                          ) [ExprNoTern]
+                                                        ) [Expr_simple]
+                                                      ) [ActParsMore_more]
+                                                    ) [ActPars]
+                                                  ) [FSub_call]
+                                                ) [Factor]
+                                                FactorMore_e(
+                                                ) [FactorMore_e]
+                                              ) [Term]
+                                              ExprNoTernMore_more(
+                                                ExprNoTernMore_e(
+                                                ) [ExprNoTernMore_e]
+                                                Add_plus(
+                                                ) [Add_plus]
+                                                Term(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    FSub_num(
+                                                     1
+                                                    ) [FSub_num]
+                                                  ) [Factor]
+                                                  FactorMore_e(
+                                                  ) [FactorMore_e]
+                                                ) [Term]
+                                              ) [ExprNoTernMore_more]
+                                            ) [ExprNoTern]
+                                          ) [Expr_simple]
+                                        ) [DesStmt_assign]
+                                      ) [Stmt_desig]
+                                    ) [StmtList_more]
+                                    Stmt_if(
+                                      Condition(
+                                        CondTerm(
+                                          CondFact_relop(
+                                            ExprNoTern(
+                                              Term(
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  FSub_des(
+                                                    Des_index(
+                                                      DesignatorArrayName(
+                                                       niz
+                                                      ) [DesignatorArrayName]
+                                                      Expr_simple(
+                                                        ExprNoTern(
+                                                          Term(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              FSub_num(
+                                                               2
+                                                              ) [FSub_num]
+                                                            ) [Factor]
+                                                            FactorMore_e(
+                                                            ) [FactorMore_e]
+                                                          ) [Term]
+                                                          ExprNoTernMore_e(
+                                                          ) [ExprNoTernMore_e]
+                                                        ) [ExprNoTern]
+                                                      ) [Expr_simple]
+                                                    ) [Des_index]
+                                                  ) [FSub_des]
+                                                ) [Factor]
+                                                FactorMore_e(
+                                                ) [FactorMore_e]
+                                              ) [Term]
+                                              ExprNoTernMore_e(
+                                              ) [ExprNoTernMore_e]
+                                            ) [ExprNoTern]
+                                            Rel_eq(
+                                            ) [Rel_eq]
+                                            ExprNoTern(
+                                              Term(
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  FSub_num(
+                                                   4
+                                                  ) [FSub_num]
+                                                ) [Factor]
+                                                FactorMore_e(
+                                                ) [FactorMore_e]
+                                              ) [Term]
+                                              ExprNoTernMore_e(
+                                              ) [ExprNoTernMore_e]
+                                            ) [ExprNoTern]
+                                          ) [CondFact_relop]
+                                          CondAnd_e(
+                                          ) [CondAnd_e]
+                                        ) [CondTerm]
+                                        CondOr_more(
+                                          CondOr_e(
+                                          ) [CondOr_e]
+                                          CondTerm(
+                                            CondFact_expr(
+                                              ExprNoTern(
+                                                Term(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    FSub_call0(
+                                                      Des_plain(
+                                                        DesignatorArrayName(
+                                                         verify
+                                                        ) [DesignatorArrayName]
+                                                      ) [Des_plain]
+                                                    ) [FSub_call0]
+                                                  ) [Factor]
+                                                  FactorMore_e(
+                                                  ) [FactorMore_e]
+                                                ) [Term]
+                                                ExprNoTernMore_e(
+                                                ) [ExprNoTernMore_e]
+                                              ) [ExprNoTern]
+                                            ) [CondFact_expr]
+                                            CondAnd_e(
+                                            ) [CondAnd_e]
+                                          ) [CondTerm]
+                                        ) [CondOr_more]
+                                      ) [Condition]
+                                      Stmt_print(
+                                        Expr_simple(
+                                          ExprNoTern(
+                                            Term(
+                                              Factor(
+                                                Unary_e(
+                                                ) [Unary_e]
+                                                FSub_call(
+                                                  Des_plain(
+                                                    DesignatorArrayName(
+                                                     ord
+                                                    ) [DesignatorArrayName]
+                                                  ) [Des_plain]
+                                                  ActPars(
+                                                    Expr_simple(
+                                                      ExprNoTern(
+                                                        Term(
+                                                          Factor(
+                                                            Unary_e(
+                                                            ) [Unary_e]
+                                                            FSub_char(
+                                                             A
+                                                            ) [FSub_char]
+                                                          ) [Factor]
+                                                          FactorMore_e(
+                                                          ) [FactorMore_e]
+                                                        ) [Term]
+                                                        ExprNoTernMore_e(
+                                                        ) [ExprNoTernMore_e]
+                                                      ) [ExprNoTern]
+                                                    ) [Expr_simple]
+                                                    ActParsMore_e(
+                                                    ) [ActParsMore_e]
+                                                  ) [ActPars]
+                                                ) [FSub_call]
+                                              ) [Factor]
+                                              FactorMore_e(
+                                              ) [FactorMore_e]
+                                            ) [Term]
+                                            ExprNoTernMore_e(
+                                            ) [ExprNoTernMore_e]
+                                          ) [ExprNoTern]
+                                        ) [Expr_simple]
+                                      ) [Stmt_print]
+                                      Else_else(
+                                        Stmt_print(
+                                          Expr_simple(
+                                            ExprNoTern(
+                                              Term(
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  FSub_call(
+                                                    Des_plain(
+                                                      DesignatorArrayName(
+                                                       ord
+                                                      ) [DesignatorArrayName]
+                                                    ) [Des_plain]
+                                                    ActPars(
+                                                      Expr_simple(
+                                                        ExprNoTern(
+                                                          Term(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              FSub_char(
+                                                               a
+                                                              ) [FSub_char]
+                                                            ) [Factor]
+                                                            FactorMore_e(
+                                                            ) [FactorMore_e]
+                                                          ) [Term]
+                                                          ExprNoTernMore_e(
+                                                          ) [ExprNoTernMore_e]
+                                                        ) [ExprNoTern]
+                                                      ) [Expr_simple]
+                                                      ActParsMore_e(
+                                                      ) [ActParsMore_e]
+                                                    ) [ActPars]
+                                                  ) [FSub_call]
+                                                ) [Factor]
+                                                FactorMore_e(
+                                                ) [FactorMore_e]
+                                              ) [Term]
+                                              ExprNoTernMore_e(
+                                              ) [ExprNoTernMore_e]
+                                            ) [ExprNoTern]
+                                          ) [Expr_simple]
+                                        ) [Stmt_print]
+                                      ) [Else_else]
+                                    ) [Stmt_if]
+                                  ) [StmtList_more]
+                                  Stmt_print(
+                                    Expr_simple(
+                                      ExprNoTern(
+                                        Term(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            FSub_des(
+                                              Des_plain(
+                                                DesignatorArrayName(
+                                                 eol
+                                                ) [DesignatorArrayName]
+                                              ) [Des_plain]
+                                            ) [FSub_des]
+                                          ) [Factor]
+                                          FactorMore_e(
+                                          ) [FactorMore_e]
+                                        ) [Term]
+                                        ExprNoTernMore_e(
+                                        ) [ExprNoTernMore_e]
+                                      ) [ExprNoTern]
+                                    ) [Expr_simple]
+                                  ) [Stmt_print]
+                                ) [StmtList_more]
+                                Stmt_desig(
+                                  DesStmt_assign(
+                                    Des_plain(
+                                      DesignatorArrayName(
+                                       i
+                                      ) [DesignatorArrayName]
+                                    ) [Des_plain]
+                                    Assignop(
+                                    ) [Assignop]
+                                    Expr_simple(
+                                      ExprNoTern(
+                                        Term(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            FSub_num(
+                                             0
+                                            ) [FSub_num]
+                                          ) [Factor]
+                                          FactorMore_e(
+                                          ) [FactorMore_e]
+                                        ) [Term]
+                                        ExprNoTernMore_e(
+                                        ) [ExprNoTernMore_e]
+                                      ) [ExprNoTern]
+                                    ) [Expr_simple]
+                                  ) [DesStmt_assign]
+                                ) [Stmt_desig]
+                              ) [StmtList_more]
+                              Stmt_for(
+                                ForDes_e(
+                                ) [ForDes_e]
+                                ForCond_cond(
+                                  Condition(
+                                    CondTerm(
+                                      CondFact_relop(
+                                        ExprNoTern(
+                                          Term(
+                                            Factor(
+                                              Unary_e(
+                                              ) [Unary_e]
+                                              FSub_des(
+                                                Des_plain(
+                                                  DesignatorArrayName(
+                                                   i
+                                                  ) [DesignatorArrayName]
+                                                ) [Des_plain]
+                                              ) [FSub_des]
+                                            ) [Factor]
+                                            FactorMore_e(
+                                            ) [FactorMore_e]
+                                          ) [Term]
+                                          ExprNoTernMore_e(
+                                          ) [ExprNoTernMore_e]
+                                        ) [ExprNoTern]
+                                        Rel_lt(
+                                        ) [Rel_lt]
+                                        ExprNoTern(
+                                          Term(
+                                            Factor(
+                                              Unary_e(
+                                              ) [Unary_e]
+                                              FSub_num(
+                                               10
+                                              ) [FSub_num]
+                                            ) [Factor]
+                                            FactorMore_e(
+                                            ) [FactorMore_e]
+                                          ) [Term]
+                                          ExprNoTernMore_e(
+                                          ) [ExprNoTernMore_e]
+                                        ) [ExprNoTern]
+                                      ) [CondFact_relop]
+                                      CondAnd_e(
+                                      ) [CondAnd_e]
+                                    ) [CondTerm]
+                                    CondOr_e(
+                                    ) [CondOr_e]
+                                  ) [Condition]
+                                ) [ForCond_cond]
+                                ForDes_e(
+                                ) [ForDes_e]
+                                Stmt_block(
+                                  StmtList_more(
+                                    StmtList_more(
+                                      StmtList_more(
+                                        StmtList_e(
+                                        ) [StmtList_e]
+                                        Stmt_if(
+                                          Condition(
+                                            CondTerm(
+                                              CondFact_relop(
+                                                ExprNoTern(
+                                                  Term(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      FSub_des(
+                                                        Des_plain(
+                                                          DesignatorArrayName(
+                                                           i
+                                                          ) [DesignatorArrayName]
+                                                        ) [Des_plain]
+                                                      ) [FSub_des]
+                                                    ) [Factor]
+                                                    FactorMore_e(
+                                                    ) [FactorMore_e]
+                                                  ) [Term]
+                                                  ExprNoTernMore_e(
+                                                  ) [ExprNoTernMore_e]
+                                                ) [ExprNoTern]
+                                                Rel_eq(
+                                                ) [Rel_eq]
+                                                ExprNoTern(
+                                                  Term(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      FSub_num(
+                                                       3
+                                                      ) [FSub_num]
+                                                    ) [Factor]
+                                                    FactorMore_e(
+                                                    ) [FactorMore_e]
+                                                  ) [Term]
+                                                  ExprNoTernMore_e(
+                                                  ) [ExprNoTernMore_e]
+                                                ) [ExprNoTern]
+                                              ) [CondFact_relop]
+                                              CondAnd_e(
+                                              ) [CondAnd_e]
+                                            ) [CondTerm]
+                                            CondOr_e(
+                                            ) [CondOr_e]
+                                          ) [Condition]
+                                          Stmt_block(
+                                            StmtList_more(
+                                              StmtList_more(
+                                                StmtList_e(
+                                                ) [StmtList_e]
+                                                Stmt_desig(
+                                                  DesStmt_inc(
+                                                    Des_plain(
+                                                      DesignatorArrayName(
+                                                       i
+                                                      ) [DesignatorArrayName]
+                                                    ) [Des_plain]
+                                                  ) [DesStmt_inc]
+                                                ) [Stmt_desig]
+                                              ) [StmtList_more]
+                                              Stmt_continue(
+                                              ) [Stmt_continue]
+                                            ) [StmtList_more]
+                                          ) [Stmt_block]
+                                          Else_e(
+                                          ) [Else_e]
+                                        ) [Stmt_if]
+                                      ) [StmtList_more]
+                                      Stmt_if(
+                                        Condition(
+                                          CondTerm(
+                                            CondFact_relop(
+                                              ExprNoTern(
+                                                Term(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    FSub_des(
+                                                      Des_plain(
+                                                        DesignatorArrayName(
+                                                         i
+                                                        ) [DesignatorArrayName]
+                                                      ) [Des_plain]
+                                                    ) [FSub_des]
+                                                  ) [Factor]
+                                                  FactorMore_e(
+                                                  ) [FactorMore_e]
+                                                ) [Term]
+                                                ExprNoTernMore_e(
+                                                ) [ExprNoTernMore_e]
+                                              ) [ExprNoTern]
+                                              Rel_eq(
+                                              ) [Rel_eq]
+                                              ExprNoTern(
+                                                Term(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    FSub_num(
+                                                     4
+                                                    ) [FSub_num]
+                                                  ) [Factor]
+                                                  FactorMore_e(
+                                                  ) [FactorMore_e]
+                                                ) [Term]
+                                                ExprNoTernMore_e(
+                                                ) [ExprNoTernMore_e]
+                                              ) [ExprNoTern]
+                                            ) [CondFact_relop]
+                                            CondAnd_e(
+                                            ) [CondAnd_e]
+                                          ) [CondTerm]
+                                          CondOr_e(
+                                          ) [CondOr_e]
+                                        ) [Condition]
+                                        Stmt_break(
+                                        ) [Stmt_break]
+                                        Else_e(
+                                        ) [Else_e]
+                                      ) [Stmt_if]
+                                    ) [StmtList_more]
+                                    Stmt_desig(
+                                      DesStmt_assign(
+                                        Des_plain(
+                                          DesignatorArrayName(
+                                           i
+                                          ) [DesignatorArrayName]
+                                        ) [Des_plain]
+                                        Assignop(
+                                        ) [Assignop]
+                                        Expr_simple(
+                                          ExprNoTern(
+                                            Term(
+                                              Factor(
+                                                Unary_e(
+                                                ) [Unary_e]
+                                                FSub_call(
+                                                  Des_plain(
+                                                    DesignatorArrayName(
+                                                     inkrement
+                                                    ) [DesignatorArrayName]
+                                                  ) [Des_plain]
+                                                  ActPars(
+                                                    Expr_simple(
+                                                      ExprNoTern(
+                                                        Term(
+                                                          Factor(
+                                                            Unary_e(
+                                                            ) [Unary_e]
+                                                            FSub_des(
+                                                              Des_plain(
+                                                                DesignatorArrayName(
+                                                                 i
+                                                                ) [DesignatorArrayName]
+                                                              ) [Des_plain]
+                                                            ) [FSub_des]
+                                                          ) [Factor]
+                                                          FactorMore_e(
+                                                          ) [FactorMore_e]
+                                                        ) [Term]
+                                                        ExprNoTernMore_e(
+                                                        ) [ExprNoTernMore_e]
+                                                      ) [ExprNoTern]
+                                                    ) [Expr_simple]
+                                                    ActParsMore_more(
+                                                      ActParsMore_e(
+                                                      ) [ActParsMore_e]
+                                                      Expr_simple(
+                                                        ExprNoTern(
+                                                          Term(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              FSub_num(
+                                                               1
+                                                              ) [FSub_num]
+                                                            ) [Factor]
+                                                            FactorMore_e(
+                                                            ) [FactorMore_e]
+                                                          ) [Term]
+                                                          ExprNoTernMore_e(
+                                                          ) [ExprNoTernMore_e]
+                                                        ) [ExprNoTern]
+                                                      ) [Expr_simple]
+                                                    ) [ActParsMore_more]
+                                                  ) [ActPars]
+                                                ) [FSub_call]
+                                              ) [Factor]
+                                              FactorMore_e(
+                                              ) [FactorMore_e]
+                                            ) [Term]
+                                            ExprNoTernMore_e(
+                                            ) [ExprNoTernMore_e]
+                                          ) [ExprNoTern]
+                                        ) [Expr_simple]
+                                      ) [DesStmt_assign]
+                                    ) [Stmt_desig]
+                                  ) [StmtList_more]
+                                ) [Stmt_block]
+                              ) [Stmt_for]
+                            ) [StmtList_more]
+                            Stmt_if(
+                              Condition(
+                                CondTerm(
+                                  CondFact_relop(
+                                    ExprNoTern(
+                                      Term(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FSub_des(
+                                            Des_plain(
+                                              DesignatorArrayName(
+                                               i
+                                              ) [DesignatorArrayName]
+                                            ) [Des_plain]
+                                          ) [FSub_des]
+                                        ) [Factor]
+                                        FactorMore_e(
+                                        ) [FactorMore_e]
+                                      ) [Term]
+                                      ExprNoTernMore_e(
+                                      ) [ExprNoTernMore_e]
+                                    ) [ExprNoTern]
+                                    Rel_eq(
+                                    ) [Rel_eq]
+                                    ExprNoTern(
+                                      Term(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FSub_num(
+                                           3
+                                          ) [FSub_num]
+                                        ) [Factor]
+                                        FactorMore_e(
+                                        ) [FactorMore_e]
+                                      ) [Term]
+                                      ExprNoTernMore_e(
+                                      ) [ExprNoTernMore_e]
+                                    ) [ExprNoTern]
+                                  ) [CondFact_relop]
+                                  CondAnd_more(
+                                    CondAnd_e(
+                                    ) [CondAnd_e]
+                                    CondFact_expr(
+                                      ExprNoTern(
+                                        Term(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            FSub_call0(
+                                              Des_plain(
+                                                DesignatorArrayName(
+                                                 verify
+                                                ) [DesignatorArrayName]
+                                              ) [Des_plain]
+                                            ) [FSub_call0]
+                                          ) [Factor]
+                                          FactorMore_e(
+                                          ) [FactorMore_e]
+                                        ) [Term]
+                                        ExprNoTernMore_e(
+                                        ) [ExprNoTernMore_e]
+                                      ) [ExprNoTern]
+                                    ) [CondFact_expr]
+                                  ) [CondAnd_more]
+                                ) [CondTerm]
+                                CondOr_e(
+                                ) [CondOr_e]
+                              ) [Condition]
+                              Stmt_print(
+                                Expr_simple(
+                                  ExprNoTern(
+                                    Term(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FSub_num(
+                                         4
+                                        ) [FSub_num]
+                                      ) [Factor]
+                                      FactorMore_e(
+                                      ) [FactorMore_e]
+                                    ) [Term]
+                                    ExprNoTernMore_e(
+                                    ) [ExprNoTernMore_e]
+                                  ) [ExprNoTern]
+                                ) [Expr_simple]
+                              ) [Stmt_print]
+                              Else_else(
+                                Stmt_print(
+                                  Expr_simple(
+                                    ExprNoTern(
+                                      Term(
+                                        Factor(
+                                          Unary_minus(
+                                          ) [Unary_minus]
+                                          FSub_num(
+                                           4
+                                          ) [FSub_num]
+                                        ) [Factor]
+                                        FactorMore_e(
+                                        ) [FactorMore_e]
+                                      ) [Term]
+                                      ExprNoTernMore_e(
+                                      ) [ExprNoTernMore_e]
+                                    ) [ExprNoTern]
+                                  ) [Expr_simple]
+                                ) [Stmt_print]
+                              ) [Else_else]
+                            ) [Stmt_if]
+                          ) [StmtList_more]
+                          Stmt_read(
+                            Des_index(
+                              DesignatorArrayName(
+                               niz
+                              ) [DesignatorArrayName]
+                              Expr_simple(
+                                ExprNoTern(
+                                  Term(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      FSub_num(
+                                       0
+                                      ) [FSub_num]
+                                    ) [Factor]
+                                    FactorMore_e(
+                                    ) [FactorMore_e]
+                                  ) [Term]
+                                  ExprNoTernMore_e(
+                                  ) [ExprNoTernMore_e]
+                                ) [ExprNoTern]
+                              ) [Expr_simple]
+                            ) [Des_index]
+                          ) [Stmt_read]
+                        ) [StmtList_more]
+                        Stmt_read(
+                          Des_index(
+                            DesignatorArrayName(
+                             niz
+                            ) [DesignatorArrayName]
+                            Expr_simple(
+                              ExprNoTern(
+                                Term(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FSub_num(
+                                     1
+                                    ) [FSub_num]
+                                  ) [Factor]
+                                  FactorMore_e(
+                                  ) [FactorMore_e]
+                                ) [Term]
+                                ExprNoTernMore_e(
+                                ) [ExprNoTernMore_e]
+                              ) [ExprNoTern]
+                            ) [Expr_simple]
+                          ) [Des_index]
+                        ) [Stmt_read]
+                      ) [StmtList_more]
+                      Stmt_read(
+                        Des_index(
+                          DesignatorArrayName(
+                           niz
+                          ) [DesignatorArrayName]
+                          Expr_simple(
+                            ExprNoTern(
+                              Term(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FSub_num(
+                                   2
+                                  ) [FSub_num]
+                                ) [Factor]
+                                FactorMore_e(
+                                ) [FactorMore_e]
+                              ) [Term]
+                              ExprNoTernMore_e(
+                              ) [ExprNoTernMore_e]
+                            ) [ExprNoTern]
+                          ) [Expr_simple]
+                        ) [Des_index]
+                      ) [Stmt_read]
+                    ) [StmtList_more]
+                    Stmt_print(
+                      Expr_simple(
+                        ExprNoTern(
+                          Term(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FSub_des(
+                                Des_plain(
+                                  DesignatorArrayName(
+                                   eol
+                                  ) [DesignatorArrayName]
+                                ) [Des_plain]
+                              ) [FSub_des]
+                            ) [Factor]
+                            FactorMore_e(
+                            ) [FactorMore_e]
+                          ) [Term]
+                          ExprNoTernMore_e(
+                          ) [ExprNoTernMore_e]
+                        ) [ExprNoTern]
+                      ) [Expr_simple]
+                    ) [Stmt_print]
+                  ) [StmtList_more]
+                  Stmt_print(
+                    Expr_simple(
+                      ExprNoTern(
+                        Term(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_call(
+                              Des_plain(
+                                DesignatorArrayName(
+                                 sum
+                                ) [DesignatorArrayName]
+                              ) [Des_plain]
+                              ActPars(
+                                Expr_simple(
+                                  ExprNoTern(
+                                    Term(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FSub_call(
+                                          Des_plain(
+                                            DesignatorArrayName(
+                                             sum
+                                            ) [DesignatorArrayName]
+                                          ) [Des_plain]
+                                          ActPars(
+                                            Expr_simple(
+                                              ExprNoTern(
+                                                Term(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    FSub_des(
+                                                      Des_index(
+                                                        DesignatorArrayName(
+                                                         niz
+                                                        ) [DesignatorArrayName]
+                                                        Expr_simple(
+                                                          ExprNoTern(
+                                                            Term(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                FSub_num(
+                                                                 0
+                                                                ) [FSub_num]
+                                                              ) [Factor]
+                                                              FactorMore_e(
+                                                              ) [FactorMore_e]
+                                                            ) [Term]
+                                                            ExprNoTernMore_e(
+                                                            ) [ExprNoTernMore_e]
+                                                          ) [ExprNoTern]
+                                                        ) [Expr_simple]
+                                                      ) [Des_index]
+                                                    ) [FSub_des]
+                                                  ) [Factor]
+                                                  FactorMore_e(
+                                                  ) [FactorMore_e]
+                                                ) [Term]
+                                                ExprNoTernMore_e(
+                                                ) [ExprNoTernMore_e]
+                                              ) [ExprNoTern]
+                                            ) [Expr_simple]
+                                            ActParsMore_more(
+                                              ActParsMore_e(
+                                              ) [ActParsMore_e]
+                                              Expr_simple(
+                                                ExprNoTern(
+                                                  Term(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      FSub_des(
+                                                        Des_index(
+                                                          DesignatorArrayName(
+                                                           niz
+                                                          ) [DesignatorArrayName]
+                                                          Expr_simple(
+                                                            ExprNoTern(
+                                                              Term(
+                                                                Factor(
+                                                                  Unary_e(
+                                                                  ) [Unary_e]
+                                                                  FSub_num(
+                                                                   1
+                                                                  ) [FSub_num]
+                                                                ) [Factor]
+                                                                FactorMore_e(
+                                                                ) [FactorMore_e]
+                                                              ) [Term]
+                                                              ExprNoTernMore_e(
+                                                              ) [ExprNoTernMore_e]
+                                                            ) [ExprNoTern]
+                                                          ) [Expr_simple]
+                                                        ) [Des_index]
+                                                      ) [FSub_des]
+                                                    ) [Factor]
+                                                    FactorMore_e(
+                                                    ) [FactorMore_e]
+                                                  ) [Term]
+                                                  ExprNoTernMore_e(
+                                                  ) [ExprNoTernMore_e]
+                                                ) [ExprNoTern]
+                                              ) [Expr_simple]
+                                            ) [ActParsMore_more]
+                                          ) [ActPars]
+                                        ) [FSub_call]
+                                      ) [Factor]
+                                      FactorMore_e(
+                                      ) [FactorMore_e]
+                                    ) [Term]
+                                    ExprNoTernMore_e(
+                                    ) [ExprNoTernMore_e]
+                                  ) [ExprNoTern]
+                                ) [Expr_simple]
+                                ActParsMore_more(
+                                  ActParsMore_e(
+                                  ) [ActParsMore_e]
+                                  Expr_simple(
+                                    ExprNoTern(
+                                      Term(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FSub_des(
+                                            Des_index(
+                                              DesignatorArrayName(
+                                               niz
+                                              ) [DesignatorArrayName]
+                                              Expr_simple(
+                                                ExprNoTern(
+                                                  Term(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      FSub_num(
+                                                       2
+                                                      ) [FSub_num]
+                                                    ) [Factor]
+                                                    FactorMore_e(
+                                                    ) [FactorMore_e]
+                                                  ) [Term]
+                                                  ExprNoTernMore_e(
+                                                  ) [ExprNoTernMore_e]
+                                                ) [ExprNoTern]
+                                              ) [Expr_simple]
+                                            ) [Des_index]
+                                          ) [FSub_des]
+                                        ) [Factor]
+                                        FactorMore_e(
+                                        ) [FactorMore_e]
+                                      ) [Term]
+                                      ExprNoTernMore_e(
+                                      ) [ExprNoTernMore_e]
+                                    ) [ExprNoTern]
+                                  ) [Expr_simple]
+                                ) [ActParsMore_more]
+                              ) [ActPars]
+                            ) [FSub_call]
+                          ) [Factor]
+                          FactorMore_e(
+                          ) [FactorMore_e]
+                        ) [Term]
+                        ExprNoTernMore_e(
+                        ) [ExprNoTernMore_e]
+                      ) [ExprNoTern]
+                    ) [Expr_simple]
+                  ) [Stmt_print]
+                ) [StmtList_more]
+                Stmt_for(
+                  ForDes_stmt(
+                    DesStmt_assign(
+                      Des_plain(
+                        DesignatorArrayName(
+                         i
+                        ) [DesignatorArrayName]
+                      ) [Des_plain]
+                      Assignop(
+                      ) [Assignop]
+                      Expr_simple(
+                        ExprNoTern(
+                          Term(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FSub_num(
+                               0
+                              ) [FSub_num]
+                            ) [Factor]
+                            FactorMore_e(
+                            ) [FactorMore_e]
+                          ) [Term]
+                          ExprNoTernMore_e(
+                          ) [ExprNoTernMore_e]
+                        ) [ExprNoTern]
+                      ) [Expr_simple]
+                    ) [DesStmt_assign]
+                  ) [ForDes_stmt]
+                  ForCond_cond(
+                    Condition(
+                      CondTerm(
+                        CondFact_relop(
+                          ExprNoTern(
+                            Term(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_des(
+                                  Des_plain(
+                                    DesignatorArrayName(
+                                     i
+                                    ) [DesignatorArrayName]
+                                  ) [Des_plain]
+                                ) [FSub_des]
+                              ) [Factor]
+                              FactorMore_e(
+                              ) [FactorMore_e]
+                            ) [Term]
+                            ExprNoTernMore_e(
+                            ) [ExprNoTernMore_e]
+                          ) [ExprNoTern]
+                          Rel_lt(
+                          ) [Rel_lt]
+                          ExprNoTern(
+                            Term(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_des(
+                                  Des_length(
+                                    DesignatorArrayName(
+                                     niz
+                                    ) [DesignatorArrayName]
+                                  ) [Des_length]
+                                ) [FSub_des]
+                              ) [Factor]
+                              FactorMore_e(
+                              ) [FactorMore_e]
+                            ) [Term]
+                            ExprNoTernMore_e(
+                            ) [ExprNoTernMore_e]
+                          ) [ExprNoTern]
+                        ) [CondFact_relop]
+                        CondAnd_e(
+                        ) [CondAnd_e]
+                      ) [CondTerm]
+                      CondOr_e(
+                      ) [CondOr_e]
+                    ) [Condition]
+                  ) [ForCond_cond]
+                  ForDes_stmt(
+                    DesStmt_inc(
+                      Des_plain(
+                        DesignatorArrayName(
+                         i
+                        ) [DesignatorArrayName]
+                      ) [Des_plain]
+                    ) [DesStmt_inc]
+                  ) [ForDes_stmt]
+                  Stmt_block(
+                    StmtList_more(
+                      StmtList_e(
+                      ) [StmtList_e]
+                      Stmt_print(
+                        Expr_simple(
+                          ExprNoTern(
+                            Term(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_des(
+                                  Des_plain(
+                                    DesignatorArrayName(
+                                     i
+                                    ) [DesignatorArrayName]
+                                  ) [Des_plain]
+                                ) [FSub_des]
+                              ) [Factor]
+                              FactorMore_e(
+                              ) [FactorMore_e]
+                            ) [Term]
+                            ExprNoTernMore_e(
+                            ) [ExprNoTernMore_e]
+                          ) [ExprNoTern]
+                        ) [Expr_simple]
+                      ) [Stmt_print]
+                    ) [StmtList_more]
+                  ) [Stmt_block]
+                ) [Stmt_for]
+              ) [StmtList_more]
+              Stmt_print(
+                Expr_simple(
+                  ExprNoTern(
+                    Term(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_des(
+                          Des_plain(
+                            DesignatorArrayName(
+                             eol
+                            ) [DesignatorArrayName]
+                          ) [Des_plain]
+                        ) [FSub_des]
+                      ) [Factor]
+                      FactorMore_e(
+                      ) [FactorMore_e]
+                    ) [Term]
+                    ExprNoTernMore_e(
+                    ) [ExprNoTernMore_e]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [Stmt_print]
+            ) [StmtList_more]
+            Stmt_print(
+              Expr_simple(
+                ExprNoTern(
+                  Term(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FSub_call(
+                        Des_plain(
+                          DesignatorArrayName(
+                           inkrement
+                          ) [DesignatorArrayName]
+                        ) [Des_plain]
+                        ActPars(
+                          Expr_simple(
+                            ExprNoTern(
+                              Term(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FSub_des(
+                                    Des_index(
+                                      DesignatorArrayName(
+                                       niz
+                                      ) [DesignatorArrayName]
+                                      Expr_simple(
+                                        ExprNoTern(
+                                          Term(
+                                            Factor(
+                                              Unary_e(
+                                              ) [Unary_e]
+                                              FSub_num(
+                                               2
+                                              ) [FSub_num]
+                                            ) [Factor]
+                                            FactorMore_e(
+                                            ) [FactorMore_e]
+                                          ) [Term]
+                                          ExprNoTernMore_e(
+                                          ) [ExprNoTernMore_e]
+                                        ) [ExprNoTern]
+                                      ) [Expr_simple]
+                                    ) [Des_index]
+                                  ) [FSub_des]
+                                ) [Factor]
+                                FactorMore_e(
+                                ) [FactorMore_e]
+                              ) [Term]
+                              ExprNoTernMore_e(
+                              ) [ExprNoTernMore_e]
+                            ) [ExprNoTern]
+                          ) [Expr_simple]
+                          ActParsMore_more(
+                            ActParsMore_e(
+                            ) [ActParsMore_e]
+                            Expr_simple(
+                              ExprNoTern(
+                                Term(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FSub_num(
+                                     2
+                                    ) [FSub_num]
+                                  ) [Factor]
+                                  FactorMore_e(
+                                  ) [FactorMore_e]
+                                ) [Term]
+                                ExprNoTernMore_e(
+                                ) [ExprNoTernMore_e]
+                              ) [ExprNoTern]
+                            ) [Expr_simple]
+                          ) [ActParsMore_more]
+                        ) [ActPars]
+                      ) [FSub_call]
+                    ) [Factor]
+                    FactorMore_e(
+                    ) [FactorMore_e]
+                  ) [Term]
+                  ExprNoTernMore_e(
+                  ) [ExprNoTernMore_e]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+            ) [Stmt_print]
+          ) [StmtList_more]
+          Stmt_print(
+            Expr_tern(
+              Condition(
+                CondTerm(
+                  CondFact_expr(
+                    ExprNoTern(
+                      Term(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FSub_call0(
+                            Des_plain(
+                              DesignatorArrayName(
+                               verify
+                              ) [DesignatorArrayName]
+                            ) [Des_plain]
+                          ) [FSub_call0]
+                        ) [Factor]
+                        FactorMore_e(
+                        ) [FactorMore_e]
+                      ) [Term]
+                      ExprNoTernMore_e(
+                      ) [ExprNoTernMore_e]
+                    ) [ExprNoTern]
+                  ) [CondFact_expr]
+                  CondAnd_e(
+                  ) [CondAnd_e]
+                ) [CondTerm]
+                CondOr_e(
+                ) [CondOr_e]
+              ) [Condition]
+              Expr_simple(
+                ExprNoTern(
+                  Term(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FSub_char(
+                       t
+                      ) [FSub_char]
+                    ) [Factor]
+                    FactorMore_e(
+                    ) [FactorMore_e]
+                  ) [Term]
+                  ExprNoTernMore_e(
+                  ) [ExprNoTernMore_e]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+              ColonElse(
+              ) [ColonElse]
+              Expr_simple(
+                ExprNoTern(
+                  Term(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FSub_char(
+                       f
+                      ) [FSub_char]
+                    ) [Factor]
+                    FactorMore_e(
+                    ) [FactorMore_e]
+                  ) [Term]
+                  ExprNoTernMore_e(
+                  ) [ExprNoTernMore_e]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+            ) [Expr_tern]
+          ) [Stmt_print]
+        ) [StmtList_more]
+        Stmt_for(
+          ForDes_stmt(
+            DesStmt_assign(
+              Des_plain(
+                DesignatorArrayName(
+                 i
+                ) [DesignatorArrayName]
+              ) [Des_plain]
+              Assignop(
+              ) [Assignop]
+              Expr_simple(
+                ExprNoTern(
+                  Term(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FSub_num(
+                       0
+                      ) [FSub_num]
+                    ) [Factor]
+                    FactorMore_e(
+                    ) [FactorMore_e]
+                  ) [Term]
+                  ExprNoTernMore_e(
+                  ) [ExprNoTernMore_e]
+                ) [ExprNoTern]
+              ) [Expr_simple]
+            ) [DesStmt_assign]
+          ) [ForDes_stmt]
+          ForCond_cond(
+            Condition(
+              CondTerm(
+                CondFact_relop(
+                  ExprNoTern(
+                    Term(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_des(
+                          Des_plain(
+                            DesignatorArrayName(
+                             i
+                            ) [DesignatorArrayName]
+                          ) [Des_plain]
+                        ) [FSub_des]
+                      ) [Factor]
+                      FactorMore_e(
+                      ) [FactorMore_e]
+                    ) [Term]
+                    ExprNoTernMore_e(
+                    ) [ExprNoTernMore_e]
+                  ) [ExprNoTern]
+                  Rel_lt(
+                  ) [Rel_lt]
+                  ExprNoTern(
+                    Term(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_num(
+                         10
+                        ) [FSub_num]
+                      ) [Factor]
+                      FactorMore_e(
+                      ) [FactorMore_e]
+                    ) [Term]
+                    ExprNoTernMore_e(
+                    ) [ExprNoTernMore_e]
+                  ) [ExprNoTern]
+                ) [CondFact_relop]
+                CondAnd_e(
+                ) [CondAnd_e]
+              ) [CondTerm]
+              CondOr_e(
+              ) [CondOr_e]
+            ) [Condition]
+          ) [ForCond_cond]
+          ForDes_stmt(
+            DesStmt_inc(
+              Des_plain(
+                DesignatorArrayName(
+                 i
+                ) [DesignatorArrayName]
+              ) [Des_plain]
+            ) [DesStmt_inc]
+          ) [ForDes_stmt]
+          Stmt_block(
+            StmtList_more(
+              StmtList_more(
+                StmtList_e(
+                ) [StmtList_e]
+                Stmt_switch(
+                  Expr_simple(
+                    ExprNoTern(
+                      Term(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FSub_des(
+                            Des_plain(
+                              DesignatorArrayName(
+                               i
+                              ) [DesignatorArrayName]
+                            ) [Des_plain]
+                          ) [FSub_des]
+                        ) [Factor]
+                        FactorMore_e(
+                        ) [FactorMore_e]
+                      ) [Term]
+                      ExprNoTernMore_more(
+                        ExprNoTernMore_e(
+                        ) [ExprNoTernMore_e]
+                        Add_plus(
+                        ) [Add_plus]
+                        Term(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_num(
+                             1
+                            ) [FSub_num]
+                          ) [Factor]
+                          FactorMore_e(
+                          ) [FactorMore_e]
+                        ) [Term]
+                      ) [ExprNoTernMore_more]
+                    ) [ExprNoTern]
+                  ) [Expr_simple]
+                  CaseList_more(
+                    CaseList_more(
+                      CaseList_more(
+                        CaseList_more(
+                          CaseList_more(
+                            CaseList_more(
+                              CaseList_e(
+                              ) [CaseList_e]
+                             1
+                              StmtList_more(
+                                StmtList_more(
+                                  StmtList_e(
+                                  ) [StmtList_e]
+                                  Stmt_print(
+                                    Expr_simple(
+                                      ExprNoTern(
+                                        Term(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            FSub_num(
+                                             1
+                                            ) [FSub_num]
+                                          ) [Factor]
+                                          FactorMore_e(
+                                          ) [FactorMore_e]
+                                        ) [Term]
+                                        ExprNoTernMore_e(
+                                        ) [ExprNoTernMore_e]
+                                      ) [ExprNoTern]
+                                    ) [Expr_simple]
+                                  ) [Stmt_print]
+                                ) [StmtList_more]
+                                Stmt_break(
+                                ) [Stmt_break]
+                              ) [StmtList_more]
+                            ) [CaseList_more]
+                           3
+                            StmtList_more(
+                              StmtList_e(
+                              ) [StmtList_e]
+                              Stmt_print(
+                                Expr_simple(
+                                  ExprNoTern(
+                                    Term(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FSub_num(
+                                         3
+                                        ) [FSub_num]
+                                      ) [Factor]
+                                      FactorMore_e(
+                                      ) [FactorMore_e]
+                                    ) [Term]
+                                    ExprNoTernMore_e(
+                                    ) [ExprNoTernMore_e]
+                                  ) [ExprNoTern]
+                                ) [Expr_simple]
+                              ) [Stmt_print]
+                            ) [StmtList_more]
+                          ) [CaseList_more]
+                         2
+                          StmtList_more(
+                            StmtList_more(
+                              StmtList_e(
+                              ) [StmtList_e]
+                              Stmt_print(
+                                Expr_simple(
+                                  ExprNoTern(
+                                    Term(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FSub_num(
+                                         2
+                                        ) [FSub_num]
+                                      ) [Factor]
+                                      FactorMore_e(
+                                      ) [FactorMore_e]
+                                    ) [Term]
+                                    ExprNoTernMore_e(
+                                    ) [ExprNoTernMore_e]
+                                  ) [ExprNoTern]
+                                ) [Expr_simple]
+                              ) [Stmt_print]
+                            ) [StmtList_more]
+                            Stmt_break(
+                            ) [Stmt_break]
+                          ) [StmtList_more]
+                        ) [CaseList_more]
+                       5
+                        StmtList_more(
+                          StmtList_more(
+                            StmtList_more(
+                              StmtList_e(
+                              ) [StmtList_e]
+                              Stmt_print(
+                                Expr_simple(
+                                  ExprNoTern(
+                                    Term(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FSub_num(
+                                         5
+                                        ) [FSub_num]
+                                      ) [Factor]
+                                      FactorMore_e(
+                                      ) [FactorMore_e]
+                                    ) [Term]
+                                    ExprNoTernMore_e(
+                                    ) [ExprNoTernMore_e]
+                                  ) [ExprNoTern]
+                                ) [Expr_simple]
+                              ) [Stmt_print]
+                            ) [StmtList_more]
+                            Stmt_desig(
+                              DesStmt_assign(
+                                Des_plain(
+                                  DesignatorArrayName(
+                                   i
+                                  ) [DesignatorArrayName]
+                                ) [Des_plain]
+                                Assignop(
+                                ) [Assignop]
+                                Expr_simple(
+                                  ExprNoTern(
+                                    Term(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FSub_des(
+                                          Des_plain(
+                                            DesignatorArrayName(
+                                             i
+                                            ) [DesignatorArrayName]
+                                          ) [Des_plain]
+                                        ) [FSub_des]
+                                      ) [Factor]
+                                      FactorMore_e(
+                                      ) [FactorMore_e]
+                                    ) [Term]
+                                    ExprNoTernMore_more(
+                                      ExprNoTernMore_e(
+                                      ) [ExprNoTernMore_e]
+                                      Add_plus(
+                                      ) [Add_plus]
+                                      Term(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FSub_num(
+                                           2
+                                          ) [FSub_num]
+                                        ) [Factor]
+                                        FactorMore_e(
+                                        ) [FactorMore_e]
+                                      ) [Term]
+                                    ) [ExprNoTernMore_more]
+                                  ) [ExprNoTern]
+                                ) [Expr_simple]
+                              ) [DesStmt_assign]
+                            ) [Stmt_desig]
+                          ) [StmtList_more]
+                          Stmt_continue(
+                          ) [Stmt_continue]
+                        ) [StmtList_more]
+                      ) [CaseList_more]
+                     6
+                      StmtList_more(
+                        StmtList_e(
+                        ) [StmtList_e]
+                        Stmt_print(
+                          Expr_simple(
+                            ExprNoTern(
+                              Term(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FSub_num(
+                                   6
+                                  ) [FSub_num]
+                                ) [Factor]
+                                FactorMore_e(
+                                ) [FactorMore_e]
+                              ) [Term]
+                              ExprNoTernMore_e(
+                              ) [ExprNoTernMore_e]
+                            ) [ExprNoTern]
+                          ) [Expr_simple]
+                        ) [Stmt_print]
+                      ) [StmtList_more]
+                    ) [CaseList_more]
+                   9
+                    StmtList_more(
+                      StmtList_e(
+                      ) [StmtList_e]
+                      Stmt_print(
+                        Expr_simple(
+                          ExprNoTern(
+                            Term(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_num(
+                                 9
+                                ) [FSub_num]
+                              ) [Factor]
+                              FactorMore_e(
+                              ) [FactorMore_e]
+                            ) [Term]
+                            ExprNoTernMore_e(
+                            ) [ExprNoTernMore_e]
+                          ) [ExprNoTern]
+                        ) [Expr_simple]
+                      ) [Stmt_print]
+                    ) [StmtList_more]
+                  ) [CaseList_more]
+                ) [Stmt_switch]
+              ) [StmtList_more]
+              Stmt_print(
+                Expr_simple(
+                  ExprNoTern(
+                    Term(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_des(
+                          Des_plain(
+                            DesignatorArrayName(
+                             eol
+                            ) [DesignatorArrayName]
+                          ) [Des_plain]
+                        ) [FSub_des]
+                      ) [Factor]
+                      FactorMore_e(
+                      ) [FactorMore_e]
+                    ) [Term]
+                    ExprNoTernMore_e(
+                    ) [ExprNoTernMore_e]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [Stmt_print]
+            ) [StmtList_more]
+          ) [Stmt_block]
+        ) [Stmt_for]
+      ) [StmtList_more]
+    ) [MethodDec_void]
+  ) [MethodDecList_more]
+) [Program]
+INFO  20:40:26,449 - =====================================================================
+INFO  20:40:26,449 - Parsiranje uspesno zavrseno!

@@ -1,0 +1,185 @@
+INFO  01:03:13,710 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  01:03:13,744 - #2 program
+INFO  01:03:13,744 - #46 Keske
+INFO  01:03:13,745 - #5 const
+INFO  01:03:13,746 - #46 int
+INFO  01:03:13,746 - #46 pi
+INFO  01:03:13,747 - #15 =
+INFO  01:03:13,747 - #47 3
+INFO  01:03:13,748 - #13 ;
+INFO  01:03:13,749 - #46 int
+INFO  01:03:13,750 - #46 x
+INFO  01:03:13,750 - #14 ,
+INFO  01:03:13,750 - #46 y
+INFO  01:03:13,750 - #11 [
+INFO  01:03:13,751 - #12 ]
+INFO  01:03:13,751 - #13 ;
+INFO  01:03:13,751 - #3 {
+INFO  01:03:13,752 - #7 void
+INFO  01:03:13,752 - #46 main
+INFO  01:03:13,752 - #9 (
+INFO  01:03:13,752 - #10 )
+INFO  01:03:13,753 - #46 int
+INFO  01:03:13,754 - #46 a
+INFO  01:03:13,754 - #14 ,
+INFO  01:03:13,754 - #46 b
+INFO  01:03:13,755 - #13 ;
+INFO  01:03:13,755 - #46 char
+INFO  01:03:13,755 - #46 carr
+INFO  01:03:13,755 - #11 [
+INFO  01:03:13,755 - #12 ]
+INFO  01:03:13,755 - #13 ;
+INFO  01:03:13,755 - #3 {
+INFO  01:03:13,755 - #46 a
+INFO  01:03:13,756 - #15 =
+INFO  01:03:13,756 - #35 -
+INFO  01:03:13,756 - #47 5
+INFO  01:03:13,757 - #13 ;
+INFO  01:03:13,758 - #29 print
+INFO  01:03:13,758 - #9 (
+INFO  01:03:13,758 - #46 a
+INFO  01:03:13,759 - #10 )
+INFO  01:03:13,759 - #13 ;
+INFO  01:03:13,759 - #4 }
+INFO  01:03:13,759 - #4 }
+INFO  01:03:13,763 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  CVE_var(
+    CVE_con(
+      CVE_e(
+      ) [CVE_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         pi
+          Const_n(
+           3
+          ) [Const_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [CVE_con]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDec_var(
+       x
+      ) [VarDec_var]
+      VarDecMore_more(
+        VarDec_array(
+         y
+        ) [VarDec_array]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecMore_more]
+    ) [VarDecList]
+  ) [CVE_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_more(
+        MultiVarDecList_more(
+          MultiVarDecList_e(
+          ) [MultiVarDecList_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_var(
+             a
+            ) [VarDec_var]
+            VarDecMore_more(
+              VarDec_var(
+               b
+              ) [VarDec_var]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecMore_more]
+          ) [VarDecList]
+        ) [MultiVarDecList_more]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDec_array(
+           carr
+          ) [VarDec_array]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [MultiVarDecList_more]
+      StmtList_more(
+        StmtList_more(
+          StmtList_e(
+          ) [StmtList_e]
+          Statement_ss(
+            Stmt_desig(
+              DesStmt_assign(
+                Des_var(
+                 a
+                ) [Des_var]
+                Assignop(
+                ) [Assignop]
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_minus(
+                            ) [Unary_minus]
+                            FSub_num(
+                             5
+                            ) [FSub_num]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [DesStmt_assign]
+            ) [Stmt_desig]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_des(
+                          Des_var(
+                           a
+                          ) [Des_var]
+                        ) [FSub_des]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  01:03:13,764 - =====================================================================
+INFO  01:03:13,771 - =====================================================================
+INFO  01:03:13,773 - Generisanje uspesno zavrseno!

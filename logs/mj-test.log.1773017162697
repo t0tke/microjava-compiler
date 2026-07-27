@@ -1,0 +1,340 @@
+INFO  01:45:43,267 - Compiling source file: D:\4_GODINA\PP_MODIFIKACIJE\MJCompiler\test\program.mj
+INFO  01:45:43,310 - #2 program
+INFO  01:45:43,310 - #47 Test8
+INFO  01:45:43,311 - #47 int
+INFO  01:45:43,312 - #47 x
+INFO  01:45:43,312 - #13 ;
+INFO  01:45:43,313 - #3 {
+INFO  01:45:43,315 - #7 void
+INFO  01:45:43,316 - #47 main
+INFO  01:45:43,316 - #9 (
+INFO  01:45:43,316 - #10 )
+INFO  01:45:43,317 - #3 {
+INFO  01:45:43,318 - #47 x
+INFO  01:45:43,319 - #15 =
+INFO  01:45:43,319 - #48 2
+INFO  01:45:43,320 - #13 ;
+INFO  01:45:43,323 - #23 switch
+INFO  01:45:43,323 - #9 (
+INFO  01:45:43,324 - #47 x
+INFO  01:45:43,324 - #10 )
+INFO  01:45:43,324 - #3 {
+INFO  01:45:43,324 - #24 case
+INFO  01:45:43,325 - #48 1
+INFO  01:45:43,325 - #17 :
+INFO  01:45:43,325 - #30 print
+INFO  01:45:43,325 - #9 (
+INFO  01:45:43,325 - #48 1
+INFO  01:45:43,326 - #10 )
+INFO  01:45:43,326 - #13 ;
+INFO  01:45:43,326 - #19 goto
+INFO  01:45:43,326 - #47 KRAJ
+INFO  01:45:43,326 - #13 ;
+INFO  01:45:43,326 - #24 case
+INFO  01:45:43,328 - #48 2
+INFO  01:45:43,328 - #17 :
+INFO  01:45:43,328 - #30 print
+INFO  01:45:43,328 - #9 (
+INFO  01:45:43,328 - #48 2
+INFO  01:45:43,328 - #10 )
+INFO  01:45:43,328 - #13 ;
+INFO  01:45:43,328 - #19 goto
+INFO  01:45:43,328 - #47 SREDINA
+INFO  01:45:43,328 - #13 ;
+INFO  01:45:43,329 - #25 default
+INFO  01:45:43,329 - #17 :
+INFO  01:45:43,330 - #30 print
+INFO  01:45:43,330 - #9 (
+INFO  01:45:43,330 - #48 0
+INFO  01:45:43,331 - #10 )
+INFO  01:45:43,331 - #13 ;
+INFO  01:45:43,331 - #4 }
+INFO  01:45:43,331 - #47 SREDINA
+INFO  01:45:43,331 - #17 :
+INFO  01:45:43,332 - #30 print
+INFO  01:45:43,332 - #9 (
+INFO  01:45:43,332 - #48 22
+INFO  01:45:43,332 - #10 )
+INFO  01:45:43,332 - #13 ;
+INFO  01:45:43,332 - #47 KRAJ
+INFO  01:45:43,332 - #17 :
+INFO  01:45:43,332 - #30 print
+INFO  01:45:43,333 - #9 (
+INFO  01:45:43,333 - #48 99
+INFO  01:45:43,333 - #10 )
+INFO  01:45:43,334 - #13 ;
+INFO  01:45:43,334 - #4 }
+INFO  01:45:43,334 - #4 }
+INFO  01:45:43,340 - Program(
+  ProgramName(
+   Test8
+  ) [ProgramName]
+  CVE_var(
+    CVE_e(
+    ) [CVE_e]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDec_var(
+       x
+      ) [VarDec_var]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [CVE_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec(
+      MethRetAndName_void(
+       main
+      ) [MethRetAndName_void]
+      FormsParList_e(
+      ) [FormsParList_e]
+      MultiVarDecList_e(
+      ) [MultiVarDecList_e]
+      StmtList_more(
+        StmtList_more(
+          StmtList_more(
+            StmtList_more(
+              StmtList_more(
+                StmtList_more(
+                  StmtList_e(
+                  ) [StmtList_e]
+                  Statement_ss(
+                    Stmt_desig(
+                      DesStmt_assign(
+                        Des_var(
+                         x
+                        ) [Des_var]
+                        Assignop(
+                        ) [Assignop]
+                        Expr_simple(
+                          ExprNoTern(
+                            AddopTermList_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FSub_num(
+                                     2
+                                    ) [FSub_num]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [ExprNoTern]
+                        ) [Expr_simple]
+                      ) [DesStmt_assign]
+                    ) [Stmt_desig]
+                  ) [Statement_ss]
+                ) [StmtList_more]
+                Statement_ss(
+                  Stmt_switch(
+                    SwitchBegin(
+                    ) [SwitchBegin]
+                    Expr_simple(
+                      ExprNoTern(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FSub_des(
+                                  Des_var(
+                                   x
+                                  ) [Des_var]
+                                ) [FSub_des]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [ExprNoTern]
+                    ) [Expr_simple]
+                    CaseList_list(
+                      CaseList_list(
+                        CaseList_list(
+                          CaseList_e(
+                          ) [CaseList_e]
+                          SwCase(
+                            CaseBegin_case(
+                             1
+                            ) [CaseBegin_case]
+                            StmtList_more(
+                              StmtList_more(
+                                StmtList_e(
+                                ) [StmtList_e]
+                                Statement_ss(
+                                  Stmt_print(
+                                    Expr_simple(
+                                      ExprNoTern(
+                                        AddopTermList_term(
+                                          Term(
+                                            MulopFactorList_factor(
+                                              Factor(
+                                                Unary_e(
+                                                ) [Unary_e]
+                                                FSub_num(
+                                                 1
+                                                ) [FSub_num]
+                                              ) [Factor]
+                                            ) [MulopFactorList_factor]
+                                          ) [Term]
+                                        ) [AddopTermList_term]
+                                      ) [ExprNoTern]
+                                    ) [Expr_simple]
+                                  ) [Stmt_print]
+                                ) [Statement_ss]
+                              ) [StmtList_more]
+                              Statement_ss(
+                                Stmt_goto(
+                                 KRAJ
+                                ) [Stmt_goto]
+                              ) [Statement_ss]
+                            ) [StmtList_more]
+                            CaseEnd(
+                            ) [CaseEnd]
+                          ) [SwCase]
+                        ) [CaseList_list]
+                        SwCase(
+                          CaseBegin_case(
+                           2
+                          ) [CaseBegin_case]
+                          StmtList_more(
+                            StmtList_more(
+                              StmtList_e(
+                              ) [StmtList_e]
+                              Statement_ss(
+                                Stmt_print(
+                                  Expr_simple(
+                                    ExprNoTern(
+                                      AddopTermList_term(
+                                        Term(
+                                          MulopFactorList_factor(
+                                            Factor(
+                                              Unary_e(
+                                              ) [Unary_e]
+                                              FSub_num(
+                                               2
+                                              ) [FSub_num]
+                                            ) [Factor]
+                                          ) [MulopFactorList_factor]
+                                        ) [Term]
+                                      ) [AddopTermList_term]
+                                    ) [ExprNoTern]
+                                  ) [Expr_simple]
+                                ) [Stmt_print]
+                              ) [Statement_ss]
+                            ) [StmtList_more]
+                            Statement_ss(
+                              Stmt_goto(
+                               SREDINA
+                              ) [Stmt_goto]
+                            ) [Statement_ss]
+                          ) [StmtList_more]
+                          CaseEnd(
+                          ) [CaseEnd]
+                        ) [SwCase]
+                      ) [CaseList_list]
+                      SwCase(
+                        CaseBegin_default(
+                        ) [CaseBegin_default]
+                        StmtList_more(
+                          StmtList_e(
+                          ) [StmtList_e]
+                          Statement_ss(
+                            Stmt_print(
+                              Expr_simple(
+                                ExprNoTern(
+                                  AddopTermList_term(
+                                    Term(
+                                      MulopFactorList_factor(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FSub_num(
+                                           0
+                                          ) [FSub_num]
+                                        ) [Factor]
+                                      ) [MulopFactorList_factor]
+                                    ) [Term]
+                                  ) [AddopTermList_term]
+                                ) [ExprNoTern]
+                              ) [Expr_simple]
+                            ) [Stmt_print]
+                          ) [Statement_ss]
+                        ) [StmtList_more]
+                        CaseEnd(
+                        ) [CaseEnd]
+                      ) [SwCase]
+                    ) [CaseList_list]
+                  ) [Stmt_switch]
+                ) [Statement_ss]
+              ) [StmtList_more]
+              Statement_ss(
+                Stmt_label(
+                 SREDINA
+                ) [Stmt_label]
+              ) [Statement_ss]
+            ) [StmtList_more]
+            Statement_ss(
+              Stmt_print(
+                Expr_simple(
+                  ExprNoTern(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FSub_num(
+                             22
+                            ) [FSub_num]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ExprNoTern]
+                ) [Expr_simple]
+              ) [Stmt_print]
+            ) [Statement_ss]
+          ) [StmtList_more]
+          Statement_ss(
+            Stmt_label(
+             KRAJ
+            ) [Stmt_label]
+          ) [Statement_ss]
+        ) [StmtList_more]
+        Statement_ss(
+          Stmt_print(
+            Expr_simple(
+              ExprNoTern(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FSub_num(
+                         99
+                        ) [FSub_num]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ExprNoTern]
+            ) [Expr_simple]
+          ) [Stmt_print]
+        ) [Statement_ss]
+      ) [StmtList_more]
+    ) [MethodDec]
+  ) [MethodDecList_more]
+) [Program]
+INFO  01:45:43,341 - =====================================================================
+INFO  01:45:43,351 - Koriscenje globalne promenljive x na liniji 8
+INFO  01:45:43,352 - Koriscenje globalne promenljive x na liniji 10
+INFO  01:45:43,352 - =====================================================================
+INFO  01:45:43,357 - Generisanje uspesno zavrseno!

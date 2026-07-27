@@ -1,0 +1,31 @@
+INFO  19:47:10,584 - Compiling source file: D:\4_GODINA\PP\Projekat\Exlipse-Workspace\MJCompiler\test\program.mj
+INFO  19:47:10,615 - #2 program
+INFO  19:47:10,615 - #45 Keske
+INFO  19:47:10,615 - #3 {
+INFO  19:47:10,616 - #12 void
+INFO  19:47:10,616 - #45 main
+INFO  19:47:10,616 - #14 (
+INFO  19:47:10,616 - #15 )
+INFO  19:47:10,617 - #3 {
+INFO  19:47:10,617 - #4 }
+INFO  19:47:10,617 - #4 }
+INFO  19:47:10,619 - Program(
+ Keske
+  ConVarEnumDecList_e(
+  ) [ConVarEnumDecList_e]
+  MethodDecList_method(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDec_void(
+     main
+      FormsParOpt_e(
+      ) [FormsParOpt_e]
+      MultiVarDecList_list_e(
+      ) [MultiVarDecList_list_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDec_void]
+  ) [MethodDecList_method]
+) [Program]
+INFO  19:47:10,620 - =====================================================================
+INFO  19:47:10,620 - Parsiranje uspesno zavrseno!
