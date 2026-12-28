@@ -1,155 +1,101 @@
-# MJCompiler
+# MicroJava Compiler
 
-Kompajler za programski jezik **MicroJava**, razvijen u okviru predmeta
-**Programski prevodioci 1** na Elektrotehničkom fakultetu Univerziteta u
-Beogradu.
+A Java implementation of a compiler for the MicroJava programming language, developed for the Programming Language Translators 1 (PP1) course at the University of Belgrade, School of Electrical Engineering.
 
-Projekat obuhvata kompletan proces prevođenja MicroJava izvornog programa:
-leksičku i sintaksnu analizu, izgradnju apstraktnog sintaksnog stabla,
-semantičku analizu i generisanje MicroJava bajtkoda.
+The project implements the full compilation pipeline from MicroJava source code to executable bytecode for the MicroJava virtual machine.
 
-## Funkcionalnosti
+## Compilation pipeline
 
-- leksička analiza pomoću alata **JFlex**
-- sintaksna analiza pomoću alata **Java CUP**
-- automatsko formiranje apstraktnog sintaksnog stabla (AST)
-- rad sa tabelom simbola
-- provera tipova i semantičkih pravila
-- prijavljivanje leksičkih, sintaksnih i semantičkih grešaka
-- generisanje izvršnog `.obj` fajla za MicroJava virtuelnu mašinu
-- ispis AST-a i sadržaja tabele simbola
-- disasembliranje i izvršavanje generisanog bajtkoda
-
-Pored osnovnih konstrukcija jezika, implementacija podržava:
-
-- konstante, promenljive, nizove i enumeracije
-- metode sa formalnim i stvarnim parametrima
-- aritmetičke, relacione i logičke izraze
-- `if-else` i ternarni operator
-- `for`, `foreach` i `do-while` petlje
-- `break` i `continue`
-- `switch-case-default`
-- labele i `goto`
-- `read`, `print` i povratne vrednosti metoda
-- operacije `length`, `max` i sumiranje elemenata niza
-
-## Tehnologije
-
-- Java
-- JFlex
-- Java CUP
-- Ant
-- Log4j
-- MicroJava Runtime
-- ETF biblioteka za tabelu simbola
-
-## Struktura projekta
-
-```text
-MJCompiler/
-├── config/                         # Log4j konfiguracija
-├── lib/                            # Potrebne biblioteke
-├── spec/
-│   ├── mjlexer.lex                 # Specifikacija leksičkog analizatora
-│   └── mjparser.cup                # Gramatika i specifikacija parsera
-├── src/rs/ac/bg/etf/pp1/
-│   ├── ast/                        # Klase apstraktnog sintaksnog stabla
-│   ├── CodeGenerator.java          # Generisanje MicroJava bajtkoda
-│   ├── SemAnalyzer.java            # Semantička analiza
-│   ├── MJParser.java               # Generisani parser
-│   └── Yylex.java                  # Generisani leksički analizator
-├── test/
-│   ├── rs/ac/bg/etf/pp1/
-│   │   └── Compiler.java           # Ulazna tačka kompajlera
-│   ├── program.mj                  # Ulazni MicroJava program
-│   └── inputs.txt                  # Ulaz za izvršavanje programa
-└── build.xml                       # Ant konfiguracija
+```mermaid
+flowchart TD
+    A[MicroJava source .mj] --> B[Lexical analysis - JFlex]
+    B --> C[Syntax analysis - Java CUP]
+    C --> D[Abstract syntax tree]
+    D --> E[Semantic analysis and symbol table]
+    E --> F[Bytecode generation]
+    F --> G[MicroJava object .obj]
+    G --> H[MicroJava VM / disassembler]
 ```
 
-## Preduslovi
+## Implemented functionality
 
-Za pokretanje projekta potrebni su:
+- Lexical analysis using JFlex and syntax analysis using Java CUP.
+- Automatic abstract syntax tree (AST) generation.
+- Symbol-table management, type checking and semantic validation.
+- Reporting of lexical, syntax and semantic errors.
+- Bytecode generation for the MicroJava virtual machine.
+- AST and symbol-table output, disassembly and bytecode execution.
 
-- JDK
-- Apache Ant
-- Eclipse IDE, preporučeno zbog postojeće konfiguracije projekta
+Supported language constructs include:
 
-Sve dodatne JAR biblioteke već se nalaze u direktorijumu `lib`.
+- Constants, variables, arrays and enumerations.
+- Methods with formal and actual parameters.
+- Arithmetic, relational and logical expressions.
+- `if-else`, conditional expressions, `for`, `foreach` and `do-while` loops.
+- `break`, `continue`, `switch-case-default`, labels and `goto`.
+- `read`, `print` and method return values.
+- `length`, `max` and array-element summation operations.
 
-## Pokretanje u Eclipse-u
+## Technology stack
 
-1. Klonirati repozitorijum:
+Java · JFlex · Java CUP · Apache Ant · Log4j · MicroJava Runtime · ETF symbol-table library
 
-   ```bash
-   git clone https://github.com/t0tke/MJCompiler.git
-   ```
-
-2. U Eclipse-u izabrati **File → Import → Existing Projects into Workspace**.
-3. Izabrati klonirani direktorijum `MJCompiler`.
-4. MicroJava program koji se prevodi upisati u `test/program.mj`.
-5. Pokrenuti klasu `test/rs/ac/bg/etf/pp1/Compiler.java` kao Java Application.
-
-Ako su leksička, sintaksna i semantička analiza uspešne, generisani bajtkod biće
-sačuvan u:
+## Repository structure
 
 ```text
-test/program.obj
+config/                              Log4j configuration
+lib/                                 Required JAR libraries
+spec/
+  mjlexer.lex                        Lexer specification
+  mjparser.cup                        Parser grammar
+src/rs/ac/bg/etf/pp1/
+  ast/                               Abstract syntax tree classes
+  CodeGenerator.java                 Bytecode generation
+  SemAnalyzer.java                   Semantic analysis
+  MJParser.java                      Generated parser
+  Yylex.java                          Generated lexer
+test/
+  rs/ac/bg/etf/pp1/Compiler.java       Compiler entry point
+  program.mj                         Input program
+  inputs.txt                         Runtime input
+build.xml                            Ant build configuration
 ```
 
-## Ant komande
+## Build and run
 
-Generisanje leksičkog analizatora i parsera, a zatim kompajliranje izvornog
-koda:
+Requirements: a JDK, Apache Ant, and the dependencies in `lib/`. Eclipse is optional but supported by the existing project configuration.
 
 ```bash
+git clone https://github.com/t0tke/MJCompiler.git
+cd MJCompiler
 ant compile
 ```
 
-Prikaz instrukcija generisanog `.obj` fajla:
+To compile a MicroJava source program in Eclipse:
 
-```bash
-ant disasm
-```
+1. Import the repository using **File → Import → Existing Projects into Workspace**.
+2. Place the MicroJava source in `test/program.mj`.
+3. Run `test/rs/ac/bg/etf/pp1/Compiler.java` as a Java Application.
 
-Pokretanje programa u režimu za otklanjanje grešaka:
+After successful lexical, syntax and semantic analysis and code generation, the result is saved to `test/program.obj`.
 
-```bash
-ant debugObj
-```
+Additional Ant targets:
 
-Pokretanje generisanog MicroJava programa:
+| Command | Purpose |
+| --- | --- |
+| `ant compile` | Generate lexer/parser and compile Java sources |
+| `ant disasm` | Disassemble generated MicroJava bytecode |
+| `ant debugObj` | Execute in debugging mode |
+| `ant runObj` | Run the generated MicroJava program |
 
-```bash
-ant runObj
-```
+Runtime input values can be supplied in `test/inputs.txt`.
 
-Ulazne vrednosti za program mogu se zadati u fajlu `test/inputs.txt`.
+## Testing
 
-## Proces prevođenja
+The `test/` directory contains sample MicroJava programs for exercising supported language constructs. Replace `test/program.mj` with a test program, run the compiler and execute the resulting object file. These instructions reflect the original project; the build and tests have not been rerun as part of this documentation update.
 
-```text
-MicroJava izvorni kod
-        ↓
-Leksička analiza
-        ↓
-Sintaksna analiza i formiranje AST-a
-        ↓
-Semantička analiza i tabela simbola
-        ↓
-Generisanje MicroJava bajtkoda
-        ↓
-program.obj
-```
+## Author
 
-## Testiranje
+Mihailo Todorović · School of Electrical Engineering, University of Belgrade
 
-Direktorijum `test` sadrži primere MicroJava programa za proveru podržanih
-jezičkih konstrukcija. Za testiranje drugog programa potrebno je njegov sadržaj
-postaviti u `test/program.mj`, pokrenuti kompajler i zatim izvršiti generisani
-`program.obj`.
-
-## Autor
-
-**Mihailo Todorović**  
-Elektrotehnički fakultet, Univerzitet u Beogradu
-
+Bundled course libraries and tools retain their respective ownership and licensing terms.
